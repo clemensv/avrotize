@@ -387,7 +387,7 @@ class AvroToPython:
             class_name=class_name,
             docstring=avro_schema.get('doc', '').strip() if 'doc' in avro_schema else f'A {class_name} record.',
             fields=fields,
-            import_types=import_types,
+            import_types=sorted(import_types),
             base_package=self.base_package,
             avro_annotation=self.avro_annotation,
             dataclasses_json_annotation=self.dataclasses_json_annotation,
@@ -467,7 +467,7 @@ class AvroToPython:
             test_class_name=test_class_name,
             fields=fields,
             avro_annotation=self.avro_annotation,
-            import_types=import_types
+            import_types=sorted(import_types)
         )
 
         base_dir = os.path.join(self.output_dir, "tests")
