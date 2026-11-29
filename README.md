@@ -1577,6 +1577,7 @@ Conversion notes:
 - The tool generates Python classes from the Avrotize Schema. Each record type in the Avrotize Schema is converted to a Python class.
 - The fields of the record are mapped to properties in the Python class. Nested records are mapped to nested classes in the Python class.
 - The tool supports adding annotations to the properties in the Python class. The `--dataclasses-json-annotation` option adds dataclasses-json annotations, and the `--avro-annotation` option adds Avro annotations.
+- Dependency imports use lexical order independent of `PYTHONHASHSEED`. Generated Avro test sample values remain random.
 
 ### Convert Avrotize Schema to TypeScript classes
 

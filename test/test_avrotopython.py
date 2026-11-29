@@ -19,6 +19,62 @@ sys.path.append(project_root)
 
 
 class TestAvroToPython(unittest.TestCase):
+    def test_dependency_imports_are_reproducible_across_hash_seeds(self):
+        import json
+        from pathlib import Path
+
+        schema = {
+            "type": "record", "name": "Observation", "namespace": "example",
+            "fields": [
+                {"name": name.lower(), "type": {
+                    "type": "enum", "name": name, "symbols": ["A", "B"],
+                }}
+                for name in ("Kind", "State", "Priority")
+            ],
+        }
+        environment = os.environ.copy()
+        environment["PYTHONPATH"] = os.pathsep.join(filter(None, [
+            project_root, environment.get("PYTHONPATH"),
+        ]))
+        with tempfile.TemporaryDirectory(prefix="avrotize-import-order-") as directory:
+            manifest = Path(directory) / "schema.avsc"
+            manifest.write_text(json.dumps(schema), encoding="utf-8")
+            baseline = None
+            for seed in ("1", "2", "3"):
+                environment["PYTHONHASHSEED"] = seed
+                output = Path(directory) / f"seed{seed}"
+                result = subprocess.run(
+                    [
+                        sys.executable, "-c",
+                        "import sys; "
+                        "from avrotize.avrotopython import convert_avro_to_python; "
+                        "convert_avro_to_python(sys.argv[1], sys.argv[2], "
+                        "package_name='fixture_data', "
+                        "dataclasses_json_annotation=True, avro_annotation=True)",
+                        str(manifest), str(output),
+                    ],
+                    cwd=project_root,
+                    env=environment,
+                    capture_output=True,
+                    text=True,
+                    timeout=60,
+                )
+                self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+                sources = {
+                    str(file.relative_to(output)): file.read_bytes()
+                    for file in (output / "src").rglob("*.py")
+                }
+                self.assertTrue(sources, "No production Python sources generated")
+                for file in output.rglob("*.py"):
+                    compile(file.read_bytes(), str(file), "exec")
+                if baseline is not None:
+                    changed = sorted(
+                        file for file in baseline.keys() | sources.keys()
+                        if baseline.get(file) != sources.get(file)
+                    )
+                    self.assertFalse(changed, f"Hash seed {seed}: changed production sources {changed}")
+                baseline = sources
+
     def test_record_union_branches_accept_instances_and_dictionaries(self):
         import io
         import json

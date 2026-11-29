@@ -2,6 +2,15 @@ All notable changes to Avrotize are documented in this file.
 
 ## [Unreleased]
 
+## [3.9.9] - 2026-11-29
+
+### Fixed
+
+- Generated Python production classes and test modules sort named-type imports
+  independently of Python's hash seed
+  ([#597](https://github.com/clemensv/avrotize/issues/597)).
+  Generated Avro test sample values remain random.
+
 ## [3.9.8] - 2026-11-26
 
 ### Fixed
