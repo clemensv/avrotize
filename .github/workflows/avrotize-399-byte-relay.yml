@@ -1,0 +1,75 @@
+name: Avrotize 3.9.9 official distribution relay
+
+on:
+  push:
+    branches: [support/avrotize-399-byte-relay-a392eeae]
+
+permissions: {}
+
+concurrency:
+  group: avrotize-399-byte-relay-a392eeae
+  cancel-in-progress: false
+
+jobs:
+  relay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Download and verify official PyPI distributions
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import hashlib
+          import json
+          import urllib.parse
+          import urllib.request
+          from pathlib import Path
+
+          expected = {
+              "avrotize-3.9.9-py3-none-any.whl": "fbd2d6096ef7ccf4bd8fc6ebefa90627a8d9b48d342938dbbcce752a8d776089",
+              "avrotize-3.9.9.tar.gz": "619a234796402183477a3bf1967cbf1969fbb471bdb974f0f8e1651eabd58d2e",
+          }
+          with urllib.request.urlopen("https://pypi.org/pypi/avrotize/3.9.9/json", timeout=60) as response:
+              metadata = json.load(response)
+          if metadata["info"]["version"] != "3.9.9":
+              raise ValueError("Unexpected published version")
+          if {item["filename"] for item in metadata["urls"]} != set(expected):
+              raise ValueError("Unexpected published distribution set")
+
+          root = Path("official")
+          root.mkdir()
+          receipt = []
+          for item in metadata["urls"]:
+              filename = item["filename"]
+              if item["digests"]["sha256"] != expected[filename]:
+                  raise ValueError(f"Official metadata hash changed: {filename}")
+              url = urllib.parse.urlsplit(item["url"])
+              if url.scheme != "https" or url.hostname != "files.pythonhosted.org" or url.username:
+                  raise ValueError(f"Unexpected distribution origin: {filename}")
+              with urllib.request.urlopen(item["url"], timeout=60) as response:
+                  data = response.read()
+              digest = hashlib.sha256(data).hexdigest()
+              if digest != expected[filename] or len(data) != item["size"]:
+                  raise ValueError(f"Distribution bytes differ from official metadata: {filename}")
+              (root / filename).write_bytes(data)
+              receipt.append({
+                  "filename": filename,
+                  "sha256": digest,
+                  "size": len(data),
+                  "source": item["url"],
+                  "retrieval": "Official PyPI URL with default verified TLS",
+              })
+          (root / "verified-distributions.json").write_text(
+              json.dumps(receipt, indent=2) + "\n", encoding="utf-8"
+          )
+          print(json.dumps(receipt, indent=2))
+          PY
+
+      - name: Return verified official distributions
+        uses: actions/upload-artifact@v7
+        with:
+          name: avrotize-399-official-byte-relay
+          path: official/
+          if-no-files-found: error
+          retention-days: 5
