@@ -1134,7 +1134,9 @@ class AvroToCSharp:
                 protobuf_net_annotation=self.protobuf_net_annotation
             )
 
-        test_file_path = os.path.join(test_directory_path, f"{test_class_name}.cs")
+        namespace_directory = os.path.join(test_directory_path, *namespace.split('.'))
+        os.makedirs(namespace_directory, exist_ok=True)
+        test_file_path = os.path.join(namespace_directory, f"{test_class_name}.cs")
         with open(test_file_path, 'w', encoding='utf-8') as test_file:
             test_file.write(test_class_definition)
 
@@ -1189,7 +1191,7 @@ class AvroToCSharp:
             'byte[]': 'new byte[] { 0x01, 0x02, 0x03 }',
             'null': 'null',
             'Date': 'new Date()',
-            'DateTime': 'DateTime.UtcNow()',
+            'DateTime': 'DateTime.UtcNow',
             'Guid': 'Guid.NewGuid()'
         }
         if csharp_type.endswith('?'):

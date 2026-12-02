@@ -12,7 +12,7 @@ from pathlib import Path
 
 import pytest
 
-from avrotize.avrotocsharp import convert_avro_to_csharp
+from avrotize.avrotocsharp import convert_avro_schema_to_csharp, convert_avro_to_csharp
 from avrotize.constants import CSHARP_AVRO_VERSION
 from avrotize.jsonstoavro import convert_jsons_to_avro
 from avrotize.xsdtoavro import convert_xsd_to_avro
@@ -26,6 +26,51 @@ class TestAvroToCSharp(unittest.TestCase):
     
     # Timeout in seconds for dotnet commands
     DOTNET_TIMEOUT = 120
+
+    def test_generated_test_files_preserve_namespaces(self):
+        schema = []
+        for namespace in ("alpha", "beta"):
+            schema.extend([
+                {"type": "record", "name": "Shared", "namespace": namespace, "fields": []},
+                {"type": "enum", "name": "Status", "namespace": namespace, "symbols": ["Ready"]},
+            ])
+
+        with tempfile.TemporaryDirectory() as directory:
+            convert_avro_schema_to_csharp(schema, directory, base_namespace="Probe")
+            test_directory = Path(directory, "test")
+            generated_tests = {
+                file.relative_to(test_directory)
+                for file in test_directory.rglob("*Tests.cs")
+            }
+            self.assertEqual(generated_tests, {
+                Path("Probe", namespace, filename)
+                for namespace in ("Alpha", "Beta")
+                for filename in ("SharedTests.cs", "StatusTests.cs")
+            })
+
+    def test_generated_datetime_tests_compile(self):
+        timestamp_type = {
+            "type": "long",
+            "logicalType": "timestamp-millis",
+            "xmltype": "dateTime",
+        }
+        schema = {
+            "type": "record",
+            "name": "Event",
+            "namespace": "wire",
+            "fields": [
+                {"name": "timestamp", "type": timestamp_type},
+                {"name": "optional_timestamp", "type": ["null", timestamp_type.copy()]},
+            ],
+        }
+
+        with tempfile.TemporaryDirectory() as directory:
+            convert_avro_schema_to_csharp(
+                schema, directory, base_namespace="Probe", system_xml_annotation=True)
+            project, = Path(directory, "test").glob("*.csproj")
+            subprocess.run(
+                ["dotnet", "build", str(project), "--verbosity", "quiet", "--nologo"],
+                check=True, timeout=self.DOTNET_TIMEOUT)
 
     def test_xsd_document_round_trips_as_xml(self):
         xsd = """<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
