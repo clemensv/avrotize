@@ -2,6 +2,13 @@ All notable changes to Avrotize are documented in this file.
 
 ## [Unreleased]
 
+### Fixed
+
+- Generated C# tests use namespace-specific directories so same-named records
+  and enums no longer overwrite each other's test files.
+- Generated C# tests use the `DateTime.UtcNow` property instead of an invalid
+  method call when initializing timestamp values.
+
 ## [3.9.9] - 2026-11-29
 
 ### Fixed
