@@ -1,0 +1,295 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "choice",
+  "$extends": "#/definitions/DocumentBase",
+  "selector": "nodeKind",
+  "choices": {
+    "BinaryExpression": {
+      "type": {
+        "$ref": "#/definitions/BinaryExpression"
+      }
+    },
+    "FunctionDeclaration": {
+      "type": {
+        "$ref": "#/definitions/FunctionDeclaration"
+      }
+    },
+    "IfStatement": {
+      "type": {
+        "$ref": "#/definitions/IfStatement"
+      }
+    },
+    "Program": {
+      "type": {
+        "$ref": "#/definitions/Program"
+      }
+    },
+    "ReturnStatement": {
+      "type": {
+        "$ref": "#/definitions/ReturnStatement"
+      }
+    },
+    "VariableDeclaration": {
+      "type": {
+        "$ref": "#/definitions/VariableDeclaration"
+      }
+    }
+  },
+  "definitions": {
+    "IfStatement_alternate": {
+      "type": "object",
+      "name": "IfStatement_alternate",
+      "properties": {
+        "type": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "type"
+      ]
+    },
+    "ReturnStatement_argument": {
+      "type": "object",
+      "name": "ReturnStatement_argument",
+      "properties": {
+        "type": {
+          "type": "string"
+        },
+        "value": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "type",
+        "value"
+      ]
+    },
+    "DocumentBase": {
+      "abstract": true,
+      "type": "object",
+      "name": "DocumentBase",
+      "properties": {
+        "nodeKind": {
+          "type": "string"
+        }
+      }
+    },
+    "BinaryExpression": {
+      "type": "object",
+      "name": "BinaryExpression",
+      "properties": {
+        "left": {
+          "type": "object",
+          "name": "BinaryExpression_left",
+          "properties": {
+            "type": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "type"
+          ]
+        },
+        "operator": {
+          "type": "string"
+        },
+        "right": {
+          "type": "object",
+          "name": "BinaryExpression_right",
+          "properties": {
+            "type": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "type"
+          ]
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "left",
+        "operator",
+        "right"
+      ]
+    },
+    "FunctionDeclaration": {
+      "type": "object",
+      "name": "FunctionDeclaration",
+      "properties": {
+        "async": {
+          "type": "boolean"
+        },
+        "body": {
+          "type": "object",
+          "name": "FunctionDeclaration_body",
+          "properties": {
+            "type": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "type"
+          ]
+        },
+        "generator": {
+          "type": "boolean"
+        },
+        "id": {
+          "type": "object",
+          "name": "FunctionDeclaration_id",
+          "properties": {
+            "name": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "name"
+          ]
+        },
+        "params": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "name": "FunctionDeclaration_params",
+            "properties": {
+              "name": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "name"
+            ]
+          }
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "async",
+        "body",
+        "id",
+        "params"
+      ]
+    },
+    "IfStatement": {
+      "type": "object",
+      "name": "IfStatement",
+      "properties": {
+        "alternate": {
+          "type": [
+            {
+              "$ref": "#/definitions/IfStatement_alternate"
+            },
+            "null"
+          ]
+        },
+        "consequent": {
+          "type": "object",
+          "name": "IfStatement_consequent",
+          "properties": {
+            "type": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "type"
+          ]
+        },
+        "test": {
+          "type": "object",
+          "name": "IfStatement_test",
+          "properties": {
+            "type": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "type"
+          ]
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "alternate",
+        "consequent",
+        "test"
+      ]
+    },
+    "Program": {
+      "type": "object",
+      "name": "Program",
+      "properties": {
+        "body": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          }
+        },
+        "sourceType": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "body",
+        "sourceType"
+      ]
+    },
+    "ReturnStatement": {
+      "type": "object",
+      "name": "ReturnStatement",
+      "properties": {
+        "argument": {
+          "type": [
+            {
+              "$ref": "#/definitions/ReturnStatement_argument"
+            },
+            "null"
+          ]
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "argument"
+      ]
+    },
+    "VariableDeclaration": {
+      "type": "object",
+      "name": "VariableDeclaration",
+      "properties": {
+        "declarations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "name": "VariableDeclaration_declarations",
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "init": {
+                "type": [
+                  "integer",
+                  "string"
+                ]
+              }
+            },
+            "required": [
+              "id",
+              "init"
+            ]
+          }
+        },
+        "kind": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "declarations",
+        "kind"
+      ]
+    }
+  }
+}

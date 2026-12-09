@@ -1,0 +1,137 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "data": {
+      "type": [
+        {
+          "$ref": "#/definitions/Document_data"
+        },
+        "null"
+      ]
+    },
+    "errors": {
+      "type": [
+        {
+          "$ref": "#/definitions/Document_errors_array"
+        },
+        "null"
+      ]
+    },
+    "extensions": {
+      "type": "object",
+      "name": "Document_extensions",
+      "properties": {
+        "tracing": {
+          "type": "object",
+          "name": "Document_extensions_tracing",
+          "properties": {
+            "duration": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "duration"
+          ]
+        }
+      },
+      "required": [
+        "tracing"
+      ]
+    }
+  },
+  "required": [
+    "data",
+    "errors"
+  ],
+  "definitions": {
+    "Document_data": {
+      "type": "object",
+      "name": "Document_data",
+      "properties": {
+        "createUser": {
+          "type": "object",
+          "name": "Document_data_createUser",
+          "properties": {
+            "id": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "id"
+          ]
+        },
+        "user": {
+          "type": "object",
+          "name": "Document_data_user",
+          "properties": {
+            "id": {
+              "type": "integer"
+            },
+            "name": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "required": [
+            "id",
+            "name"
+          ]
+        },
+        "users": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "name": "Document_data_users",
+            "properties": {
+              "id": {
+                "type": "integer"
+              }
+            },
+            "required": [
+              "id"
+            ]
+          }
+        }
+      }
+    },
+    "Document_errors_array": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "name": "Document_errors",
+        "properties": {
+          "extensions": {
+            "type": "object",
+            "name": "Document_errors_extensions",
+            "properties": {
+              "code": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "code"
+            ]
+          },
+          "message": {
+            "type": "string"
+          },
+          "path": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "message"
+        ]
+      },
+      "name": "Document_errors_array"
+    }
+  }
+}

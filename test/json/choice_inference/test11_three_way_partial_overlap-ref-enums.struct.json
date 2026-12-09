@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "battery": {
+      "type": "integer"
+    },
+    "confidence": {
+      "type": "double"
+    },
+    "device": {
+      "type": "string"
+    },
+    "formula": {
+      "type": "string",
+      "enum": [
+        "avg(temp-*)",
+        "max(humid-*)"
+      ]
+    },
+    "inputs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "notes": {
+      "type": "string"
+    },
+    "operator": {
+      "type": "string"
+    },
+    "reading": {
+      "type": "double"
+    },
+    "result": {
+      "type": "double"
+    },
+    "source": {
+      "type": "string",
+      "enum": [
+        "computed",
+        "manual",
+        "sensor"
+      ]
+    },
+    "timestamp": {
+      "type": "datetime"
+    },
+    "unit": {
+      "type": "string",
+      "enum": [
+        "%",
+        "C",
+        "hPa"
+      ]
+    },
+    "value": {
+      "type": "integer"
+    }
+  },
+  "required": [
+    "source"
+  ]
+}

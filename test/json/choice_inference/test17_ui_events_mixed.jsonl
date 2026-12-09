@@ -8,3 +8,193 @@
 {"action": "drag", "from": {"x": 0, "y": 0}, "to": {"x": 100, "y": 100}, "target": "slider"}
 {"action": "click", "target": "checkbox", "x": 20, "y": 300, "checked": true}
 {"action": "submit", "target": "form", "formId": "login"}
+{"action": "click", "target": "button", "x": 210, "y": 310}
+{"action": "click", "target": "link", "x": 270, "y": 370, "href": "/page2?sample=12"}
+{"action": "scroll", "direction": "down", "amount": 630}
+{"action": "scroll", "direction": "up", "amount": 340, "smooth": true}
+{"action": "type", "target": "input", "text": "Hello-0015", "field": "username"}
+{"action": "type", "target": "textarea", "text": "Long message...-0016", "field": "message", "append": true}
+{"action": "hover", "target": "menu", "x": 220, "y": 180}
+{"action": "drag", "from": {"x": 180, "y": 180}, "to": {"x": 280, "y": 280}, "target": "slider"}
+{"action": "click", "target": "checkbox", "x": 210, "y": 490, "checked": true}
+{"action": "submit", "target": "form", "formId": "login-0020"}
+{"action": "click", "target": "button", "x": 310, "y": 410}
+{"action": "click", "target": "link", "x": 370, "y": 470, "href": "/page2?sample=22"}
+{"action": "scroll", "direction": "down", "amount": 730}
+{"action": "scroll", "direction": "up", "amount": 440, "smooth": true}
+{"action": "type", "target": "input", "text": "Hello-0025", "field": "username"}
+{"action": "type", "target": "textarea", "text": "Long message...-0026", "field": "message", "append": true}
+{"action": "hover", "target": "menu", "x": 320, "y": 280}
+{"action": "drag", "from": {"x": 280, "y": 280}, "to": {"x": 380, "y": 380}, "target": "slider"}
+{"action": "click", "target": "checkbox", "x": 310, "y": 590, "checked": true}
+{"action": "submit", "target": "form", "formId": "login-0030"}
+{"action": "click", "target": "button", "x": 410, "y": 510}
+{"action": "click", "target": "link", "x": 470, "y": 570, "href": "/page2?sample=32"}
+{"action": "scroll", "direction": "down", "amount": 830}
+{"action": "scroll", "direction": "up", "amount": 540, "smooth": true}
+{"action": "type", "target": "input", "text": "Hello-0035", "field": "username"}
+{"action": "type", "target": "textarea", "text": "Long message...-0036", "field": "message", "append": true}
+{"action": "hover", "target": "menu", "x": 420, "y": 380}
+{"action": "drag", "from": {"x": 380, "y": 380}, "to": {"x": 480, "y": 480}, "target": "slider"}
+{"action": "click", "target": "checkbox", "x": 410, "y": 690, "checked": true}
+{"action": "submit", "target": "form", "formId": "login-0040"}
+{"action": "click", "target": "button", "x": 510, "y": 610}
+{"action": "click", "target": "link", "x": 570, "y": 670, "href": "/page2?sample=42"}
+{"action": "scroll", "direction": "down", "amount": 930}
+{"action": "scroll", "direction": "up", "amount": 640, "smooth": true}
+{"action": "type", "target": "input", "text": "Hello-0045", "field": "username"}
+{"action": "type", "target": "textarea", "text": "Long message...-0046", "field": "message", "append": true}
+{"action": "hover", "target": "menu", "x": 520, "y": 480}
+{"action": "drag", "from": {"x": 480, "y": 480}, "to": {"x": 580, "y": 580}, "target": "slider"}
+{"action": "click", "target": "checkbox", "x": 510, "y": 790, "checked": true}
+{"action": "submit", "target": "form", "formId": "login-0050"}
+{"action": "click", "target": "button", "x": 610, "y": 710}
+{"action": "click", "target": "link", "x": 670, "y": 770, "href": "/page2?sample=52"}
+{"action": "scroll", "direction": "down", "amount": 1030}
+{"action": "scroll", "direction": "up", "amount": 740, "smooth": true}
+{"action": "type", "target": "input", "text": "Hello-0055", "field": "username"}
+{"action": "type", "target": "textarea", "text": "Long message...-0056", "field": "message", "append": true}
+{"action": "hover", "target": "menu", "x": 620, "y": 580}
+{"action": "drag", "from": {"x": 580, "y": 580}, "to": {"x": 680, "y": 680}, "target": "slider"}
+{"action": "click", "target": "checkbox", "x": 610, "y": 890, "checked": true}
+{"action": "submit", "target": "form", "formId": "login-0060"}
+{"action": "click", "target": "button", "x": 710, "y": 810}
+{"action": "click", "target": "link", "x": 770, "y": 870, "href": "/page2?sample=62"}
+{"action": "scroll", "direction": "down", "amount": 1130}
+{"action": "scroll", "direction": "up", "amount": 840, "smooth": true}
+{"action": "type", "target": "input", "text": "Hello-0065", "field": "username"}
+{"action": "type", "target": "textarea", "text": "Long message...-0066", "field": "message", "append": true}
+{"action": "hover", "target": "menu", "x": 720, "y": 680}
+{"action": "drag", "from": {"x": 680, "y": 680}, "to": {"x": 780, "y": 780}, "target": "slider"}
+{"action": "click", "target": "checkbox", "x": 710, "y": 990, "checked": true}
+{"action": "submit", "target": "form", "formId": "login-0070"}
+{"action": "click", "target": "button", "x": 810, "y": 910}
+{"action": "click", "target": "link", "x": 870, "y": 970, "href": "/page2?sample=72"}
+{"action": "scroll", "direction": "down", "amount": 1230}
+{"action": "scroll", "direction": "up", "amount": 940, "smooth": true}
+{"action": "type", "target": "input", "text": "Hello-0075", "field": "username"}
+{"action": "type", "target": "textarea", "text": "Long message...-0076", "field": "message", "append": true}
+{"action": "hover", "target": "menu", "x": 820, "y": 780}
+{"action": "drag", "from": {"x": 780, "y": 780}, "to": {"x": 880, "y": 880}, "target": "slider"}
+{"action": "click", "target": "checkbox", "x": 810, "y": 1090, "checked": true}
+{"action": "submit", "target": "form", "formId": "login-0080"}
+{"action": "click", "target": "button", "x": 910, "y": 1010}
+{"action": "click", "target": "link", "x": 970, "y": 1070, "href": "/page2?sample=82"}
+{"action": "scroll", "direction": "down", "amount": 1330}
+{"action": "scroll", "direction": "up", "amount": 1040, "smooth": true}
+{"action": "type", "target": "input", "text": "Hello-0085", "field": "username"}
+{"action": "type", "target": "textarea", "text": "Long message...-0086", "field": "message", "append": true}
+{"action": "hover", "target": "menu", "x": 920, "y": 880}
+{"action": "drag", "from": {"x": 880, "y": 880}, "to": {"x": 980, "y": 980}, "target": "slider"}
+{"action": "click", "target": "checkbox", "x": 910, "y": 1190, "checked": true}
+{"action": "submit", "target": "form", "formId": "login-0090"}
+{"action": "click", "target": "button", "x": 1010, "y": 1110}
+{"action": "click", "target": "link", "x": 1070, "y": 1170, "href": "/page2?sample=92"}
+{"action": "scroll", "direction": "down", "amount": 1430}
+{"action": "scroll", "direction": "up", "amount": 1140, "smooth": true}
+{"action": "type", "target": "input", "text": "Hello-0095", "field": "username"}
+{"action": "type", "target": "textarea", "text": "Long message...-0096", "field": "message", "append": true}
+{"action": "hover", "target": "menu", "x": 1020, "y": 980}
+{"action": "drag", "from": {"x": 980, "y": 980}, "to": {"x": 1080, "y": 1080}, "target": "slider"}
+{"action": "click", "target": "checkbox", "x": 1010, "y": 1290, "checked": true}
+{"action": "submit", "target": "form", "formId": "login-0100"}
+{"action": "click", "target": "button", "x": 1110, "y": 1210}
+{"action": "click", "target": "link", "x": 1170, "y": 1270, "href": "/page2?sample=102"}
+{"action": "scroll", "direction": "down", "amount": 1530}
+{"action": "scroll", "direction": "up", "amount": 1240, "smooth": true}
+{"action": "type", "target": "input", "text": "Hello-0105", "field": "username"}
+{"action": "type", "target": "textarea", "text": "Long message...-0106", "field": "message", "append": true}
+{"action": "hover", "target": "menu", "x": 1120, "y": 1080}
+{"action": "drag", "from": {"x": 1080, "y": 1080}, "to": {"x": 1180, "y": 1180}, "target": "slider"}
+{"action": "click", "target": "checkbox", "x": 1110, "y": 1390, "checked": true}
+{"action": "submit", "target": "form", "formId": "login-0110"}
+{"action": "click", "target": "button", "x": 1210, "y": 1310}
+{"action": "click", "target": "link", "x": 1270, "y": 1370, "href": "/page2?sample=112"}
+{"action": "scroll", "direction": "down", "amount": 1630}
+{"action": "scroll", "direction": "up", "amount": 1340, "smooth": true}
+{"action": "type", "target": "input", "text": "Hello-0115", "field": "username"}
+{"action": "type", "target": "textarea", "text": "Long message...-0116", "field": "message", "append": true}
+{"action": "hover", "target": "menu", "x": 1220, "y": 1180}
+{"action": "drag", "from": {"x": 1180, "y": 1180}, "to": {"x": 1280, "y": 1280}, "target": "slider"}
+{"action": "click", "target": "checkbox", "x": 1210, "y": 1490, "checked": true}
+{"action": "submit", "target": "form", "formId": "login-0120"}
+{"action": "click", "target": "button", "x": 1310, "y": 1410}
+{"action": "click", "target": "link", "x": 1370, "y": 1470, "href": "/page2?sample=122"}
+{"action": "scroll", "direction": "down", "amount": 1730}
+{"action": "scroll", "direction": "up", "amount": 1440, "smooth": true}
+{"action": "type", "target": "input", "text": "Hello-0125", "field": "username"}
+{"action": "type", "target": "textarea", "text": "Long message...-0126", "field": "message", "append": true}
+{"action": "hover", "target": "menu", "x": 1320, "y": 1280}
+{"action": "drag", "from": {"x": 1280, "y": 1280}, "to": {"x": 1380, "y": 1380}, "target": "slider"}
+{"action": "click", "target": "checkbox", "x": 1310, "y": 1590, "checked": true}
+{"action": "submit", "target": "form", "formId": "login-0130"}
+{"action": "click", "target": "button", "x": 1410, "y": 1510}
+{"action": "click", "target": "link", "x": 1470, "y": 1570, "href": "/page2?sample=132"}
+{"action": "scroll", "direction": "down", "amount": 1830}
+{"action": "scroll", "direction": "up", "amount": 1540, "smooth": true}
+{"action": "type", "target": "input", "text": "Hello-0135", "field": "username"}
+{"action": "type", "target": "textarea", "text": "Long message...-0136", "field": "message", "append": true}
+{"action": "hover", "target": "menu", "x": 1420, "y": 1380}
+{"action": "drag", "from": {"x": 1380, "y": 1380}, "to": {"x": 1480, "y": 1480}, "target": "slider"}
+{"action": "click", "target": "checkbox", "x": 1410, "y": 1690, "checked": true}
+{"action": "submit", "target": "form", "formId": "login-0140"}
+{"action": "click", "target": "button", "x": 1510, "y": 1610}
+{"action": "click", "target": "link", "x": 1570, "y": 1670, "href": "/page2?sample=142"}
+{"action": "scroll", "direction": "down", "amount": 1930}
+{"action": "scroll", "direction": "up", "amount": 1640, "smooth": true}
+{"action": "type", "target": "input", "text": "Hello-0145", "field": "username"}
+{"action": "type", "target": "textarea", "text": "Long message...-0146", "field": "message", "append": true}
+{"action": "hover", "target": "menu", "x": 1520, "y": 1480}
+{"action": "drag", "from": {"x": 1480, "y": 1480}, "to": {"x": 1580, "y": 1580}, "target": "slider"}
+{"action": "click", "target": "checkbox", "x": 1510, "y": 1790, "checked": true}
+{"action": "submit", "target": "form", "formId": "login-0150"}
+{"action": "click", "target": "button", "x": 1610, "y": 1710}
+{"action": "click", "target": "link", "x": 1670, "y": 1770, "href": "/page2?sample=152"}
+{"action": "scroll", "direction": "down", "amount": 2030}
+{"action": "scroll", "direction": "up", "amount": 1740, "smooth": true}
+{"action": "type", "target": "input", "text": "Hello-0155", "field": "username"}
+{"action": "type", "target": "textarea", "text": "Long message...-0156", "field": "message", "append": true}
+{"action": "hover", "target": "menu", "x": 1620, "y": 1580}
+{"action": "drag", "from": {"x": 1580, "y": 1580}, "to": {"x": 1680, "y": 1680}, "target": "slider"}
+{"action": "click", "target": "checkbox", "x": 1610, "y": 1890, "checked": true}
+{"action": "submit", "target": "form", "formId": "login-0160"}
+{"action": "click", "target": "button", "x": 1710, "y": 1810}
+{"action": "click", "target": "link", "x": 1770, "y": 1870, "href": "/page2?sample=162"}
+{"action": "scroll", "direction": "down", "amount": 2130}
+{"action": "scroll", "direction": "up", "amount": 1840, "smooth": true}
+{"action": "type", "target": "input", "text": "Hello-0165", "field": "username"}
+{"action": "type", "target": "textarea", "text": "Long message...-0166", "field": "message", "append": true}
+{"action": "hover", "target": "menu", "x": 1720, "y": 1680}
+{"action": "drag", "from": {"x": 1680, "y": 1680}, "to": {"x": 1780, "y": 1780}, "target": "slider"}
+{"action": "click", "target": "checkbox", "x": 1710, "y": 1990, "checked": true}
+{"action": "submit", "target": "form", "formId": "login-0170"}
+{"action": "click", "target": "button", "x": 1810, "y": 1910}
+{"action": "click", "target": "link", "x": 1870, "y": 1970, "href": "/page2?sample=172"}
+{"action": "scroll", "direction": "down", "amount": 2230}
+{"action": "scroll", "direction": "up", "amount": 1940, "smooth": true}
+{"action": "type", "target": "input", "text": "Hello-0175", "field": "username"}
+{"action": "type", "target": "textarea", "text": "Long message...-0176", "field": "message", "append": true}
+{"action": "hover", "target": "menu", "x": 1820, "y": 1780}
+{"action": "drag", "from": {"x": 1780, "y": 1780}, "to": {"x": 1880, "y": 1880}, "target": "slider"}
+{"action": "click", "target": "checkbox", "x": 1810, "y": 2090, "checked": true}
+{"action": "submit", "target": "form", "formId": "login-0180"}
+{"action": "click", "target": "button", "x": 1910, "y": 2010}
+{"action": "click", "target": "link", "x": 1970, "y": 2070, "href": "/page2?sample=182"}
+{"action": "scroll", "direction": "down", "amount": 2330}
+{"action": "scroll", "direction": "up", "amount": 2040, "smooth": true}
+{"action": "type", "target": "input", "text": "Hello-0185", "field": "username"}
+{"action": "type", "target": "textarea", "text": "Long message...-0186", "field": "message", "append": true}
+{"action": "hover", "target": "menu", "x": 1920, "y": 1880}
+{"action": "drag", "from": {"x": 1880, "y": 1880}, "to": {"x": 1980, "y": 1980}, "target": "slider"}
+{"action": "click", "target": "checkbox", "x": 1910, "y": 2190, "checked": true}
+{"action": "submit", "target": "form", "formId": "login-0190"}
+{"action": "click", "target": "button", "x": 2010, "y": 2110}
+{"action": "click", "target": "link", "x": 2070, "y": 2170, "href": "/page2?sample=192"}
+{"action": "scroll", "direction": "down", "amount": 2430}
+{"action": "scroll", "direction": "up", "amount": 2140, "smooth": true}
+{"action": "type", "target": "input", "text": "Hello-0195", "field": "username"}
+{"action": "type", "target": "textarea", "text": "Long message...-0196", "field": "message", "append": true}
+{"action": "hover", "target": "menu", "x": 2020, "y": 1980}
+{"action": "drag", "from": {"x": 1980, "y": 1980}, "to": {"x": 2080, "y": 2080}, "target": "slider"}
+{"action": "click", "target": "checkbox", "x": 2010, "y": 2290, "checked": true}
+{"action": "submit", "target": "form", "formId": "login-0200"}

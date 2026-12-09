@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "currency": {
+      "type": "string",
+      "enum": [
+        "EUR",
+        "JPY",
+        "USD"
+      ]
+    },
+    "expires": {
+      "type": "date"
+    },
+    "features": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "fast",
+          "support"
+        ]
+      }
+    },
+    "price": {
+      "type": "double"
+    },
+    "region": {
+      "type": "string",
+      "enum": [
+        "asia",
+        "eu",
+        "us"
+      ]
+    },
+    "sku": {
+      "type": "string"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "premium",
+        "standard",
+        "trial"
+      ]
+    },
+    "vat": {
+      "type": "integer"
+    }
+  },
+  "required": [
+    "currency",
+    "price",
+    "region",
+    "sku",
+    "type"
+  ]
+}

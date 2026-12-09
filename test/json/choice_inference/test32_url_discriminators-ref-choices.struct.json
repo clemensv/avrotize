@@ -1,0 +1,120 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "choice",
+  "$extends": "#/definitions/DocumentBase",
+  "selector": "_context",
+  "choices": {
+    "https://schema.org/Event": {
+      "type": {
+        "$ref": "#/definitions/https___schema_org_Event"
+      }
+    },
+    "https://schema.org/Organization": {
+      "type": {
+        "$ref": "#/definitions/https___schema_org_Organization"
+      }
+    },
+    "https://schema.org/Person": {
+      "type": {
+        "$ref": "#/definitions/https___schema_org_Person"
+      }
+    },
+    "https://schema.org/Product": {
+      "type": {
+        "$ref": "#/definitions/https___schema_org_Product"
+      }
+    }
+  },
+  "definitions": {
+    "DocumentBase": {
+      "abstract": true,
+      "type": "object",
+      "name": "DocumentBase",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "_context": {
+          "type": "string",
+          "altnames": {
+            "json": "@context"
+          }
+        }
+      },
+      "required": [
+        "name"
+      ]
+    },
+    "https___schema_org_Event": {
+      "type": "object",
+      "name": "https___schema_org_Event",
+      "properties": {
+        "location": {
+          "type": "string"
+        },
+        "startDate": {
+          "type": "date"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "location",
+        "startDate"
+      ]
+    },
+    "https___schema_org_Organization": {
+      "type": "object",
+      "name": "https___schema_org_Organization",
+      "properties": {
+        "employees": {
+          "type": "integer"
+        },
+        "url": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "url"
+      ]
+    },
+    "https___schema_org_Person": {
+      "type": "object",
+      "name": "https___schema_org_Person",
+      "properties": {
+        "birthDate": {
+          "type": "date"
+        },
+        "email": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "email"
+      ]
+    },
+    "https___schema_org_Product": {
+      "type": "object",
+      "name": "https___schema_org_Product",
+      "properties": {
+        "brand": {
+          "type": "string"
+        },
+        "price": {
+          "type": "double"
+        },
+        "sku": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "price",
+        "sku"
+      ]
+    }
+  }
+}

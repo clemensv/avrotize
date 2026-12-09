@@ -1,0 +1,157 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "choice",
+  "$extends": "#/definitions/DocumentBase",
+  "selector": "type",
+  "choices": {
+    "create": {
+      "type": {
+        "$ref": "#/definitions/create"
+      }
+    },
+    "delete": {
+      "type": {
+        "$ref": "#/definitions/delete"
+      }
+    },
+    "update": {
+      "type": {
+        "$ref": "#/definitions/update"
+      }
+    }
+  },
+  "definitions": {
+    "DocumentBase": {
+      "abstract": true,
+      "type": "object",
+      "name": "DocumentBase",
+      "properties": {
+        "entity": {
+          "type": "string"
+        },
+        "schema": {
+          "type": "string"
+        },
+        "type": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "entity",
+        "schema"
+      ]
+    },
+    "create": {
+      "type": "object",
+      "name": "create",
+      "properties": {
+        "data": {
+          "type": "object",
+          "name": "create_data",
+          "properties": {
+            "count": {
+              "type": "integer"
+            },
+            "email": {
+              "type": "string"
+            },
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "name": "create_data_items",
+                "properties": {
+                  "qty": {
+                    "type": "integer"
+                  },
+                  "sku": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "qty",
+                  "sku"
+                ]
+              }
+            },
+            "name": {
+              "type": "string"
+            },
+            "product": {
+              "type": "string"
+            }
+          }
+        },
+        "metadata": {
+          "type": "object",
+          "name": "create_metadata",
+          "properties": {
+            "source": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "source"
+          ]
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "data"
+      ]
+    },
+    "delete": {
+      "type": "object",
+      "name": "delete",
+      "properties": {
+        "id": {
+          "type": "integer"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "id"
+      ]
+    },
+    "update": {
+      "type": "object",
+      "name": "update",
+      "properties": {
+        "data": {
+          "type": "object",
+          "name": "update_data",
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "status": {
+              "type": "string"
+            }
+          }
+        },
+        "id": {
+          "type": "integer"
+        },
+        "metadata": {
+          "type": "object",
+          "name": "update_metadata",
+          "properties": {
+            "source": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "source"
+          ]
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "data",
+        "id"
+      ]
+    }
+  }
+}

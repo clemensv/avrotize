@@ -6,3 +6,195 @@
 {"kind": "response", "status": 204}
 {"kind": "error", "code": "TIMEOUT", "message": "Connection timed out", "retryable": true}
 {"kind": "error", "code": "AUTH_FAILED", "message": "Invalid token", "retryable": false, "details": {"realm": "api"}}
+{"kind": "request", "method": "GET", "url": "/api/users?sample=9", "headers": {"accept": "application/json"}}
+{"kind": "request", "method": "POST", "url": "/api/users?sample=10", "body": {"name": "Alice-0010"}, "headers": {"content-type": "application/json"}}
+{"kind": "response", "status": 200, "body": {"id": 111, "name": "Alice-0011"}, "headers": {"content-type": "application/json"}}
+{"kind": "response", "status": 404, "error": "Not found"}
+{"kind": "request", "method": "DELETE", "url": "/api/users/1?sample=13"}
+{"kind": "response", "status": 204}
+{"kind": "error", "code": "TIMEOUT", "message": "Connection timed out-0015", "retryable": true}
+{"kind": "error", "code": "AUTH_FAILED", "message": "Invalid token-0016", "retryable": false, "details": {"realm": "api"}}
+{"kind": "request", "method": "GET", "url": "/api/users?sample=17", "headers": {"accept": "application/json"}}
+{"kind": "request", "method": "POST", "url": "/api/users?sample=18", "body": {"name": "Alice-0018"}, "headers": {"content-type": "application/json"}}
+{"kind": "response", "status": 200, "body": {"id": 191, "name": "Alice-0019"}, "headers": {"content-type": "application/json"}}
+{"kind": "response", "status": 404, "error": "Not found"}
+{"kind": "request", "method": "DELETE", "url": "/api/users/1?sample=21"}
+{"kind": "response", "status": 204}
+{"kind": "error", "code": "TIMEOUT", "message": "Connection timed out-0023", "retryable": true}
+{"kind": "error", "code": "AUTH_FAILED", "message": "Invalid token-0024", "retryable": false, "details": {"realm": "api"}}
+{"kind": "request", "method": "GET", "url": "/api/users?sample=25", "headers": {"accept": "application/json"}}
+{"kind": "request", "method": "POST", "url": "/api/users?sample=26", "body": {"name": "Alice-0026"}, "headers": {"content-type": "application/json"}}
+{"kind": "response", "status": 200, "body": {"id": 271, "name": "Alice-0027"}, "headers": {"content-type": "application/json"}}
+{"kind": "response", "status": 404, "error": "Not found"}
+{"kind": "request", "method": "DELETE", "url": "/api/users/1?sample=29"}
+{"kind": "response", "status": 204}
+{"kind": "error", "code": "TIMEOUT", "message": "Connection timed out-0031", "retryable": true}
+{"kind": "error", "code": "AUTH_FAILED", "message": "Invalid token-0032", "retryable": false, "details": {"realm": "api"}}
+{"kind": "request", "method": "GET", "url": "/api/users?sample=33", "headers": {"accept": "application/json"}}
+{"kind": "request", "method": "POST", "url": "/api/users?sample=34", "body": {"name": "Alice-0034"}, "headers": {"content-type": "application/json"}}
+{"kind": "response", "status": 200, "body": {"id": 351, "name": "Alice-0035"}, "headers": {"content-type": "application/json"}}
+{"kind": "response", "status": 404, "error": "Not found"}
+{"kind": "request", "method": "DELETE", "url": "/api/users/1?sample=37"}
+{"kind": "response", "status": 204}
+{"kind": "error", "code": "TIMEOUT", "message": "Connection timed out-0039", "retryable": true}
+{"kind": "error", "code": "AUTH_FAILED", "message": "Invalid token-0040", "retryable": false, "details": {"realm": "api"}}
+{"kind": "request", "method": "GET", "url": "/api/users?sample=41", "headers": {"accept": "application/json"}}
+{"kind": "request", "method": "POST", "url": "/api/users?sample=42", "body": {"name": "Alice-0042"}, "headers": {"content-type": "application/json"}}
+{"kind": "response", "status": 200, "body": {"id": 431, "name": "Alice-0043"}, "headers": {"content-type": "application/json"}}
+{"kind": "response", "status": 404, "error": "Not found"}
+{"kind": "request", "method": "DELETE", "url": "/api/users/1?sample=45"}
+{"kind": "response", "status": 204}
+{"kind": "error", "code": "TIMEOUT", "message": "Connection timed out-0047", "retryable": true}
+{"kind": "error", "code": "AUTH_FAILED", "message": "Invalid token-0048", "retryable": false, "details": {"realm": "api"}}
+{"kind": "request", "method": "GET", "url": "/api/users?sample=49", "headers": {"accept": "application/json"}}
+{"kind": "request", "method": "POST", "url": "/api/users?sample=50", "body": {"name": "Alice-0050"}, "headers": {"content-type": "application/json"}}
+{"kind": "response", "status": 200, "body": {"id": 511, "name": "Alice-0051"}, "headers": {"content-type": "application/json"}}
+{"kind": "response", "status": 404, "error": "Not found"}
+{"kind": "request", "method": "DELETE", "url": "/api/users/1?sample=53"}
+{"kind": "response", "status": 204}
+{"kind": "error", "code": "TIMEOUT", "message": "Connection timed out-0055", "retryable": true}
+{"kind": "error", "code": "AUTH_FAILED", "message": "Invalid token-0056", "retryable": false, "details": {"realm": "api"}}
+{"kind": "request", "method": "GET", "url": "/api/users?sample=57", "headers": {"accept": "application/json"}}
+{"kind": "request", "method": "POST", "url": "/api/users?sample=58", "body": {"name": "Alice-0058"}, "headers": {"content-type": "application/json"}}
+{"kind": "response", "status": 200, "body": {"id": 591, "name": "Alice-0059"}, "headers": {"content-type": "application/json"}}
+{"kind": "response", "status": 404, "error": "Not found"}
+{"kind": "request", "method": "DELETE", "url": "/api/users/1?sample=61"}
+{"kind": "response", "status": 204}
+{"kind": "error", "code": "TIMEOUT", "message": "Connection timed out-0063", "retryable": true}
+{"kind": "error", "code": "AUTH_FAILED", "message": "Invalid token-0064", "retryable": false, "details": {"realm": "api"}}
+{"kind": "request", "method": "GET", "url": "/api/users?sample=65", "headers": {"accept": "application/json"}}
+{"kind": "request", "method": "POST", "url": "/api/users?sample=66", "body": {"name": "Alice-0066"}, "headers": {"content-type": "application/json"}}
+{"kind": "response", "status": 200, "body": {"id": 671, "name": "Alice-0067"}, "headers": {"content-type": "application/json"}}
+{"kind": "response", "status": 404, "error": "Not found"}
+{"kind": "request", "method": "DELETE", "url": "/api/users/1?sample=69"}
+{"kind": "response", "status": 204}
+{"kind": "error", "code": "TIMEOUT", "message": "Connection timed out-0071", "retryable": true}
+{"kind": "error", "code": "AUTH_FAILED", "message": "Invalid token-0072", "retryable": false, "details": {"realm": "api"}}
+{"kind": "request", "method": "GET", "url": "/api/users?sample=73", "headers": {"accept": "application/json"}}
+{"kind": "request", "method": "POST", "url": "/api/users?sample=74", "body": {"name": "Alice-0074"}, "headers": {"content-type": "application/json"}}
+{"kind": "response", "status": 200, "body": {"id": 751, "name": "Alice-0075"}, "headers": {"content-type": "application/json"}}
+{"kind": "response", "status": 404, "error": "Not found"}
+{"kind": "request", "method": "DELETE", "url": "/api/users/1?sample=77"}
+{"kind": "response", "status": 204}
+{"kind": "error", "code": "TIMEOUT", "message": "Connection timed out-0079", "retryable": true}
+{"kind": "error", "code": "AUTH_FAILED", "message": "Invalid token-0080", "retryable": false, "details": {"realm": "api"}}
+{"kind": "request", "method": "GET", "url": "/api/users?sample=81", "headers": {"accept": "application/json"}}
+{"kind": "request", "method": "POST", "url": "/api/users?sample=82", "body": {"name": "Alice-0082"}, "headers": {"content-type": "application/json"}}
+{"kind": "response", "status": 200, "body": {"id": 831, "name": "Alice-0083"}, "headers": {"content-type": "application/json"}}
+{"kind": "response", "status": 404, "error": "Not found"}
+{"kind": "request", "method": "DELETE", "url": "/api/users/1?sample=85"}
+{"kind": "response", "status": 204}
+{"kind": "error", "code": "TIMEOUT", "message": "Connection timed out-0087", "retryable": true}
+{"kind": "error", "code": "AUTH_FAILED", "message": "Invalid token-0088", "retryable": false, "details": {"realm": "api"}}
+{"kind": "request", "method": "GET", "url": "/api/users?sample=89", "headers": {"accept": "application/json"}}
+{"kind": "request", "method": "POST", "url": "/api/users?sample=90", "body": {"name": "Alice-0090"}, "headers": {"content-type": "application/json"}}
+{"kind": "response", "status": 200, "body": {"id": 911, "name": "Alice-0091"}, "headers": {"content-type": "application/json"}}
+{"kind": "response", "status": 404, "error": "Not found"}
+{"kind": "request", "method": "DELETE", "url": "/api/users/1?sample=93"}
+{"kind": "response", "status": 204}
+{"kind": "error", "code": "TIMEOUT", "message": "Connection timed out-0095", "retryable": true}
+{"kind": "error", "code": "AUTH_FAILED", "message": "Invalid token-0096", "retryable": false, "details": {"realm": "api"}}
+{"kind": "request", "method": "GET", "url": "/api/users?sample=97", "headers": {"accept": "application/json"}}
+{"kind": "request", "method": "POST", "url": "/api/users?sample=98", "body": {"name": "Alice-0098"}, "headers": {"content-type": "application/json"}}
+{"kind": "response", "status": 200, "body": {"id": 991, "name": "Alice-0099"}, "headers": {"content-type": "application/json"}}
+{"kind": "response", "status": 404, "error": "Not found"}
+{"kind": "request", "method": "DELETE", "url": "/api/users/1?sample=101"}
+{"kind": "response", "status": 204}
+{"kind": "error", "code": "TIMEOUT", "message": "Connection timed out-0103", "retryable": true}
+{"kind": "error", "code": "AUTH_FAILED", "message": "Invalid token-0104", "retryable": false, "details": {"realm": "api"}}
+{"kind": "request", "method": "GET", "url": "/api/users?sample=105", "headers": {"accept": "application/json"}}
+{"kind": "request", "method": "POST", "url": "/api/users?sample=106", "body": {"name": "Alice-0106"}, "headers": {"content-type": "application/json"}}
+{"kind": "response", "status": 200, "body": {"id": 1071, "name": "Alice-0107"}, "headers": {"content-type": "application/json"}}
+{"kind": "response", "status": 404, "error": "Not found"}
+{"kind": "request", "method": "DELETE", "url": "/api/users/1?sample=109"}
+{"kind": "response", "status": 204}
+{"kind": "error", "code": "TIMEOUT", "message": "Connection timed out-0111", "retryable": true}
+{"kind": "error", "code": "AUTH_FAILED", "message": "Invalid token-0112", "retryable": false, "details": {"realm": "api"}}
+{"kind": "request", "method": "GET", "url": "/api/users?sample=113", "headers": {"accept": "application/json"}}
+{"kind": "request", "method": "POST", "url": "/api/users?sample=114", "body": {"name": "Alice-0114"}, "headers": {"content-type": "application/json"}}
+{"kind": "response", "status": 200, "body": {"id": 1151, "name": "Alice-0115"}, "headers": {"content-type": "application/json"}}
+{"kind": "response", "status": 404, "error": "Not found"}
+{"kind": "request", "method": "DELETE", "url": "/api/users/1?sample=117"}
+{"kind": "response", "status": 204}
+{"kind": "error", "code": "TIMEOUT", "message": "Connection timed out-0119", "retryable": true}
+{"kind": "error", "code": "AUTH_FAILED", "message": "Invalid token-0120", "retryable": false, "details": {"realm": "api"}}
+{"kind": "request", "method": "GET", "url": "/api/users?sample=121", "headers": {"accept": "application/json"}}
+{"kind": "request", "method": "POST", "url": "/api/users?sample=122", "body": {"name": "Alice-0122"}, "headers": {"content-type": "application/json"}}
+{"kind": "response", "status": 200, "body": {"id": 1231, "name": "Alice-0123"}, "headers": {"content-type": "application/json"}}
+{"kind": "response", "status": 404, "error": "Not found"}
+{"kind": "request", "method": "DELETE", "url": "/api/users/1?sample=125"}
+{"kind": "response", "status": 204}
+{"kind": "error", "code": "TIMEOUT", "message": "Connection timed out-0127", "retryable": true}
+{"kind": "error", "code": "AUTH_FAILED", "message": "Invalid token-0128", "retryable": false, "details": {"realm": "api"}}
+{"kind": "request", "method": "GET", "url": "/api/users?sample=129", "headers": {"accept": "application/json"}}
+{"kind": "request", "method": "POST", "url": "/api/users?sample=130", "body": {"name": "Alice-0130"}, "headers": {"content-type": "application/json"}}
+{"kind": "response", "status": 200, "body": {"id": 1311, "name": "Alice-0131"}, "headers": {"content-type": "application/json"}}
+{"kind": "response", "status": 404, "error": "Not found"}
+{"kind": "request", "method": "DELETE", "url": "/api/users/1?sample=133"}
+{"kind": "response", "status": 204}
+{"kind": "error", "code": "TIMEOUT", "message": "Connection timed out-0135", "retryable": true}
+{"kind": "error", "code": "AUTH_FAILED", "message": "Invalid token-0136", "retryable": false, "details": {"realm": "api"}}
+{"kind": "request", "method": "GET", "url": "/api/users?sample=137", "headers": {"accept": "application/json"}}
+{"kind": "request", "method": "POST", "url": "/api/users?sample=138", "body": {"name": "Alice-0138"}, "headers": {"content-type": "application/json"}}
+{"kind": "response", "status": 200, "body": {"id": 1391, "name": "Alice-0139"}, "headers": {"content-type": "application/json"}}
+{"kind": "response", "status": 404, "error": "Not found"}
+{"kind": "request", "method": "DELETE", "url": "/api/users/1?sample=141"}
+{"kind": "response", "status": 204}
+{"kind": "error", "code": "TIMEOUT", "message": "Connection timed out-0143", "retryable": true}
+{"kind": "error", "code": "AUTH_FAILED", "message": "Invalid token-0144", "retryable": false, "details": {"realm": "api"}}
+{"kind": "request", "method": "GET", "url": "/api/users?sample=145", "headers": {"accept": "application/json"}}
+{"kind": "request", "method": "POST", "url": "/api/users?sample=146", "body": {"name": "Alice-0146"}, "headers": {"content-type": "application/json"}}
+{"kind": "response", "status": 200, "body": {"id": 1471, "name": "Alice-0147"}, "headers": {"content-type": "application/json"}}
+{"kind": "response", "status": 404, "error": "Not found"}
+{"kind": "request", "method": "DELETE", "url": "/api/users/1?sample=149"}
+{"kind": "response", "status": 204}
+{"kind": "error", "code": "TIMEOUT", "message": "Connection timed out-0151", "retryable": true}
+{"kind": "error", "code": "AUTH_FAILED", "message": "Invalid token-0152", "retryable": false, "details": {"realm": "api"}}
+{"kind": "request", "method": "GET", "url": "/api/users?sample=153", "headers": {"accept": "application/json"}}
+{"kind": "request", "method": "POST", "url": "/api/users?sample=154", "body": {"name": "Alice-0154"}, "headers": {"content-type": "application/json"}}
+{"kind": "response", "status": 200, "body": {"id": 1551, "name": "Alice-0155"}, "headers": {"content-type": "application/json"}}
+{"kind": "response", "status": 404, "error": "Not found"}
+{"kind": "request", "method": "DELETE", "url": "/api/users/1?sample=157"}
+{"kind": "response", "status": 204}
+{"kind": "error", "code": "TIMEOUT", "message": "Connection timed out-0159", "retryable": true}
+{"kind": "error", "code": "AUTH_FAILED", "message": "Invalid token-0160", "retryable": false, "details": {"realm": "api"}}
+{"kind": "request", "method": "GET", "url": "/api/users?sample=161", "headers": {"accept": "application/json"}}
+{"kind": "request", "method": "POST", "url": "/api/users?sample=162", "body": {"name": "Alice-0162"}, "headers": {"content-type": "application/json"}}
+{"kind": "response", "status": 200, "body": {"id": 1631, "name": "Alice-0163"}, "headers": {"content-type": "application/json"}}
+{"kind": "response", "status": 404, "error": "Not found"}
+{"kind": "request", "method": "DELETE", "url": "/api/users/1?sample=165"}
+{"kind": "response", "status": 204}
+{"kind": "error", "code": "TIMEOUT", "message": "Connection timed out-0167", "retryable": true}
+{"kind": "error", "code": "AUTH_FAILED", "message": "Invalid token-0168", "retryable": false, "details": {"realm": "api"}}
+{"kind": "request", "method": "GET", "url": "/api/users?sample=169", "headers": {"accept": "application/json"}}
+{"kind": "request", "method": "POST", "url": "/api/users?sample=170", "body": {"name": "Alice-0170"}, "headers": {"content-type": "application/json"}}
+{"kind": "response", "status": 200, "body": {"id": 1711, "name": "Alice-0171"}, "headers": {"content-type": "application/json"}}
+{"kind": "response", "status": 404, "error": "Not found"}
+{"kind": "request", "method": "DELETE", "url": "/api/users/1?sample=173"}
+{"kind": "response", "status": 204}
+{"kind": "error", "code": "TIMEOUT", "message": "Connection timed out-0175", "retryable": true}
+{"kind": "error", "code": "AUTH_FAILED", "message": "Invalid token-0176", "retryable": false, "details": {"realm": "api"}}
+{"kind": "request", "method": "GET", "url": "/api/users?sample=177", "headers": {"accept": "application/json"}}
+{"kind": "request", "method": "POST", "url": "/api/users?sample=178", "body": {"name": "Alice-0178"}, "headers": {"content-type": "application/json"}}
+{"kind": "response", "status": 200, "body": {"id": 1791, "name": "Alice-0179"}, "headers": {"content-type": "application/json"}}
+{"kind": "response", "status": 404, "error": "Not found"}
+{"kind": "request", "method": "DELETE", "url": "/api/users/1?sample=181"}
+{"kind": "response", "status": 204}
+{"kind": "error", "code": "TIMEOUT", "message": "Connection timed out-0183", "retryable": true}
+{"kind": "error", "code": "AUTH_FAILED", "message": "Invalid token-0184", "retryable": false, "details": {"realm": "api"}}
+{"kind": "request", "method": "GET", "url": "/api/users?sample=185", "headers": {"accept": "application/json"}}
+{"kind": "request", "method": "POST", "url": "/api/users?sample=186", "body": {"name": "Alice-0186"}, "headers": {"content-type": "application/json"}}
+{"kind": "response", "status": 200, "body": {"id": 1871, "name": "Alice-0187"}, "headers": {"content-type": "application/json"}}
+{"kind": "response", "status": 404, "error": "Not found"}
+{"kind": "request", "method": "DELETE", "url": "/api/users/1?sample=189"}
+{"kind": "response", "status": 204}
+{"kind": "error", "code": "TIMEOUT", "message": "Connection timed out-0191", "retryable": true}
+{"kind": "error", "code": "AUTH_FAILED", "message": "Invalid token-0192", "retryable": false, "details": {"realm": "api"}}
+{"kind": "request", "method": "GET", "url": "/api/users?sample=193", "headers": {"accept": "application/json"}}
+{"kind": "request", "method": "POST", "url": "/api/users?sample=194", "body": {"name": "Alice-0194"}, "headers": {"content-type": "application/json"}}
+{"kind": "response", "status": 200, "body": {"id": 1951, "name": "Alice-0195"}, "headers": {"content-type": "application/json"}}
+{"kind": "response", "status": 404, "error": "Not found"}
+{"kind": "request", "method": "DELETE", "url": "/api/users/1?sample=197"}
+{"kind": "response", "status": 204}
+{"kind": "error", "code": "TIMEOUT", "message": "Connection timed out-0199", "retryable": true}
+{"kind": "error", "code": "AUTH_FAILED", "message": "Invalid token-0200", "retryable": false, "details": {"realm": "api"}}

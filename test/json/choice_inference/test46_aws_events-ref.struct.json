@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "account": {
+      "type": "string"
+    },
+    "detail": {
+      "type": "object",
+      "name": "Document_detail",
+      "properties": {
+        "amount": {
+          "type": "double"
+        },
+        "bucket": {
+          "type": "string"
+        },
+        "duration": {
+          "type": "integer"
+        },
+        "functionName": {
+          "type": "string"
+        },
+        "instance_id": {
+          "type": "string",
+          "altnames": {
+            "json": "instance-id"
+          }
+        },
+        "key": {
+          "type": "string"
+        },
+        "orderId": {
+          "type": "integer"
+        },
+        "size": {
+          "type": "integer"
+        },
+        "state": {
+          "type": "string"
+        },
+        "success": {
+          "type": "boolean"
+        }
+      }
+    },
+    "detail_type": {
+      "type": "string",
+      "altnames": {
+        "json": "detail-type"
+      }
+    },
+    "region": {
+      "type": "string"
+    },
+    "source": {
+      "type": "string"
+    },
+    "time": {
+      "type": "datetime"
+    }
+  },
+  "required": [
+    "detail",
+    "detail_type",
+    "region",
+    "source",
+    "time"
+  ]
+}

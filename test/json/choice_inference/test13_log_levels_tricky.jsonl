@@ -6,3 +6,195 @@
 {"level": "info", "msg": "Request", "pid": 1234, "method": "GET", "path": "/api"}
 {"level": "warn", "msg": "Retry", "pid": 1234, "attempt": 2, "max": 3}
 {"level": "error", "msg": "Crash", "pid": 1234, "error": {"code": "E999"}, "fatal": true}
+{"level": "info", "msg": "Started-0009", "pid": 1324}
+{"level": "info", "msg": "Connected-0010", "pid": 1334, "host": "localhost"}
+{"level": "warn", "msg": "Slow query-0011", "pid": 1344, "duration_ms": 5110, "query": "SELECT *-0011"}
+{"level": "error", "msg": "Failed-0012", "pid": 1354, "error": {"code": "E001", "stack": "..."}}
+{"level": "debug", "msg": "Cache hit-0013", "pid": 1364, "key": "user:1-0013", "ttl": 430}
+{"level": "info", "msg": "Request-0014", "pid": 1374, "method": "GET", "path": "/api"}
+{"level": "warn", "msg": "Retry-0015", "pid": 1384, "attempt": 152, "max": 3}
+{"level": "error", "msg": "Crash-0016", "pid": 1394, "error": {"code": "E999"}, "fatal": true}
+{"level": "info", "msg": "Started-0017", "pid": 1404}
+{"level": "info", "msg": "Connected-0018", "pid": 1414, "host": "localhost"}
+{"level": "warn", "msg": "Slow query-0019", "pid": 1424, "duration_ms": 5190, "query": "SELECT *-0019"}
+{"level": "error", "msg": "Failed-0020", "pid": 1434, "error": {"code": "E001", "stack": "..."}}
+{"level": "debug", "msg": "Cache hit-0021", "pid": 1444, "key": "user:1-0021", "ttl": 510}
+{"level": "info", "msg": "Request-0022", "pid": 1454, "method": "GET", "path": "/api"}
+{"level": "warn", "msg": "Retry-0023", "pid": 1464, "attempt": 232, "max": 3}
+{"level": "error", "msg": "Crash-0024", "pid": 1474, "error": {"code": "E999"}, "fatal": true}
+{"level": "info", "msg": "Started-0025", "pid": 1484}
+{"level": "info", "msg": "Connected-0026", "pid": 1494, "host": "localhost"}
+{"level": "warn", "msg": "Slow query-0027", "pid": 1504, "duration_ms": 5270, "query": "SELECT *-0027"}
+{"level": "error", "msg": "Failed-0028", "pid": 1514, "error": {"code": "E001", "stack": "..."}}
+{"level": "debug", "msg": "Cache hit-0029", "pid": 1524, "key": "user:1-0029", "ttl": 590}
+{"level": "info", "msg": "Request-0030", "pid": 1534, "method": "GET", "path": "/api"}
+{"level": "warn", "msg": "Retry-0031", "pid": 1544, "attempt": 312, "max": 3}
+{"level": "error", "msg": "Crash-0032", "pid": 1554, "error": {"code": "E999"}, "fatal": true}
+{"level": "info", "msg": "Started-0033", "pid": 1564}
+{"level": "info", "msg": "Connected-0034", "pid": 1574, "host": "localhost"}
+{"level": "warn", "msg": "Slow query-0035", "pid": 1584, "duration_ms": 5350, "query": "SELECT *-0035"}
+{"level": "error", "msg": "Failed-0036", "pid": 1594, "error": {"code": "E001", "stack": "..."}}
+{"level": "debug", "msg": "Cache hit-0037", "pid": 1604, "key": "user:1-0037", "ttl": 670}
+{"level": "info", "msg": "Request-0038", "pid": 1614, "method": "GET", "path": "/api"}
+{"level": "warn", "msg": "Retry-0039", "pid": 1624, "attempt": 392, "max": 3}
+{"level": "error", "msg": "Crash-0040", "pid": 1634, "error": {"code": "E999"}, "fatal": true}
+{"level": "info", "msg": "Started-0041", "pid": 1644}
+{"level": "info", "msg": "Connected-0042", "pid": 1654, "host": "localhost"}
+{"level": "warn", "msg": "Slow query-0043", "pid": 1664, "duration_ms": 5430, "query": "SELECT *-0043"}
+{"level": "error", "msg": "Failed-0044", "pid": 1674, "error": {"code": "E001", "stack": "..."}}
+{"level": "debug", "msg": "Cache hit-0045", "pid": 1684, "key": "user:1-0045", "ttl": 750}
+{"level": "info", "msg": "Request-0046", "pid": 1694, "method": "GET", "path": "/api"}
+{"level": "warn", "msg": "Retry-0047", "pid": 1704, "attempt": 472, "max": 3}
+{"level": "error", "msg": "Crash-0048", "pid": 1714, "error": {"code": "E999"}, "fatal": true}
+{"level": "info", "msg": "Started-0049", "pid": 1724}
+{"level": "info", "msg": "Connected-0050", "pid": 1734, "host": "localhost"}
+{"level": "warn", "msg": "Slow query-0051", "pid": 1744, "duration_ms": 5510, "query": "SELECT *-0051"}
+{"level": "error", "msg": "Failed-0052", "pid": 1754, "error": {"code": "E001", "stack": "..."}}
+{"level": "debug", "msg": "Cache hit-0053", "pid": 1764, "key": "user:1-0053", "ttl": 830}
+{"level": "info", "msg": "Request-0054", "pid": 1774, "method": "GET", "path": "/api"}
+{"level": "warn", "msg": "Retry-0055", "pid": 1784, "attempt": 552, "max": 3}
+{"level": "error", "msg": "Crash-0056", "pid": 1794, "error": {"code": "E999"}, "fatal": true}
+{"level": "info", "msg": "Started-0057", "pid": 1804}
+{"level": "info", "msg": "Connected-0058", "pid": 1814, "host": "localhost"}
+{"level": "warn", "msg": "Slow query-0059", "pid": 1824, "duration_ms": 5590, "query": "SELECT *-0059"}
+{"level": "error", "msg": "Failed-0060", "pid": 1834, "error": {"code": "E001", "stack": "..."}}
+{"level": "debug", "msg": "Cache hit-0061", "pid": 1844, "key": "user:1-0061", "ttl": 910}
+{"level": "info", "msg": "Request-0062", "pid": 1854, "method": "GET", "path": "/api"}
+{"level": "warn", "msg": "Retry-0063", "pid": 1864, "attempt": 632, "max": 3}
+{"level": "error", "msg": "Crash-0064", "pid": 1874, "error": {"code": "E999"}, "fatal": true}
+{"level": "info", "msg": "Started-0065", "pid": 1884}
+{"level": "info", "msg": "Connected-0066", "pid": 1894, "host": "localhost"}
+{"level": "warn", "msg": "Slow query-0067", "pid": 1904, "duration_ms": 5670, "query": "SELECT *-0067"}
+{"level": "error", "msg": "Failed-0068", "pid": 1914, "error": {"code": "E001", "stack": "..."}}
+{"level": "debug", "msg": "Cache hit-0069", "pid": 1924, "key": "user:1-0069", "ttl": 990}
+{"level": "info", "msg": "Request-0070", "pid": 1934, "method": "GET", "path": "/api"}
+{"level": "warn", "msg": "Retry-0071", "pid": 1944, "attempt": 712, "max": 3}
+{"level": "error", "msg": "Crash-0072", "pid": 1954, "error": {"code": "E999"}, "fatal": true}
+{"level": "info", "msg": "Started-0073", "pid": 1964}
+{"level": "info", "msg": "Connected-0074", "pid": 1974, "host": "localhost"}
+{"level": "warn", "msg": "Slow query-0075", "pid": 1984, "duration_ms": 5750, "query": "SELECT *-0075"}
+{"level": "error", "msg": "Failed-0076", "pid": 1994, "error": {"code": "E001", "stack": "..."}}
+{"level": "debug", "msg": "Cache hit-0077", "pid": 2004, "key": "user:1-0077", "ttl": 1070}
+{"level": "info", "msg": "Request-0078", "pid": 2014, "method": "GET", "path": "/api"}
+{"level": "warn", "msg": "Retry-0079", "pid": 2024, "attempt": 792, "max": 3}
+{"level": "error", "msg": "Crash-0080", "pid": 2034, "error": {"code": "E999"}, "fatal": true}
+{"level": "info", "msg": "Started-0081", "pid": 2044}
+{"level": "info", "msg": "Connected-0082", "pid": 2054, "host": "localhost"}
+{"level": "warn", "msg": "Slow query-0083", "pid": 2064, "duration_ms": 5830, "query": "SELECT *-0083"}
+{"level": "error", "msg": "Failed-0084", "pid": 2074, "error": {"code": "E001", "stack": "..."}}
+{"level": "debug", "msg": "Cache hit-0085", "pid": 2084, "key": "user:1-0085", "ttl": 1150}
+{"level": "info", "msg": "Request-0086", "pid": 2094, "method": "GET", "path": "/api"}
+{"level": "warn", "msg": "Retry-0087", "pid": 2104, "attempt": 872, "max": 3}
+{"level": "error", "msg": "Crash-0088", "pid": 2114, "error": {"code": "E999"}, "fatal": true}
+{"level": "info", "msg": "Started-0089", "pid": 2124}
+{"level": "info", "msg": "Connected-0090", "pid": 2134, "host": "localhost"}
+{"level": "warn", "msg": "Slow query-0091", "pid": 2144, "duration_ms": 5910, "query": "SELECT *-0091"}
+{"level": "error", "msg": "Failed-0092", "pid": 2154, "error": {"code": "E001", "stack": "..."}}
+{"level": "debug", "msg": "Cache hit-0093", "pid": 2164, "key": "user:1-0093", "ttl": 1230}
+{"level": "info", "msg": "Request-0094", "pid": 2174, "method": "GET", "path": "/api"}
+{"level": "warn", "msg": "Retry-0095", "pid": 2184, "attempt": 952, "max": 3}
+{"level": "error", "msg": "Crash-0096", "pid": 2194, "error": {"code": "E999"}, "fatal": true}
+{"level": "info", "msg": "Started-0097", "pid": 2204}
+{"level": "info", "msg": "Connected-0098", "pid": 2214, "host": "localhost"}
+{"level": "warn", "msg": "Slow query-0099", "pid": 2224, "duration_ms": 5990, "query": "SELECT *-0099"}
+{"level": "error", "msg": "Failed-0100", "pid": 2234, "error": {"code": "E001", "stack": "..."}}
+{"level": "debug", "msg": "Cache hit-0101", "pid": 2244, "key": "user:1-0101", "ttl": 1310}
+{"level": "info", "msg": "Request-0102", "pid": 2254, "method": "GET", "path": "/api"}
+{"level": "warn", "msg": "Retry-0103", "pid": 2264, "attempt": 1032, "max": 3}
+{"level": "error", "msg": "Crash-0104", "pid": 2274, "error": {"code": "E999"}, "fatal": true}
+{"level": "info", "msg": "Started-0105", "pid": 2284}
+{"level": "info", "msg": "Connected-0106", "pid": 2294, "host": "localhost"}
+{"level": "warn", "msg": "Slow query-0107", "pid": 2304, "duration_ms": 6070, "query": "SELECT *-0107"}
+{"level": "error", "msg": "Failed-0108", "pid": 2314, "error": {"code": "E001", "stack": "..."}}
+{"level": "debug", "msg": "Cache hit-0109", "pid": 2324, "key": "user:1-0109", "ttl": 1390}
+{"level": "info", "msg": "Request-0110", "pid": 2334, "method": "GET", "path": "/api"}
+{"level": "warn", "msg": "Retry-0111", "pid": 2344, "attempt": 1112, "max": 3}
+{"level": "error", "msg": "Crash-0112", "pid": 2354, "error": {"code": "E999"}, "fatal": true}
+{"level": "info", "msg": "Started-0113", "pid": 2364}
+{"level": "info", "msg": "Connected-0114", "pid": 2374, "host": "localhost"}
+{"level": "warn", "msg": "Slow query-0115", "pid": 2384, "duration_ms": 6150, "query": "SELECT *-0115"}
+{"level": "error", "msg": "Failed-0116", "pid": 2394, "error": {"code": "E001", "stack": "..."}}
+{"level": "debug", "msg": "Cache hit-0117", "pid": 2404, "key": "user:1-0117", "ttl": 1470}
+{"level": "info", "msg": "Request-0118", "pid": 2414, "method": "GET", "path": "/api"}
+{"level": "warn", "msg": "Retry-0119", "pid": 2424, "attempt": 1192, "max": 3}
+{"level": "error", "msg": "Crash-0120", "pid": 2434, "error": {"code": "E999"}, "fatal": true}
+{"level": "info", "msg": "Started-0121", "pid": 2444}
+{"level": "info", "msg": "Connected-0122", "pid": 2454, "host": "localhost"}
+{"level": "warn", "msg": "Slow query-0123", "pid": 2464, "duration_ms": 6230, "query": "SELECT *-0123"}
+{"level": "error", "msg": "Failed-0124", "pid": 2474, "error": {"code": "E001", "stack": "..."}}
+{"level": "debug", "msg": "Cache hit-0125", "pid": 2484, "key": "user:1-0125", "ttl": 1550}
+{"level": "info", "msg": "Request-0126", "pid": 2494, "method": "GET", "path": "/api"}
+{"level": "warn", "msg": "Retry-0127", "pid": 2504, "attempt": 1272, "max": 3}
+{"level": "error", "msg": "Crash-0128", "pid": 2514, "error": {"code": "E999"}, "fatal": true}
+{"level": "info", "msg": "Started-0129", "pid": 2524}
+{"level": "info", "msg": "Connected-0130", "pid": 2534, "host": "localhost"}
+{"level": "warn", "msg": "Slow query-0131", "pid": 2544, "duration_ms": 6310, "query": "SELECT *-0131"}
+{"level": "error", "msg": "Failed-0132", "pid": 2554, "error": {"code": "E001", "stack": "..."}}
+{"level": "debug", "msg": "Cache hit-0133", "pid": 2564, "key": "user:1-0133", "ttl": 1630}
+{"level": "info", "msg": "Request-0134", "pid": 2574, "method": "GET", "path": "/api"}
+{"level": "warn", "msg": "Retry-0135", "pid": 2584, "attempt": 1352, "max": 3}
+{"level": "error", "msg": "Crash-0136", "pid": 2594, "error": {"code": "E999"}, "fatal": true}
+{"level": "info", "msg": "Started-0137", "pid": 2604}
+{"level": "info", "msg": "Connected-0138", "pid": 2614, "host": "localhost"}
+{"level": "warn", "msg": "Slow query-0139", "pid": 2624, "duration_ms": 6390, "query": "SELECT *-0139"}
+{"level": "error", "msg": "Failed-0140", "pid": 2634, "error": {"code": "E001", "stack": "..."}}
+{"level": "debug", "msg": "Cache hit-0141", "pid": 2644, "key": "user:1-0141", "ttl": 1710}
+{"level": "info", "msg": "Request-0142", "pid": 2654, "method": "GET", "path": "/api"}
+{"level": "warn", "msg": "Retry-0143", "pid": 2664, "attempt": 1432, "max": 3}
+{"level": "error", "msg": "Crash-0144", "pid": 2674, "error": {"code": "E999"}, "fatal": true}
+{"level": "info", "msg": "Started-0145", "pid": 2684}
+{"level": "info", "msg": "Connected-0146", "pid": 2694, "host": "localhost"}
+{"level": "warn", "msg": "Slow query-0147", "pid": 2704, "duration_ms": 6470, "query": "SELECT *-0147"}
+{"level": "error", "msg": "Failed-0148", "pid": 2714, "error": {"code": "E001", "stack": "..."}}
+{"level": "debug", "msg": "Cache hit-0149", "pid": 2724, "key": "user:1-0149", "ttl": 1790}
+{"level": "info", "msg": "Request-0150", "pid": 2734, "method": "GET", "path": "/api"}
+{"level": "warn", "msg": "Retry-0151", "pid": 2744, "attempt": 1512, "max": 3}
+{"level": "error", "msg": "Crash-0152", "pid": 2754, "error": {"code": "E999"}, "fatal": true}
+{"level": "info", "msg": "Started-0153", "pid": 2764}
+{"level": "info", "msg": "Connected-0154", "pid": 2774, "host": "localhost"}
+{"level": "warn", "msg": "Slow query-0155", "pid": 2784, "duration_ms": 6550, "query": "SELECT *-0155"}
+{"level": "error", "msg": "Failed-0156", "pid": 2794, "error": {"code": "E001", "stack": "..."}}
+{"level": "debug", "msg": "Cache hit-0157", "pid": 2804, "key": "user:1-0157", "ttl": 1870}
+{"level": "info", "msg": "Request-0158", "pid": 2814, "method": "GET", "path": "/api"}
+{"level": "warn", "msg": "Retry-0159", "pid": 2824, "attempt": 1592, "max": 3}
+{"level": "error", "msg": "Crash-0160", "pid": 2834, "error": {"code": "E999"}, "fatal": true}
+{"level": "info", "msg": "Started-0161", "pid": 2844}
+{"level": "info", "msg": "Connected-0162", "pid": 2854, "host": "localhost"}
+{"level": "warn", "msg": "Slow query-0163", "pid": 2864, "duration_ms": 6630, "query": "SELECT *-0163"}
+{"level": "error", "msg": "Failed-0164", "pid": 2874, "error": {"code": "E001", "stack": "..."}}
+{"level": "debug", "msg": "Cache hit-0165", "pid": 2884, "key": "user:1-0165", "ttl": 1950}
+{"level": "info", "msg": "Request-0166", "pid": 2894, "method": "GET", "path": "/api"}
+{"level": "warn", "msg": "Retry-0167", "pid": 2904, "attempt": 1672, "max": 3}
+{"level": "error", "msg": "Crash-0168", "pid": 2914, "error": {"code": "E999"}, "fatal": true}
+{"level": "info", "msg": "Started-0169", "pid": 2924}
+{"level": "info", "msg": "Connected-0170", "pid": 2934, "host": "localhost"}
+{"level": "warn", "msg": "Slow query-0171", "pid": 2944, "duration_ms": 6710, "query": "SELECT *-0171"}
+{"level": "error", "msg": "Failed-0172", "pid": 2954, "error": {"code": "E001", "stack": "..."}}
+{"level": "debug", "msg": "Cache hit-0173", "pid": 2964, "key": "user:1-0173", "ttl": 2030}
+{"level": "info", "msg": "Request-0174", "pid": 2974, "method": "GET", "path": "/api"}
+{"level": "warn", "msg": "Retry-0175", "pid": 2984, "attempt": 1752, "max": 3}
+{"level": "error", "msg": "Crash-0176", "pid": 2994, "error": {"code": "E999"}, "fatal": true}
+{"level": "info", "msg": "Started-0177", "pid": 3004}
+{"level": "info", "msg": "Connected-0178", "pid": 3014, "host": "localhost"}
+{"level": "warn", "msg": "Slow query-0179", "pid": 3024, "duration_ms": 6790, "query": "SELECT *-0179"}
+{"level": "error", "msg": "Failed-0180", "pid": 3034, "error": {"code": "E001", "stack": "..."}}
+{"level": "debug", "msg": "Cache hit-0181", "pid": 3044, "key": "user:1-0181", "ttl": 2110}
+{"level": "info", "msg": "Request-0182", "pid": 3054, "method": "GET", "path": "/api"}
+{"level": "warn", "msg": "Retry-0183", "pid": 3064, "attempt": 1832, "max": 3}
+{"level": "error", "msg": "Crash-0184", "pid": 3074, "error": {"code": "E999"}, "fatal": true}
+{"level": "info", "msg": "Started-0185", "pid": 3084}
+{"level": "info", "msg": "Connected-0186", "pid": 3094, "host": "localhost"}
+{"level": "warn", "msg": "Slow query-0187", "pid": 3104, "duration_ms": 6870, "query": "SELECT *-0187"}
+{"level": "error", "msg": "Failed-0188", "pid": 3114, "error": {"code": "E001", "stack": "..."}}
+{"level": "debug", "msg": "Cache hit-0189", "pid": 3124, "key": "user:1-0189", "ttl": 2190}
+{"level": "info", "msg": "Request-0190", "pid": 3134, "method": "GET", "path": "/api"}
+{"level": "warn", "msg": "Retry-0191", "pid": 3144, "attempt": 1912, "max": 3}
+{"level": "error", "msg": "Crash-0192", "pid": 3154, "error": {"code": "E999"}, "fatal": true}
+{"level": "info", "msg": "Started-0193", "pid": 3164}
+{"level": "info", "msg": "Connected-0194", "pid": 3174, "host": "localhost"}
+{"level": "warn", "msg": "Slow query-0195", "pid": 3184, "duration_ms": 6950, "query": "SELECT *-0195"}
+{"level": "error", "msg": "Failed-0196", "pid": 3194, "error": {"code": "E001", "stack": "..."}}
+{"level": "debug", "msg": "Cache hit-0197", "pid": 3204, "key": "user:1-0197", "ttl": 2270}
+{"level": "info", "msg": "Request-0198", "pid": 3214, "method": "GET", "path": "/api"}
+{"level": "warn", "msg": "Retry-0199", "pid": 3224, "attempt": 1992, "max": 3}
+{"level": "error", "msg": "Crash-0200", "pid": 3234, "error": {"code": "E999"}, "fatal": true}

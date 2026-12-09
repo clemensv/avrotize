@@ -1,0 +1,200 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "$root": "#/definitions/DocumentValue",
+  "definitions": {
+    "_1": {
+      "type": "object",
+      "name": "_1",
+      "properties": {
+        "opcode": {
+          "type": "integer",
+          "enum": [
+            1
+          ]
+        },
+        "payload": {
+          "type": "object",
+          "name": "_1_payload",
+          "properties": {
+            "token": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "token"
+          ]
+        },
+        "retry": {
+          "type": "boolean"
+        },
+        "seq": {
+          "type": "integer"
+        },
+        "timestamp": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "opcode",
+        "payload",
+        "seq",
+        "timestamp"
+      ]
+    },
+    "_2": {
+      "type": "object",
+      "name": "_2",
+      "properties": {
+        "heartbeat": {
+          "type": "boolean"
+        },
+        "opcode": {
+          "type": "integer",
+          "enum": [
+            2
+          ]
+        },
+        "seq": {
+          "type": "integer"
+        },
+        "timestamp": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "heartbeat",
+        "opcode",
+        "seq",
+        "timestamp"
+      ]
+    },
+    "_3": {
+      "type": "object",
+      "name": "_3",
+      "properties": {
+        "channel": {
+          "type": "string"
+        },
+        "content": {
+          "type": "string"
+        },
+        "mentions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "opcode": {
+          "type": "integer",
+          "enum": [
+            3
+          ]
+        },
+        "seq": {
+          "type": "integer"
+        },
+        "timestamp": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "channel",
+        "content",
+        "opcode",
+        "seq",
+        "timestamp"
+      ]
+    },
+    "_4": {
+      "type": "object",
+      "name": "_4",
+      "properties": {
+        "error": {
+          "type": "object",
+          "name": "_4_error",
+          "properties": {
+            "code": {
+              "type": "integer"
+            },
+            "message": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "code",
+            "message"
+          ]
+        },
+        "opcode": {
+          "type": "integer",
+          "enum": [
+            4
+          ]
+        },
+        "seq": {
+          "type": "integer"
+        },
+        "timestamp": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "error",
+        "opcode",
+        "seq",
+        "timestamp"
+      ]
+    },
+    "_5": {
+      "type": "object",
+      "name": "_5",
+      "properties": {
+        "channels": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "opcode": {
+          "type": "integer",
+          "enum": [
+            5
+          ]
+        },
+        "seq": {
+          "type": "integer"
+        },
+        "timestamp": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "channels",
+        "opcode",
+        "seq",
+        "timestamp"
+      ]
+    },
+    "DocumentValue": {
+      "type": [
+        {
+          "$ref": "#/definitions/_1"
+        },
+        {
+          "$ref": "#/definitions/_2"
+        },
+        {
+          "$ref": "#/definitions/_3"
+        },
+        {
+          "$ref": "#/definitions/_4"
+        },
+        {
+          "$ref": "#/definitions/_5"
+        }
+      ]
+    }
+  }
+}

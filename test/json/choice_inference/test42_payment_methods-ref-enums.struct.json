@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "accountType": {
+      "type": "string",
+      "enum": [
+        "checking",
+        "savings"
+      ]
+    },
+    "address": {
+      "type": "string"
+    },
+    "bankName": {
+      "type": "string"
+    },
+    "brand": {
+      "type": "string",
+      "enum": [
+        "amex",
+        "mastercard",
+        "visa"
+      ]
+    },
+    "currency": {
+      "type": "string",
+      "enum": [
+        "BTC",
+        "ETH"
+      ]
+    },
+    "cvcCheck": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string"
+    },
+    "expMonth": {
+      "type": "integer"
+    },
+    "expYear": {
+      "type": "integer"
+    },
+    "funding": {
+      "type": "string",
+      "enum": [
+        "credit",
+        "debit"
+      ]
+    },
+    "last4": {
+      "type": "string"
+    },
+    "method": {
+      "type": "string",
+      "enum": [
+        "bank_account",
+        "card",
+        "crypto",
+        "paypal"
+      ]
+    },
+    "network": {
+      "type": "string"
+    },
+    "payerId": {
+      "type": "string"
+    },
+    "routingNumber": {
+      "type": "string"
+    },
+    "verified": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "method"
+  ]
+}

@@ -6,3 +6,195 @@
 {"category": "food", "item": "apple", "quantity": 5, "unit": "kg", "organic": true}
 {"category": "food", "item": "bread", "quantity": 2, "unit": "loaf"}
 {"category": "clothing", "item": "jacket", "size": "L", "material": "leather", "waterproof": true}
+{"category": "electronics", "item": "laptop", "brand": "Dell", "specs": {"cpu": "i7", "ram": 106}}
+{"category": "electronics", "item": "phone", "brand": "Apple", "specs": {"storage": 356, "color": "black"}}
+{"category": "clothing", "item": "shirt", "size": "M", "material": "cotton", "color": "blue"}
+{"category": "clothing", "item": "pants", "size": "32", "material": "denim"}
+{"category": "electronics", "item": "tablet", "brand": "Samsung", "specs": {"screen": 12.125}}
+{"category": "food", "item": "apple", "quantity": 145, "unit": "kg", "organic": true}
+{"category": "food", "item": "bread", "quantity": 152, "unit": "loaf"}
+{"category": "clothing", "item": "jacket", "size": "L", "material": "leather", "waterproof": true}
+{"category": "electronics", "item": "laptop", "brand": "Dell", "specs": {"cpu": "i7", "ram": 186}}
+{"category": "electronics", "item": "phone", "brand": "Apple", "specs": {"storage": 436, "color": "black"}}
+{"category": "clothing", "item": "shirt", "size": "M", "material": "cotton", "color": "blue"}
+{"category": "clothing", "item": "pants", "size": "32", "material": "denim"}
+{"category": "electronics", "item": "tablet", "brand": "Samsung", "specs": {"screen": 13.125}}
+{"category": "food", "item": "apple", "quantity": 225, "unit": "kg", "organic": true}
+{"category": "food", "item": "bread", "quantity": 232, "unit": "loaf"}
+{"category": "clothing", "item": "jacket", "size": "L", "material": "leather", "waterproof": true}
+{"category": "electronics", "item": "laptop", "brand": "Dell", "specs": {"cpu": "i7", "ram": 266}}
+{"category": "electronics", "item": "phone", "brand": "Apple", "specs": {"storage": 516, "color": "black"}}
+{"category": "clothing", "item": "shirt", "size": "M", "material": "cotton", "color": "blue"}
+{"category": "clothing", "item": "pants", "size": "32", "material": "denim"}
+{"category": "electronics", "item": "tablet", "brand": "Samsung", "specs": {"screen": 14.125}}
+{"category": "food", "item": "apple", "quantity": 305, "unit": "kg", "organic": true}
+{"category": "food", "item": "bread", "quantity": 312, "unit": "loaf"}
+{"category": "clothing", "item": "jacket", "size": "L", "material": "leather", "waterproof": true}
+{"category": "electronics", "item": "laptop", "brand": "Dell", "specs": {"cpu": "i7", "ram": 346}}
+{"category": "electronics", "item": "phone", "brand": "Apple", "specs": {"storage": 596, "color": "black"}}
+{"category": "clothing", "item": "shirt", "size": "M", "material": "cotton", "color": "blue"}
+{"category": "clothing", "item": "pants", "size": "32", "material": "denim"}
+{"category": "electronics", "item": "tablet", "brand": "Samsung", "specs": {"screen": 15.125}}
+{"category": "food", "item": "apple", "quantity": 385, "unit": "kg", "organic": true}
+{"category": "food", "item": "bread", "quantity": 392, "unit": "loaf"}
+{"category": "clothing", "item": "jacket", "size": "L", "material": "leather", "waterproof": true}
+{"category": "electronics", "item": "laptop", "brand": "Dell", "specs": {"cpu": "i7", "ram": 426}}
+{"category": "electronics", "item": "phone", "brand": "Apple", "specs": {"storage": 676, "color": "black"}}
+{"category": "clothing", "item": "shirt", "size": "M", "material": "cotton", "color": "blue"}
+{"category": "clothing", "item": "pants", "size": "32", "material": "denim"}
+{"category": "electronics", "item": "tablet", "brand": "Samsung", "specs": {"screen": 16.125}}
+{"category": "food", "item": "apple", "quantity": 465, "unit": "kg", "organic": true}
+{"category": "food", "item": "bread", "quantity": 472, "unit": "loaf"}
+{"category": "clothing", "item": "jacket", "size": "L", "material": "leather", "waterproof": true}
+{"category": "electronics", "item": "laptop", "brand": "Dell", "specs": {"cpu": "i7", "ram": 506}}
+{"category": "electronics", "item": "phone", "brand": "Apple", "specs": {"storage": 756, "color": "black"}}
+{"category": "clothing", "item": "shirt", "size": "M", "material": "cotton", "color": "blue"}
+{"category": "clothing", "item": "pants", "size": "32", "material": "denim"}
+{"category": "electronics", "item": "tablet", "brand": "Samsung", "specs": {"screen": 17.125}}
+{"category": "food", "item": "apple", "quantity": 545, "unit": "kg", "organic": true}
+{"category": "food", "item": "bread", "quantity": 552, "unit": "loaf"}
+{"category": "clothing", "item": "jacket", "size": "L", "material": "leather", "waterproof": true}
+{"category": "electronics", "item": "laptop", "brand": "Dell", "specs": {"cpu": "i7", "ram": 586}}
+{"category": "electronics", "item": "phone", "brand": "Apple", "specs": {"storage": 836, "color": "black"}}
+{"category": "clothing", "item": "shirt", "size": "M", "material": "cotton", "color": "blue"}
+{"category": "clothing", "item": "pants", "size": "32", "material": "denim"}
+{"category": "electronics", "item": "tablet", "brand": "Samsung", "specs": {"screen": 18.125}}
+{"category": "food", "item": "apple", "quantity": 625, "unit": "kg", "organic": true}
+{"category": "food", "item": "bread", "quantity": 632, "unit": "loaf"}
+{"category": "clothing", "item": "jacket", "size": "L", "material": "leather", "waterproof": true}
+{"category": "electronics", "item": "laptop", "brand": "Dell", "specs": {"cpu": "i7", "ram": 666}}
+{"category": "electronics", "item": "phone", "brand": "Apple", "specs": {"storage": 916, "color": "black"}}
+{"category": "clothing", "item": "shirt", "size": "M", "material": "cotton", "color": "blue"}
+{"category": "clothing", "item": "pants", "size": "32", "material": "denim"}
+{"category": "electronics", "item": "tablet", "brand": "Samsung", "specs": {"screen": 19.125}}
+{"category": "food", "item": "apple", "quantity": 705, "unit": "kg", "organic": true}
+{"category": "food", "item": "bread", "quantity": 712, "unit": "loaf"}
+{"category": "clothing", "item": "jacket", "size": "L", "material": "leather", "waterproof": true}
+{"category": "electronics", "item": "laptop", "brand": "Dell", "specs": {"cpu": "i7", "ram": 746}}
+{"category": "electronics", "item": "phone", "brand": "Apple", "specs": {"storage": 996, "color": "black"}}
+{"category": "clothing", "item": "shirt", "size": "M", "material": "cotton", "color": "blue"}
+{"category": "clothing", "item": "pants", "size": "32", "material": "denim"}
+{"category": "electronics", "item": "tablet", "brand": "Samsung", "specs": {"screen": 20.125}}
+{"category": "food", "item": "apple", "quantity": 785, "unit": "kg", "organic": true}
+{"category": "food", "item": "bread", "quantity": 792, "unit": "loaf"}
+{"category": "clothing", "item": "jacket", "size": "L", "material": "leather", "waterproof": true}
+{"category": "electronics", "item": "laptop", "brand": "Dell", "specs": {"cpu": "i7", "ram": 826}}
+{"category": "electronics", "item": "phone", "brand": "Apple", "specs": {"storage": 1076, "color": "black"}}
+{"category": "clothing", "item": "shirt", "size": "M", "material": "cotton", "color": "blue"}
+{"category": "clothing", "item": "pants", "size": "32", "material": "denim"}
+{"category": "electronics", "item": "tablet", "brand": "Samsung", "specs": {"screen": 21.125}}
+{"category": "food", "item": "apple", "quantity": 865, "unit": "kg", "organic": true}
+{"category": "food", "item": "bread", "quantity": 872, "unit": "loaf"}
+{"category": "clothing", "item": "jacket", "size": "L", "material": "leather", "waterproof": true}
+{"category": "electronics", "item": "laptop", "brand": "Dell", "specs": {"cpu": "i7", "ram": 906}}
+{"category": "electronics", "item": "phone", "brand": "Apple", "specs": {"storage": 1156, "color": "black"}}
+{"category": "clothing", "item": "shirt", "size": "M", "material": "cotton", "color": "blue"}
+{"category": "clothing", "item": "pants", "size": "32", "material": "denim"}
+{"category": "electronics", "item": "tablet", "brand": "Samsung", "specs": {"screen": 22.125}}
+{"category": "food", "item": "apple", "quantity": 945, "unit": "kg", "organic": true}
+{"category": "food", "item": "bread", "quantity": 952, "unit": "loaf"}
+{"category": "clothing", "item": "jacket", "size": "L", "material": "leather", "waterproof": true}
+{"category": "electronics", "item": "laptop", "brand": "Dell", "specs": {"cpu": "i7", "ram": 986}}
+{"category": "electronics", "item": "phone", "brand": "Apple", "specs": {"storage": 1236, "color": "black"}}
+{"category": "clothing", "item": "shirt", "size": "M", "material": "cotton", "color": "blue"}
+{"category": "clothing", "item": "pants", "size": "32", "material": "denim"}
+{"category": "electronics", "item": "tablet", "brand": "Samsung", "specs": {"screen": 23.125}}
+{"category": "food", "item": "apple", "quantity": 1025, "unit": "kg", "organic": true}
+{"category": "food", "item": "bread", "quantity": 1032, "unit": "loaf"}
+{"category": "clothing", "item": "jacket", "size": "L", "material": "leather", "waterproof": true}
+{"category": "electronics", "item": "laptop", "brand": "Dell", "specs": {"cpu": "i7", "ram": 1066}}
+{"category": "electronics", "item": "phone", "brand": "Apple", "specs": {"storage": 1316, "color": "black"}}
+{"category": "clothing", "item": "shirt", "size": "M", "material": "cotton", "color": "blue"}
+{"category": "clothing", "item": "pants", "size": "32", "material": "denim"}
+{"category": "electronics", "item": "tablet", "brand": "Samsung", "specs": {"screen": 24.125}}
+{"category": "food", "item": "apple", "quantity": 1105, "unit": "kg", "organic": true}
+{"category": "food", "item": "bread", "quantity": 1112, "unit": "loaf"}
+{"category": "clothing", "item": "jacket", "size": "L", "material": "leather", "waterproof": true}
+{"category": "electronics", "item": "laptop", "brand": "Dell", "specs": {"cpu": "i7", "ram": 1146}}
+{"category": "electronics", "item": "phone", "brand": "Apple", "specs": {"storage": 1396, "color": "black"}}
+{"category": "clothing", "item": "shirt", "size": "M", "material": "cotton", "color": "blue"}
+{"category": "clothing", "item": "pants", "size": "32", "material": "denim"}
+{"category": "electronics", "item": "tablet", "brand": "Samsung", "specs": {"screen": 25.125}}
+{"category": "food", "item": "apple", "quantity": 1185, "unit": "kg", "organic": true}
+{"category": "food", "item": "bread", "quantity": 1192, "unit": "loaf"}
+{"category": "clothing", "item": "jacket", "size": "L", "material": "leather", "waterproof": true}
+{"category": "electronics", "item": "laptop", "brand": "Dell", "specs": {"cpu": "i7", "ram": 1226}}
+{"category": "electronics", "item": "phone", "brand": "Apple", "specs": {"storage": 1476, "color": "black"}}
+{"category": "clothing", "item": "shirt", "size": "M", "material": "cotton", "color": "blue"}
+{"category": "clothing", "item": "pants", "size": "32", "material": "denim"}
+{"category": "electronics", "item": "tablet", "brand": "Samsung", "specs": {"screen": 26.125}}
+{"category": "food", "item": "apple", "quantity": 1265, "unit": "kg", "organic": true}
+{"category": "food", "item": "bread", "quantity": 1272, "unit": "loaf"}
+{"category": "clothing", "item": "jacket", "size": "L", "material": "leather", "waterproof": true}
+{"category": "electronics", "item": "laptop", "brand": "Dell", "specs": {"cpu": "i7", "ram": 1306}}
+{"category": "electronics", "item": "phone", "brand": "Apple", "specs": {"storage": 1556, "color": "black"}}
+{"category": "clothing", "item": "shirt", "size": "M", "material": "cotton", "color": "blue"}
+{"category": "clothing", "item": "pants", "size": "32", "material": "denim"}
+{"category": "electronics", "item": "tablet", "brand": "Samsung", "specs": {"screen": 27.125}}
+{"category": "food", "item": "apple", "quantity": 1345, "unit": "kg", "organic": true}
+{"category": "food", "item": "bread", "quantity": 1352, "unit": "loaf"}
+{"category": "clothing", "item": "jacket", "size": "L", "material": "leather", "waterproof": true}
+{"category": "electronics", "item": "laptop", "brand": "Dell", "specs": {"cpu": "i7", "ram": 1386}}
+{"category": "electronics", "item": "phone", "brand": "Apple", "specs": {"storage": 1636, "color": "black"}}
+{"category": "clothing", "item": "shirt", "size": "M", "material": "cotton", "color": "blue"}
+{"category": "clothing", "item": "pants", "size": "32", "material": "denim"}
+{"category": "electronics", "item": "tablet", "brand": "Samsung", "specs": {"screen": 28.125}}
+{"category": "food", "item": "apple", "quantity": 1425, "unit": "kg", "organic": true}
+{"category": "food", "item": "bread", "quantity": 1432, "unit": "loaf"}
+{"category": "clothing", "item": "jacket", "size": "L", "material": "leather", "waterproof": true}
+{"category": "electronics", "item": "laptop", "brand": "Dell", "specs": {"cpu": "i7", "ram": 1466}}
+{"category": "electronics", "item": "phone", "brand": "Apple", "specs": {"storage": 1716, "color": "black"}}
+{"category": "clothing", "item": "shirt", "size": "M", "material": "cotton", "color": "blue"}
+{"category": "clothing", "item": "pants", "size": "32", "material": "denim"}
+{"category": "electronics", "item": "tablet", "brand": "Samsung", "specs": {"screen": 29.125}}
+{"category": "food", "item": "apple", "quantity": 1505, "unit": "kg", "organic": true}
+{"category": "food", "item": "bread", "quantity": 1512, "unit": "loaf"}
+{"category": "clothing", "item": "jacket", "size": "L", "material": "leather", "waterproof": true}
+{"category": "electronics", "item": "laptop", "brand": "Dell", "specs": {"cpu": "i7", "ram": 1546}}
+{"category": "electronics", "item": "phone", "brand": "Apple", "specs": {"storage": 1796, "color": "black"}}
+{"category": "clothing", "item": "shirt", "size": "M", "material": "cotton", "color": "blue"}
+{"category": "clothing", "item": "pants", "size": "32", "material": "denim"}
+{"category": "electronics", "item": "tablet", "brand": "Samsung", "specs": {"screen": 30.125}}
+{"category": "food", "item": "apple", "quantity": 1585, "unit": "kg", "organic": true}
+{"category": "food", "item": "bread", "quantity": 1592, "unit": "loaf"}
+{"category": "clothing", "item": "jacket", "size": "L", "material": "leather", "waterproof": true}
+{"category": "electronics", "item": "laptop", "brand": "Dell", "specs": {"cpu": "i7", "ram": 1626}}
+{"category": "electronics", "item": "phone", "brand": "Apple", "specs": {"storage": 1876, "color": "black"}}
+{"category": "clothing", "item": "shirt", "size": "M", "material": "cotton", "color": "blue"}
+{"category": "clothing", "item": "pants", "size": "32", "material": "denim"}
+{"category": "electronics", "item": "tablet", "brand": "Samsung", "specs": {"screen": 31.125}}
+{"category": "food", "item": "apple", "quantity": 1665, "unit": "kg", "organic": true}
+{"category": "food", "item": "bread", "quantity": 1672, "unit": "loaf"}
+{"category": "clothing", "item": "jacket", "size": "L", "material": "leather", "waterproof": true}
+{"category": "electronics", "item": "laptop", "brand": "Dell", "specs": {"cpu": "i7", "ram": 1706}}
+{"category": "electronics", "item": "phone", "brand": "Apple", "specs": {"storage": 1956, "color": "black"}}
+{"category": "clothing", "item": "shirt", "size": "M", "material": "cotton", "color": "blue"}
+{"category": "clothing", "item": "pants", "size": "32", "material": "denim"}
+{"category": "electronics", "item": "tablet", "brand": "Samsung", "specs": {"screen": 32.125}}
+{"category": "food", "item": "apple", "quantity": 1745, "unit": "kg", "organic": true}
+{"category": "food", "item": "bread", "quantity": 1752, "unit": "loaf"}
+{"category": "clothing", "item": "jacket", "size": "L", "material": "leather", "waterproof": true}
+{"category": "electronics", "item": "laptop", "brand": "Dell", "specs": {"cpu": "i7", "ram": 1786}}
+{"category": "electronics", "item": "phone", "brand": "Apple", "specs": {"storage": 2036, "color": "black"}}
+{"category": "clothing", "item": "shirt", "size": "M", "material": "cotton", "color": "blue"}
+{"category": "clothing", "item": "pants", "size": "32", "material": "denim"}
+{"category": "electronics", "item": "tablet", "brand": "Samsung", "specs": {"screen": 33.125}}
+{"category": "food", "item": "apple", "quantity": 1825, "unit": "kg", "organic": true}
+{"category": "food", "item": "bread", "quantity": 1832, "unit": "loaf"}
+{"category": "clothing", "item": "jacket", "size": "L", "material": "leather", "waterproof": true}
+{"category": "electronics", "item": "laptop", "brand": "Dell", "specs": {"cpu": "i7", "ram": 1866}}
+{"category": "electronics", "item": "phone", "brand": "Apple", "specs": {"storage": 2116, "color": "black"}}
+{"category": "clothing", "item": "shirt", "size": "M", "material": "cotton", "color": "blue"}
+{"category": "clothing", "item": "pants", "size": "32", "material": "denim"}
+{"category": "electronics", "item": "tablet", "brand": "Samsung", "specs": {"screen": 34.125}}
+{"category": "food", "item": "apple", "quantity": 1905, "unit": "kg", "organic": true}
+{"category": "food", "item": "bread", "quantity": 1912, "unit": "loaf"}
+{"category": "clothing", "item": "jacket", "size": "L", "material": "leather", "waterproof": true}
+{"category": "electronics", "item": "laptop", "brand": "Dell", "specs": {"cpu": "i7", "ram": 1946}}
+{"category": "electronics", "item": "phone", "brand": "Apple", "specs": {"storage": 2196, "color": "black"}}
+{"category": "clothing", "item": "shirt", "size": "M", "material": "cotton", "color": "blue"}
+{"category": "clothing", "item": "pants", "size": "32", "material": "denim"}
+{"category": "electronics", "item": "tablet", "brand": "Samsung", "specs": {"screen": 35.125}}
+{"category": "food", "item": "apple", "quantity": 1985, "unit": "kg", "organic": true}
+{"category": "food", "item": "bread", "quantity": 1992, "unit": "loaf"}
+{"category": "clothing", "item": "jacket", "size": "L", "material": "leather", "waterproof": true}

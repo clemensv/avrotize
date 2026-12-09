@@ -1,0 +1,130 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "choice",
+  "$extends": "#/definitions/DocumentBase",
+  "selector": "nodeType",
+  "choices": {
+    "file": {
+      "type": {
+        "$ref": "#/definitions/file"
+      }
+    },
+    "folder": {
+      "type": {
+        "$ref": "#/definitions/folder"
+      }
+    },
+    "symlink": {
+      "type": {
+        "$ref": "#/definitions/symlink"
+      }
+    }
+  },
+  "definitions": {
+    "DocumentBase": {
+      "abstract": true,
+      "type": "object",
+      "name": "DocumentBase",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "name": {
+          "type": "string"
+        },
+        "nodeType": {
+          "type": "string",
+          "enum": [
+            "file",
+            "folder",
+            "symlink"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "name"
+      ]
+    },
+    "file": {
+      "type": "object",
+      "name": "file",
+      "properties": {
+        "dimensions": {
+          "type": "object",
+          "name": "file_dimensions",
+          "properties": {
+            "h": {
+              "type": "integer"
+            },
+            "w": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "h",
+            "w"
+          ]
+        },
+        "mimeType": {
+          "type": "string",
+          "enum": [
+            "application/json",
+            "image/png",
+            "text/plain"
+          ]
+        },
+        "parent": {
+          "type": "integer"
+        },
+        "size": {
+          "type": "integer"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "mimeType",
+        "parent",
+        "size"
+      ]
+    },
+    "folder": {
+      "type": "object",
+      "name": "folder",
+      "properties": {
+        "children": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          }
+        },
+        "parent": {
+          "type": "integer"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "children"
+      ]
+    },
+    "symlink": {
+      "type": "object",
+      "name": "symlink",
+      "properties": {
+        "parent": {
+          "type": "integer"
+        },
+        "target": {
+          "type": "integer"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "parent",
+        "target"
+      ]
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "key": {
+      "type": "string"
+    },
+    "value": {
+      "type": [
+        "boolean",
+        "double",
+        "string",
+        {
+          "$ref": "#/definitions/Document_value"
+        },
+        {
+          "$ref": "#/definitions/Document_value_array"
+        },
+        "null"
+      ]
+    }
+  },
+  "required": [
+    "key",
+    "value"
+  ],
+  "definitions": {
+    "Document_value": {
+      "type": "object",
+      "name": "Document_value",
+      "properties": {
+        "nested": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "nested"
+      ]
+    },
+    "Document_value_array": {
+      "type": "array",
+      "items": {
+        "type": "integer"
+      },
+      "name": "Document_value_array"
+    }
+  }
+}

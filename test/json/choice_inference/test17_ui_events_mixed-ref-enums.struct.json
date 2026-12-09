@@ -1,0 +1,108 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "action": {
+      "type": "string",
+      "enum": [
+        "click",
+        "drag",
+        "hover",
+        "scroll",
+        "submit",
+        "type"
+      ]
+    },
+    "amount": {
+      "type": "integer"
+    },
+    "append": {
+      "type": "boolean"
+    },
+    "checked": {
+      "type": "boolean"
+    },
+    "direction": {
+      "type": "string",
+      "enum": [
+        "down",
+        "up"
+      ]
+    },
+    "field": {
+      "type": "string",
+      "enum": [
+        "message",
+        "username"
+      ]
+    },
+    "formId": {
+      "type": "string"
+    },
+    "from": {
+      "type": "object",
+      "name": "Document_from",
+      "properties": {
+        "x": {
+          "type": "integer"
+        },
+        "y": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "x",
+        "y"
+      ]
+    },
+    "href": {
+      "type": "string"
+    },
+    "smooth": {
+      "type": "boolean"
+    },
+    "target": {
+      "type": "string",
+      "enum": [
+        "button",
+        "checkbox",
+        "form",
+        "input",
+        "link",
+        "menu",
+        "slider",
+        "textarea"
+      ]
+    },
+    "text": {
+      "type": "string"
+    },
+    "to": {
+      "type": "object",
+      "name": "Document_to",
+      "properties": {
+        "x": {
+          "type": "integer"
+        },
+        "y": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "x",
+        "y"
+      ]
+    },
+    "x": {
+      "type": "integer"
+    },
+    "y": {
+      "type": "integer"
+    }
+  },
+  "required": [
+    "action"
+  ]
+}

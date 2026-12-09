@@ -1,0 +1,116 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "error": {
+      "type": "object",
+      "name": "Document_error",
+      "properties": {
+        "code": {
+          "type": "integer"
+        },
+        "data": {
+          "type": "object",
+          "name": "Document_error_data",
+          "properties": {
+            "method": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "method"
+          ]
+        },
+        "message": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "code",
+        "message"
+      ]
+    },
+    "id": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "jsonrpc": {
+      "type": "string"
+    },
+    "method": {
+      "type": "string"
+    },
+    "params": {
+      "type": "object",
+      "name": "Document_params",
+      "properties": {
+        "email": {
+          "type": "string"
+        },
+        "event": {
+          "type": "string"
+        },
+        "id": {
+          "type": "integer"
+        },
+        "limit": {
+          "type": "integer"
+        },
+        "name": {
+          "type": "string"
+        }
+      }
+    },
+    "result": {
+      "type": [
+        {
+          "$ref": "#/definitions/Document_result"
+        },
+        {
+          "$ref": "#/definitions/Document_result_array"
+        }
+      ]
+    }
+  },
+  "required": [
+    "jsonrpc"
+  ],
+  "definitions": {
+    "Document_result": {
+      "type": "object",
+      "name": "Document_result",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "name": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "name"
+      ]
+    },
+    "Document_result_array": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "name": "Document_result",
+        "properties": {
+          "id": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "id"
+        ]
+      },
+      "name": "Document_result_array"
+    }
+  }
+}

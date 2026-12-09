@@ -1,0 +1,205 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "choice",
+  "$extends": "#/definitions/DocumentBase",
+  "selector": "contentType",
+  "choices": {
+    "application/json": {
+      "type": {
+        "$ref": "#/definitions/application_json"
+      }
+    },
+    "application/octet-stream": {
+      "type": {
+        "$ref": "#/definitions/application_octet_stream"
+      }
+    },
+    "image/jpeg": {
+      "type": {
+        "$ref": "#/definitions/image_jpeg"
+      }
+    },
+    "image/png": {
+      "type": {
+        "$ref": "#/definitions/image_png"
+      }
+    },
+    "text/plain": {
+      "type": {
+        "$ref": "#/definitions/text_plain"
+      }
+    },
+    "video/mp4": {
+      "type": {
+        "$ref": "#/definitions/video_mp4"
+      }
+    }
+  },
+  "definitions": {
+    "DocumentBase": {
+      "abstract": true,
+      "type": "object",
+      "name": "DocumentBase",
+      "properties": {
+        "contentType": {
+          "type": "string"
+        }
+      }
+    },
+    "application_json": {
+      "type": "object",
+      "name": "application_json",
+      "properties": {
+        "data": {
+          "type": "object",
+          "name": "application_json_data",
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "integer"
+              }
+            },
+            "key": {
+              "type": "string"
+            }
+          }
+        },
+        "encoding": {
+          "type": "string"
+        },
+        "schema": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "data",
+        "encoding"
+      ]
+    },
+    "application_octet_stream": {
+      "type": "object",
+      "name": "application_octet_stream",
+      "properties": {
+        "checksum": {
+          "type": "string"
+        },
+        "filename": {
+          "type": "string"
+        },
+        "size": {
+          "type": "integer"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "checksum",
+        "filename",
+        "size"
+      ]
+    },
+    "image_jpeg": {
+      "type": "object",
+      "name": "image_jpeg",
+      "properties": {
+        "exif": {
+          "type": "object",
+          "name": "image_jpeg_exif",
+          "properties": {
+            "camera": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "camera"
+          ]
+        },
+        "height": {
+          "type": "integer"
+        },
+        "url": {
+          "type": "string"
+        },
+        "width": {
+          "type": "integer"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "exif",
+        "height",
+        "url",
+        "width"
+      ]
+    },
+    "image_png": {
+      "type": "object",
+      "name": "image_png",
+      "properties": {
+        "height": {
+          "type": "integer"
+        },
+        "url": {
+          "type": "string"
+        },
+        "width": {
+          "type": "integer"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "height",
+        "url",
+        "width"
+      ]
+    },
+    "text_plain": {
+      "type": "object",
+      "name": "text_plain",
+      "properties": {
+        "language": {
+          "type": "string"
+        },
+        "length": {
+          "type": "integer"
+        },
+        "text": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "length",
+        "text"
+      ]
+    },
+    "video_mp4": {
+      "type": "object",
+      "name": "video_mp4",
+      "properties": {
+        "duration": {
+          "type": "integer"
+        },
+        "height": {
+          "type": "integer"
+        },
+        "url": {
+          "type": "string"
+        },
+        "width": {
+          "type": "integer"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "duration",
+        "height",
+        "url",
+        "width"
+      ]
+    }
+  }
+}

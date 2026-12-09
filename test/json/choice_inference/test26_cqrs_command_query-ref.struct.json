@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "command": {
+      "type": "string"
+    },
+    "correlationId": {
+      "type": "string"
+    },
+    "data": {
+      "type": "object",
+      "name": "Document_data",
+      "properties": {
+        "customerId": {
+          "type": "integer"
+        },
+        "newQuantity": {
+          "type": "integer"
+        },
+        "orderId": {
+          "type": "integer"
+        },
+        "sku": {
+          "type": "string"
+        },
+        "trackingNumber": {
+          "type": "string"
+        }
+      }
+    },
+    "event": {
+      "type": "string"
+    },
+    "messageType": {
+      "type": "string"
+    },
+    "parameters": {
+      "type": "object",
+      "name": "Document_parameters",
+      "properties": {
+        "customerId": {
+          "type": "integer"
+        },
+        "limit": {
+          "type": "integer"
+        },
+        "orderId": {
+          "type": "integer"
+        }
+      }
+    },
+    "payload": {
+      "type": "object",
+      "name": "Document_payload",
+      "properties": {
+        "customerId": {
+          "type": "integer"
+        },
+        "delta": {
+          "type": "integer"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "orderId": {
+          "type": "integer"
+        },
+        "sku": {
+          "type": "string"
+        }
+      }
+    },
+    "query": {
+      "type": "string"
+    },
+    "reason": {
+      "type": "string"
+    },
+    "sequence": {
+      "type": "integer"
+    },
+    "timestamp": {
+      "type": "datetime"
+    }
+  },
+  "required": [
+    "messageType"
+  ]
+}

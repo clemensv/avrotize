@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "data": {
+      "type": "object",
+      "name": "Document_data",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "orderId": {
+          "type": "integer"
+        },
+        "quantity": {
+          "type": "integer"
+        },
+        "sku": {
+          "type": "string"
+        },
+        "total": {
+          "type": "double"
+        },
+        "trackingNumber": {
+          "type": "string"
+        },
+        "userId": {
+          "type": "integer"
+        }
+      }
+    },
+    "datacontenttype": {
+      "type": "string"
+    },
+    "id": {
+      "type": "string"
+    },
+    "source": {
+      "type": "string",
+      "enum": [
+        "/inventory",
+        "/orders",
+        "/users"
+      ]
+    },
+    "specversion": {
+      "type": "string"
+    },
+    "subject": {
+      "type": "string"
+    },
+    "time": {
+      "type": "datetime"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "com.example.inventory.updated",
+        "com.example.order.placed",
+        "com.example.order.shipped",
+        "com.example.user.created",
+        "com.example.user.deleted"
+      ]
+    }
+  },
+  "required": [
+    "data",
+    "id",
+    "source",
+    "specversion",
+    "type"
+  ]
+}

@@ -1,7 +1,7 @@
 """Comprehensive regression tests for choice/discriminated union inference.
 
 These tests validate the choice_inference module against 51 test scenarios
-covering edge cases like:
+using JSONL fixtures with at least 200 records each, covering edge cases like:
 - Clear discriminators (event_type, kind, etc.)
 - Sparse data (same type with optional fields)
 - Overlapping fields with discriminator
@@ -77,7 +77,7 @@ def load_jsonl(path: str) -> List[Dict[str, Any]]:
     return values
 
 
-# Expected outcomes for each test file (auto-generated from actual algorithm results)
+# Expected outcomes for the expanded JSONL corpus.
 # Format: (is_choice, discriminator_field, num_clusters, has_nested_discriminator)
 EXPECTED_OUTCOMES: Dict[str, tuple] = {
     'test1_clear_discriminator.jsonl': (True, 'event_type', 3, False),
@@ -85,49 +85,49 @@ EXPECTED_OUTCOMES: Dict[str, tuple] = {
     'test3_overlapping_discriminator.jsonl': (True, 'type', 2, False),
     'test4_no_selector.jsonl': (True, None, 2, False),
     'test5_multi_category.jsonl': (True, 'category', 3, False),
-    'test6_multiple_discriminators.jsonl': (True, None, 4, False),
+    'test6_multiple_discriminators.jsonl': (True, 'kind', 3, False),
     'test7_nested_discriminator.jsonl': (True, None, 1, True),
     'test8_numeric_discriminator.jsonl': (True, 'code', 3, False),
     'test9_shared_fields_different_types.jsonl': (True, '_type', 3, False),
     'test10_json_patch_ops.jsonl': (True, 'op', 6, False),
     'test11_three_way_partial_overlap.jsonl': (True, 'source', 3, False),
-    'test12_many_variants_few_samples.jsonl': (False, None, 1, False),
+    'test12_many_variants_few_samples.jsonl': (True, 'eventType', 8, False),
     'test13_log_levels_tricky.jsonl': (True, 'level', 4, False),
-    'test14_two_potential_discriminators.jsonl': (False, None, 1, False),
+    'test14_two_potential_discriminators.jsonl': (True, 'type', 3, False),
     'test15_minimal_and_empty.jsonl': (True, None, 4, False),
-    'test16_hierarchical_discriminators.jsonl': (False, None, 1, False),
-    'test17_ui_events_mixed.jsonl': (True, 'action', 5, False),
+    'test16_hierarchical_discriminators.jsonl': (True, 'type', 3, False),
+    'test17_ui_events_mixed.jsonl': (True, 'action', 6, False),
     'test18_boolean_discriminator.jsonl': (True, 'active', 2, False),
-    'test19_many_variants_enum.jsonl': (True, 'shape', 8, False),
+    'test19_many_variants_enum.jsonl': (True, 'shape', 9, False),
     'test20_discriminator_with_nulls.jsonl': (True, None, 2, False),
     'test21_polymorphic_dollar_type.jsonl': (True, '$type', 4, False),
-    'test22_graphql_typename.jsonl': (True, '__typename', 3, False),
-    'test23_versioned_schemas.jsonl': (True, 'version', 2, False),
+    'test22_graphql_typename.jsonl': (True, '__typename', 4, False),
+    'test23_versioned_schemas.jsonl': (True, 'version', 3, False),
     'test24_inheritance_hierarchy.jsonl': (True, 'entityType', 4, False),
-    'test25_content_type_mime.jsonl': (True, None, 4, False),  # MIME type values contain slashes
+    'test25_content_type_mime.jsonl': (True, 'contentType', 6, False),
     'test26_cqrs_command_query.jsonl': (True, 'messageType', 3, False),
-    'test27_state_machine.jsonl': (True, 'state', 5, False),
+    'test27_state_machine.jsonl': (True, 'state', 6, False),
     'test28_result_success_error.jsonl': (True, 'success', 2, False),
-    'test29_tree_nodes.jsonl': (True, 'nodeType', 2, False),
+    'test29_tree_nodes.jsonl': (True, 'nodeType', 3, False),
     'test30_unicode_discriminators.jsonl': (True, '类型', 3, False),
-    'test31_whitespace_values.jsonl': (True, None, 3, False),  # values contain whitespace
-    'test32_url_discriminators.jsonl': (True, None, 4, False),  # URL values contain slashes/colons
+    'test31_whitespace_values.jsonl': (True, 'type', 4, False),
+    'test32_url_discriminators.jsonl': (True, '@context', 4, False),
     'test33_single_sample_variants.jsonl': (True, 'recordType', 6, False),
-    'test34_high_overlap_subtle_diff.jsonl': (False, None, 1, False),
+    'test34_high_overlap_subtle_diff.jsonl': (True, 'type', 2, False),
     'test35_ambiguous_discriminator.jsonl': (True, 'format', 3, False),
-    'test36_protocol_messages.jsonl': (True, 'opcode', 2, False),
-    'test37_kafka_envelope.jsonl': (False, None, 1, False),
-    'test38_cloudevents.jsonl': (False, None, 1, False),
+    'test36_protocol_messages.jsonl': (True, 'opcode', 5, False),
+    'test37_kafka_envelope.jsonl': (True, 'topic', 3, False),
+    'test38_cloudevents.jsonl': (True, 'type', 5, False),
     'test39_ast_nodes.jsonl': (True, 'nodeKind', 6, False),
-    'test40_openapi_components.jsonl': (True, 'componentType', 4, False),
+    'test40_openapi_components.jsonl': (True, 'componentType', 5, False),
     'test41_database_change_events.jsonl': (False, None, 1, False),
     'test42_payment_methods.jsonl': (True, 'method', 4, False),
-    'test43_notification_channels.jsonl': (True, None, 4, False),  # structural clustering without discriminator
+    'test43_notification_channels.jsonl': (True, 'channel', 5, False),
     'test44_sparse_vs_union_tricky.jsonl': (False, None, 1, False),
-    'test45_empty_discriminator_value.jsonl': (True, None, 2, False),  # contains empty string values
-    'test46_aws_events.jsonl': (False, None, 1, False),
+    'test45_empty_discriminator_value.jsonl': (True, 'type', 3, False),
+    'test46_aws_events.jsonl': (True, 'detail-type', 5, False),
     'test47_json_rpc.jsonl': (True, None, 2, False),
-    'test48_kubernetes_resources.jsonl': (False, None, 1, False),
+    'test48_kubernetes_resources.jsonl': (True, 'kind', 6, False),
     'test49_graphql_errors.jsonl': (False, None, 1, False),
     'test50_mixed_primitives.jsonl': (False, None, 1, False),
     'test51_cloudevents_nested_payload.jsonl': (True, None, 1, True),
@@ -196,19 +196,30 @@ class TestChoiceInferenceAlgorithm(unittest.TestCase):
         self.assertEqual(len(result.clusters), 2)
 
     def test_cloudevents_envelope(self):
-        """Test CloudEvents envelope with nested typed payload."""
+        """Correlate the outer CloudEvents type with its payload structure."""
         result = self._run_inference('test38_cloudevents.jsonl')
-        # CloudEvents may have nested discriminator in 'data' field OR top-level 'type' field
-        # The algorithm should detect one of these patterns
-        if result.is_choice:
-            self.assertTrue(result.discriminator_field is not None or result.nested_discriminator is not None)
+        self.assertTrue(result.is_choice)
+        self.assertEqual(result.discriminator_field, 'type')
+        self.assertEqual(len(result.clusters), 5)
+        self.assertIsNone(result.nested_discriminator)
 
     def test_kafka_envelope(self):
         """Test Kafka message envelope pattern."""
         result = self._run_inference('test37_kafka_envelope.jsonl')
-        # Kafka envelope may be detected as nested discriminator or top-level type
-        if result.is_choice:
-            self.assertTrue(result.discriminator_field is not None or result.nested_discriminator is not None)
+        self.assertTrue(result.is_choice)
+        self.assertEqual(result.discriminator_field, 'topic')
+        self.assertEqual(len(result.clusters), 3)
+
+    def test_sparse_payload_labels_not_choices(self):
+        """Repeated labels do not imply choices when payload shapes overlap."""
+        values = [
+            {
+                'region': 'east' if i % 2 else 'west',
+                'data': {'id': i, **({'extra': 'optional'} if i % 3 else {})},
+            }
+            for i in range(40)
+        ]
+        self.assertFalse(infer_choice_type(values).is_choice)
 
     def test_polymorphic_type_field(self):
         """Test $type discriminator (common in .NET serialization)."""
@@ -267,45 +278,52 @@ class TestChoiceInferenceRegression(unittest.TestCase):
 
     def test_all_expected_outcomes(self):
         """Verify expected outcomes for all test files."""
-        failures = []
-        
         for filename, expected in EXPECTED_OUTCOMES.items():
-            exp_is_choice, exp_disc_field, exp_clusters, exp_has_nested = expected
-            
-            try:
+            with self.subTest(fixture=filename):
                 path = get_test_file_path(filename)
                 values = load_jsonl(path)
                 result = infer_choice_type(values)
-                
-                # Check is_choice
-                if result.is_choice != exp_is_choice:
-                    failures.append(f"{filename}: is_choice={result.is_choice}, expected={exp_is_choice}")
-                    continue
-                
-                # Check cluster count (allow some flexibility for edge cases)
-                if abs(len(result.clusters) - exp_clusters) > 1:
-                    failures.append(f"{filename}: clusters={len(result.clusters)}, expected={exp_clusters}")
-                
-                # Check discriminator field (if expected)
-                if exp_disc_field is not None:
-                    if result.discriminator_field != exp_disc_field:
-                        # Some tests have multiple valid discriminators
-                        if result.discriminator_field is None:
-                            failures.append(f"{filename}: no discriminator found, expected='{exp_disc_field}'")
-                
-                # Check nested discriminator
-                if exp_has_nested != (result.nested_discriminator is not None):
-                    failures.append(f"{filename}: nested={result.nested_discriminator is not None}, expected={exp_has_nested}")
-                    
-            except Exception as e:
-                failures.append(f"{filename}: exception - {e}")
-        
-        if failures:
-            self.fail(f"Regression failures ({len(failures)}):\n" + "\n".join(failures))
+                actual = (
+                    result.is_choice,
+                    result.discriminator_field,
+                    len(result.clusters),
+                    result.nested_discriminator is not None,
+                )
+                self.assertEqual(actual, expected)
+                if result.discriminator_field:
+                    self.assertEqual(len(result.clusters), len(result.discriminator_values))
+                    self.assertEqual(sum(len(cluster.documents) for cluster in result.clusters), len(values))
+                    for cluster in result.clusters:
+                        self.assertEqual(len({
+                            doc.field_values[result.discriminator_field]
+                            for doc in cluster.documents
+                        }), 1)
 
 
 class TestChoiceInferenceIntegration(unittest.TestCase):
     """Integration tests for choice inference with schema generation."""
+
+    def test_native_discriminator_identity(self):
+        from avrotize.schema_inference import AvroSchemaInferrer
+        from fastavro import parse_schema
+        from fastavro.validation import validate_many
+
+        values = [
+            {'kind': label, field: i}
+            for i in range(10)
+            for label, field in ((True, 'boolean'), (1, 'number'), ('1', 'text'))
+        ]
+        result = infer_choice_type(values)
+        self.assertEqual(result.discriminator_field, 'kind')
+        self.assertEqual(len(result.discriminator_values), 3)
+        self.assertEqual(len(result.clusters), 3)
+        self.assertEqual(sum(len(cluster.documents) for cluster in result.clusters), len(values))
+        schema = AvroSchemaInferrer(infer_choices=True).infer_from_json_values('Native', values)
+        self.assertEqual(len({variant['name'] for variant in schema}), 3)
+        self.assertTrue(validate_many(values, parse_schema(schema)))
+        wrapped = [{'payload': value} for value in values]
+        schema = AvroSchemaInferrer(infer_choices=True).infer_from_json_values('Envelope', wrapped)
+        self.assertTrue(validate_many(wrapped, parse_schema(schema)))
 
     def test_avro_schema_generation_discriminated(self):
         """Test that discriminated unions produce valid Avro schemas."""
@@ -386,9 +404,11 @@ class TestChoiceInferenceIntegration(unittest.TestCase):
         instance_errors = validate_jstruct_instances(schema, values)
         self.assertEqual(instance_errors, [], f"Instance validation errors: {instance_errors}")
 
-    def test_nested_discriminator_avro_schema(self):
-        """Test Avro schema generation for nested discriminator."""
+    def test_cloudevents_avro_schema(self):
+        """Generate distinct, valid Avro payload records for each CloudEvents type."""
         from avrotize.schema_inference import AvroSchemaInferrer
+        from fastavro import parse_schema
+        from fastavro.validation import validate_many
         
         path = get_test_file_path('test38_cloudevents.jsonl')
         values = load_jsonl(path)
@@ -396,13 +416,14 @@ class TestChoiceInferenceIntegration(unittest.TestCase):
         inferrer = AvroSchemaInferrer(namespace='test.cloudevents', infer_choices=True)
         schema = inferrer.infer_from_json_values('CloudEvent', values)
         
-        # Should be an envelope record
-        self.assertIsInstance(schema, dict)
-        self.assertEqual(schema['type'], 'record')
-        
-        # data field should be a union
-        fields_by_name = {f['name']: f for f in schema['fields']}
-        self.assertIn('data', fields_by_name)
+        self.assertIsInstance(schema, list)
+        self.assertEqual(len(schema), 5)
+        self.assertEqual({
+            next(field['default'] for field in variant['fields'] if field['name'] == 'type')
+            for variant in schema
+        }, {value['type'] for value in values})
+        parsed_schema = parse_schema(schema)
+        self.assertTrue(validate_many(values, parsed_schema))
 
 
 class TestRecursiveChoiceInference(unittest.TestCase):
@@ -426,10 +447,13 @@ class TestRecursiveChoiceInference(unittest.TestCase):
         inferrer1 = JsonStructureSchemaInferrer(infer_choices=True, choice_depth=1)
         schema1 = inferrer1.infer_from_json_values('Event', values)
         
-        # Navigate to event.choices.Play.properties.play
+        def variant(schema, choice, label):
+            reference = choice['choices'][label]['type']['$ref']
+            return schema['definitions'][reference.rsplit('/', 1)[-1]]
+
         event_prop = schema1.get('properties', {}).get('event', {})
         self.assertEqual(event_prop.get('type'), 'choice', "event should be a choice")
-        play_variant = event_prop.get('choices', {}).get('play', {})
+        play_variant = variant(schema1, event_prop, 'play')
         play_prop = play_variant.get('properties', {}).get('play', {})
         self.assertEqual(play_prop.get('type'), 'object', 
                         "With depth=1, nested play should be object, not choice")
@@ -440,7 +464,7 @@ class TestRecursiveChoiceInference(unittest.TestCase):
         
         event_prop2 = schema2.get('properties', {}).get('event', {})
         self.assertEqual(event_prop2.get('type'), 'choice', "event should be a choice")
-        play_variant2 = event_prop2.get('choices', {}).get('play', {})
+        play_variant2 = variant(schema2, event_prop2, 'play')
         play_prop2 = play_variant2.get('properties', {}).get('play', {})
         self.assertEqual(play_prop2.get('type'), 'choice', 
                         "With depth=2, nested play should be a choice")
@@ -451,12 +475,11 @@ class TestRecursiveChoiceInference(unittest.TestCase):
         self.assertIn('shot', nested_choices, "Should have shot variant")
         self.assertIn('cross', nested_choices, "Should have cross variant")
         
-        # Verify discriminator defaults (in definitions, since variants use $ref)
-        nested_defs = play_prop2.get('definitions', {})
-        pass_def = nested_defs.get('pass', {})
-        pass_subtype = pass_def.get('properties', {}).get('_subtype', {})
-        self.assertEqual(pass_subtype.get('default'), 'pass', 
-                        "pass variant should have _subtype default='pass'")
+        self.assertEqual(play_prop2['selector'], '_subtype')
+        self.assertIn('target', variant(schema2, play_prop2, 'pass')['required'])
+        for schema in (schema1, schema2):
+            self.assertEqual(validate_jstruct_schema(schema), [])
+            self.assertEqual(validate_jstruct_instances(schema, values), [])
     
     def test_recursive_choice_default_depth(self):
         """Test that default choice_depth=1 doesn't affect existing behavior."""
@@ -755,10 +778,11 @@ class TestLargeDiscriminatorSets(unittest.TestCase):
         a_def = definitions.get("A", {})
         a_properties = a_def.get("properties", {})
         
-        # 'score' should be inferred as 'integer', not 'null'
+        # Preserve both the integer values and the observed null.
         score_prop = a_properties.get("score", {})
-        self.assertEqual(score_prop.get("type"), "integer", 
-                        "score should be 'integer' (from non-null values), not 'null'")
+        self.assertEqual(set(score_prop["type"]), {"integer", "null"})
+        self.assertEqual(validate_jstruct_schema(schema), [])
+        self.assertEqual(validate_jstruct_instances(schema, values), [])
 
     def test_enum_inference_from_repeated_values(self):
         """Test that fields with low-cardinality repeated string values are detected as enums."""

@@ -1,0 +1,144 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "choice",
+  "$extends": "#/definitions/DocumentBase",
+  "selector": "version",
+  "choices": {
+    "1.0": {
+      "type": {
+        "$ref": "#/definitions/_1_0"
+      }
+    },
+    "2.0": {
+      "type": {
+        "$ref": "#/definitions/_2_0"
+      }
+    },
+    "3.0": {
+      "type": {
+        "$ref": "#/definitions/_3_0"
+      }
+    }
+  },
+  "definitions": {
+    "DocumentBase": {
+      "abstract": true,
+      "type": "object",
+      "name": "DocumentBase",
+      "properties": {
+        "version": {
+          "type": "string"
+        }
+      }
+    },
+    "_1_0": {
+      "type": "object",
+      "name": "_1_0",
+      "properties": {
+        "action": {
+          "type": "string",
+          "enum": [
+            "login",
+            "logout"
+          ]
+        },
+        "user": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "action",
+        "user"
+      ]
+    },
+    "_2_0": {
+      "type": "object",
+      "name": "_2_0",
+      "properties": {
+        "action": {
+          "type": "string",
+          "enum": [
+            "login",
+            "logout"
+          ]
+        },
+        "timestamp": {
+          "type": "datetime"
+        },
+        "userId": {
+          "type": "integer"
+        },
+        "userName": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "action",
+        "timestamp",
+        "userId",
+        "userName"
+      ]
+    },
+    "_3_0": {
+      "type": "object",
+      "name": "_3_0",
+      "properties": {
+        "action": {
+          "type": "object",
+          "name": "_3_0_action",
+          "properties": {
+            "method": {
+              "type": "string"
+            },
+            "reason": {
+              "type": "string"
+            },
+            "type": {
+              "type": "string",
+              "enum": [
+                "login",
+                "logout"
+              ]
+            }
+          },
+          "required": [
+            "type"
+          ]
+        },
+        "metadata": {
+          "type": "object",
+          "name": "_3_0_metadata",
+          "properties": {
+            "ip": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "ip"
+          ]
+        },
+        "timestamp": {
+          "type": "datetime"
+        },
+        "userId": {
+          "type": "integer"
+        },
+        "userName": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "action",
+        "metadata",
+        "timestamp",
+        "userId",
+        "userName"
+      ]
+    }
+  }
+}

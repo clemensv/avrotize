@@ -1,0 +1,158 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "choice",
+  "$extends": "#/definitions/DocumentBase",
+  "selector": "messageType",
+  "choices": {
+    "command": {
+      "type": {
+        "$ref": "#/definitions/command"
+      }
+    },
+    "event": {
+      "type": {
+        "$ref": "#/definitions/event"
+      }
+    },
+    "query": {
+      "type": {
+        "$ref": "#/definitions/query"
+      }
+    }
+  },
+  "definitions": {
+    "DocumentBase": {
+      "abstract": true,
+      "type": "object",
+      "name": "DocumentBase",
+      "properties": {
+        "messageType": {
+          "type": "string"
+        }
+      }
+    },
+    "command": {
+      "type": "object",
+      "name": "command",
+      "properties": {
+        "command": {
+          "type": "string"
+        },
+        "correlationId": {
+          "type": "string"
+        },
+        "payload": {
+          "type": "object",
+          "name": "command_payload",
+          "properties": {
+            "customerId": {
+              "type": "integer"
+            },
+            "delta": {
+              "type": "integer"
+            },
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "orderId": {
+              "type": "integer"
+            },
+            "sku": {
+              "type": "string"
+            }
+          }
+        },
+        "reason": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "command",
+        "correlationId",
+        "payload"
+      ]
+    },
+    "event": {
+      "type": "object",
+      "name": "event",
+      "properties": {
+        "data": {
+          "type": "object",
+          "name": "event_data",
+          "properties": {
+            "customerId": {
+              "type": "integer"
+            },
+            "newQuantity": {
+              "type": "integer"
+            },
+            "orderId": {
+              "type": "integer"
+            },
+            "sku": {
+              "type": "string"
+            },
+            "trackingNumber": {
+              "type": "string"
+            }
+          }
+        },
+        "event": {
+          "type": "string"
+        },
+        "sequence": {
+          "type": "integer"
+        },
+        "timestamp": {
+          "type": "datetime"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "data",
+        "event",
+        "sequence",
+        "timestamp"
+      ]
+    },
+    "query": {
+      "type": "object",
+      "name": "query",
+      "properties": {
+        "correlationId": {
+          "type": "string"
+        },
+        "parameters": {
+          "type": "object",
+          "name": "query_parameters",
+          "properties": {
+            "customerId": {
+              "type": "integer"
+            },
+            "limit": {
+              "type": "integer"
+            },
+            "orderId": {
+              "type": "integer"
+            }
+          }
+        },
+        "query": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "correlationId",
+        "parameters",
+        "query"
+      ]
+    }
+  }
+}

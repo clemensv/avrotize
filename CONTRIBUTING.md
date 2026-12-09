@@ -68,5 +68,23 @@ and the generated result. Changes to a public command, API, schema behavior, or
 runtime requirement may also need documentation, tests, a changelog note, or a
 migration note; maintainers can help identify the relevant evidence.
 
+JSONL fixtures in `test/json` and `test/jsons` have adjacent JSON Structure
+references: `*-ref.struct.json`, `*-ref-enums.struct.json`,
+`*-ref-choices.struct.json`, and `*-ref-choices-enums.struct.json`.
+`TestJson2sFixtures.test_jsonl_schema_references` compares the complete parsed
+output for each flag combination and fails if a reference is missing. Tests
+never rewrite references; update and review them explicitly for intentional
+output changes. Before updating references, run
+`TestJson2sFixtures.test_jsonl_schema_and_instance_validation`: it checks every
+source record in all four modes, Core constraints missed by the SDK, reference
+resolution, and record-order independence. Focused negative probes check required
+nullable fields, variant payloads, and enum constraints.
+
+The instance-validation helper projects scoped JSON aliases because the SDK
+expects canonical property names. It also preserves referenced type constraints
+that the SDK's type-reference expansion otherwise drops. Neither adaptation
+changes the source records or generated schemas. References are updated only
+after these semantic checks pass.
+
 The detailed maintainer decision process is in
 [GOVERNANCE.md](GOVERNANCE.md). Support routes are in [SUPPORT.md](SUPPORT.md).

@@ -1,0 +1,115 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "$root": "#/definitions/DocumentValue",
+  "definitions": {
+    "_1": {
+      "type": "object",
+      "name": "_1",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "enum": [
+            1
+          ]
+        },
+        "x": {
+          "type": "integer"
+        },
+        "y": {
+          "type": "integer"
+        },
+        "z": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "code",
+        "x",
+        "y"
+      ]
+    },
+    "_2": {
+      "type": "object",
+      "name": "_2",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "enum": [
+            2
+          ]
+        },
+        "coordinates": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          }
+        },
+        "label": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "code",
+        "coordinates",
+        "name"
+      ]
+    },
+    "_3": {
+      "type": "object",
+      "name": "_3",
+      "properties": {
+        "center": {
+          "type": "object",
+          "name": "_3_center",
+          "properties": {
+            "x": {
+              "type": "integer"
+            },
+            "y": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "x",
+            "y"
+          ]
+        },
+        "code": {
+          "type": "integer",
+          "enum": [
+            3
+          ]
+        },
+        "filled": {
+          "type": "boolean"
+        },
+        "radius": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "center",
+        "code",
+        "radius"
+      ]
+    },
+    "DocumentValue": {
+      "type": [
+        {
+          "$ref": "#/definitions/_1"
+        },
+        {
+          "$ref": "#/definitions/_2"
+        },
+        {
+          "$ref": "#/definitions/_3"
+        }
+      ]
+    }
+  }
+}

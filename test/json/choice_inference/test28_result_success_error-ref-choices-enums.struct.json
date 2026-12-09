@@ -1,0 +1,120 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "$root": "#/definitions/DocumentValue",
+  "definitions": {
+    "false": {
+      "type": "object",
+      "name": "false",
+      "properties": {
+        "error": {
+          "type": "object",
+          "name": "false_error",
+          "properties": {
+            "code": {
+              "type": "string",
+              "enum": [
+                "NOT_FOUND",
+                "RATE_LIMIT",
+                "UNAUTHORIZED",
+                "VALIDATION"
+              ]
+            },
+            "fields": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "email",
+                  "phone"
+                ]
+              }
+            },
+            "message": {
+              "type": "string",
+              "enum": [
+                "Invalid input",
+                "Invalid token",
+                "Too many requests",
+                "User not found"
+              ]
+            }
+          },
+          "required": [
+            "code",
+            "message"
+          ]
+        },
+        "requestId": {
+          "type": "string"
+        },
+        "retryAfter": {
+          "type": "integer"
+        },
+        "success": {
+          "type": "boolean",
+          "enum": [
+            false
+          ]
+        }
+      },
+      "required": [
+        "error",
+        "requestId",
+        "success"
+      ]
+    },
+    "true": {
+      "type": "object",
+      "name": "true",
+      "properties": {
+        "cached": {
+          "type": "boolean"
+        },
+        "data": {
+          "type": "object",
+          "name": "true_data",
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "orderId": {
+              "type": "integer"
+            },
+            "total": {
+              "type": "double"
+            },
+            "userId": {
+              "type": "integer"
+            }
+          }
+        },
+        "requestId": {
+          "type": "string"
+        },
+        "success": {
+          "type": "boolean",
+          "enum": [
+            true
+          ]
+        }
+      },
+      "required": [
+        "data",
+        "requestId",
+        "success"
+      ]
+    },
+    "DocumentValue": {
+      "type": [
+        {
+          "$ref": "#/definitions/false"
+        },
+        {
+          "$ref": "#/definitions/true"
+        }
+      ]
+    }
+  }
+}

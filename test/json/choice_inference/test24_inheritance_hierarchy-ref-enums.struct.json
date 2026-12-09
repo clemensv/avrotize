@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "bedLength": {
+      "type": "double"
+    },
+    "bodyType": {
+      "type": "string",
+      "enum": [
+        "coupe",
+        "sedan"
+      ]
+    },
+    "crewCab": {
+      "type": "boolean"
+    },
+    "doors": {
+      "type": "integer"
+    },
+    "engineCC": {
+      "type": "integer"
+    },
+    "entityType": {
+      "type": "string",
+      "enum": [
+        "car",
+        "motorcycle",
+        "truck",
+        "vehicle"
+      ]
+    },
+    "id": {
+      "type": "integer"
+    },
+    "make": {
+      "type": "string",
+      "enum": [
+        "Chevy",
+        "Ford",
+        "Harley",
+        "Honda",
+        "Kawasaki",
+        "Toyota"
+      ]
+    },
+    "model": {
+      "type": "string",
+      "enum": [
+        "Camry",
+        "Civic",
+        "F-150",
+        "Mustang",
+        "Ninja",
+        "Silverado",
+        "Sportster"
+      ]
+    },
+    "towingCapacity": {
+      "type": "integer"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "cruiser",
+        "sport"
+      ]
+    },
+    "year": {
+      "type": "integer"
+    }
+  },
+  "required": [
+    "entityType",
+    "id",
+    "make",
+    "model",
+    "year"
+  ]
+}

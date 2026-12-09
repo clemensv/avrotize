@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "data": {
+      "type": "object",
+      "name": "Document_data",
+      "properties": {
+        "legacy": {
+          "type": "boolean"
+        },
+        "migrated": {
+          "type": "boolean"
+        },
+        "unknown": {
+          "type": "boolean"
+        }
+      }
+    },
+    "id": {
+      "type": "integer"
+    },
+    "members": {
+      "type": "array",
+      "items": {
+        "type": "integer"
+      }
+    },
+    "name": {
+      "type": "string"
+    },
+    "type": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "type"
+  ]
+}

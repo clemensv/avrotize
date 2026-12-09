@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "extra": {
+      "type": "string"
+    },
+    "flag": {
+      "type": "integer"
+    },
+    "id": {
+      "type": "integer"
+    },
+    "more": {
+      "type": "boolean"
+    },
+    "name": {
+      "type": "string"
+    },
+    "value": {
+      "type": "integer"
+    }
+  },
+  "required": [
+    "id",
+    "name",
+    "value"
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "choice",
+  "$extends": "#/definitions/DocumentBase",
+  "selector": "level",
+  "choices": {
+    "debug": {
+      "type": {
+        "$ref": "#/definitions/debug"
+      }
+    },
+    "error": {
+      "type": {
+        "$ref": "#/definitions/error"
+      }
+    },
+    "info": {
+      "type": {
+        "$ref": "#/definitions/info"
+      }
+    },
+    "warn": {
+      "type": {
+        "$ref": "#/definitions/warn"
+      }
+    }
+  },
+  "definitions": {
+    "DocumentBase": {
+      "abstract": true,
+      "type": "object",
+      "name": "DocumentBase",
+      "properties": {
+        "msg": {
+          "type": "string"
+        },
+        "pid": {
+          "type": "integer"
+        },
+        "level": {
+          "type": "string",
+          "enum": [
+            "debug",
+            "error",
+            "info",
+            "warn"
+          ]
+        }
+      },
+      "required": [
+        "msg",
+        "pid"
+      ]
+    },
+    "debug": {
+      "type": "object",
+      "name": "debug",
+      "properties": {
+        "key": {
+          "type": "string"
+        },
+        "ttl": {
+          "type": "integer"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "key",
+        "ttl"
+      ]
+    },
+    "error": {
+      "type": "object",
+      "name": "error",
+      "properties": {
+        "error": {
+          "type": "object",
+          "name": "error_error",
+          "properties": {
+            "code": {
+              "type": "string",
+              "enum": [
+                "E001",
+                "E999"
+              ]
+            },
+            "stack": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "code"
+          ]
+        },
+        "fatal": {
+          "type": "boolean"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "error"
+      ]
+    },
+    "info": {
+      "type": "object",
+      "name": "info",
+      "properties": {
+        "host": {
+          "type": "string"
+        },
+        "method": {
+          "type": "string"
+        },
+        "path": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase"
+    },
+    "warn": {
+      "type": "object",
+      "name": "warn",
+      "properties": {
+        "attempt": {
+          "type": "integer"
+        },
+        "duration_ms": {
+          "type": "integer"
+        },
+        "max": {
+          "type": "integer"
+        },
+        "query": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase"
+    }
+  }
+}

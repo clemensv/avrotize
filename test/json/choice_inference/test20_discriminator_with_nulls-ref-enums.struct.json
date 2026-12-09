@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "email": {
+      "type": "string"
+    },
+    "id": {
+      "type": "integer"
+    },
+    "kind": {
+      "type": [
+        {
+          "$ref": "#/definitions/Document_kind_string"
+        },
+        "null"
+      ]
+    },
+    "legacy": {
+      "type": "boolean"
+    },
+    "model": {
+      "type": "string",
+      "enum": [
+        "claude-3",
+        "gpt-4"
+      ]
+    },
+    "name": {
+      "type": "string"
+    },
+    "permissions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "temperature": {
+      "type": "double"
+    }
+  },
+  "required": [
+    "id",
+    "name"
+  ],
+  "definitions": {
+    "Document_kind_string": {
+      "type": "string",
+      "enum": [
+        "bot",
+        "system",
+        "user"
+      ],
+      "name": "Document_kind_string"
+    }
+  }
+}

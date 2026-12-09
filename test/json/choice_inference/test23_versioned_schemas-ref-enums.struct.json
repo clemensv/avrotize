@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "action": {
+      "type": [
+        {
+          "$ref": "#/definitions/Document_action_string"
+        },
+        {
+          "$ref": "#/definitions/Document_action"
+        }
+      ]
+    },
+    "metadata": {
+      "type": "object",
+      "name": "Document_metadata",
+      "properties": {
+        "ip": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "ip"
+      ]
+    },
+    "timestamp": {
+      "type": "datetime"
+    },
+    "user": {
+      "type": "string"
+    },
+    "userId": {
+      "type": "integer"
+    },
+    "userName": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "action",
+    "version"
+  ],
+  "definitions": {
+    "Document_action_string": {
+      "type": "string",
+      "enum": [
+        "login",
+        "logout"
+      ],
+      "name": "Document_action_string"
+    },
+    "Document_action": {
+      "type": "object",
+      "name": "Document_action",
+      "properties": {
+        "method": {
+          "type": "string"
+        },
+        "reason": {
+          "type": "string"
+        },
+        "type": {
+          "type": "string",
+          "enum": [
+            "login",
+            "logout"
+          ]
+        }
+      },
+      "required": [
+        "type"
+      ]
+    }
+  }
+}

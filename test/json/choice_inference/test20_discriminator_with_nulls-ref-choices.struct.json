@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "$root": "#/definitions/DocumentValue",
+  "definitions": {
+    "DocumentVariant1": {
+      "type": "object",
+      "name": "DocumentVariant1",
+      "properties": {
+        "email": {
+          "type": "string"
+        },
+        "id": {
+          "type": "integer"
+        },
+        "kind": {
+          "type": "string"
+        },
+        "model": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "permissions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "temperature": {
+          "type": "double"
+        }
+      },
+      "required": [
+        "id",
+        "kind",
+        "name"
+      ]
+    },
+    "DocumentVariant2": {
+      "type": "object",
+      "name": "DocumentVariant2",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "kind": {
+          "type": "null"
+        },
+        "legacy": {
+          "type": "boolean"
+        },
+        "name": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "legacy",
+        "name"
+      ]
+    },
+    "DocumentValue": {
+      "type": [
+        {
+          "$ref": "#/definitions/DocumentVariant1"
+        },
+        {
+          "$ref": "#/definitions/DocumentVariant2"
+        }
+      ]
+    }
+  }
+}

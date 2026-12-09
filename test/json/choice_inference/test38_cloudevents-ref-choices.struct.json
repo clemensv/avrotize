@@ -1,0 +1,202 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "choice",
+  "$extends": "#/definitions/DocumentBase",
+  "selector": "type",
+  "choices": {
+    "com.example.inventory.updated": {
+      "type": {
+        "$ref": "#/definitions/com_example_inventory_updated"
+      }
+    },
+    "com.example.order.placed": {
+      "type": {
+        "$ref": "#/definitions/com_example_order_placed"
+      }
+    },
+    "com.example.order.shipped": {
+      "type": {
+        "$ref": "#/definitions/com_example_order_shipped"
+      }
+    },
+    "com.example.user.created": {
+      "type": {
+        "$ref": "#/definitions/com_example_user_created"
+      }
+    },
+    "com.example.user.deleted": {
+      "type": {
+        "$ref": "#/definitions/com_example_user_deleted"
+      }
+    }
+  },
+  "definitions": {
+    "DocumentBase": {
+      "abstract": true,
+      "type": "object",
+      "name": "DocumentBase",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "source": {
+          "type": "string"
+        },
+        "specversion": {
+          "type": "string"
+        },
+        "type": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "source",
+        "specversion"
+      ]
+    },
+    "com_example_inventory_updated": {
+      "type": "object",
+      "name": "com_example_inventory_updated",
+      "properties": {
+        "data": {
+          "type": "object",
+          "name": "com_example_inventory_updated_data",
+          "properties": {
+            "quantity": {
+              "type": "integer"
+            },
+            "sku": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "quantity",
+            "sku"
+          ]
+        },
+        "subject": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "data",
+        "subject"
+      ]
+    },
+    "com_example_order_placed": {
+      "type": "object",
+      "name": "com_example_order_placed",
+      "properties": {
+        "data": {
+          "type": "object",
+          "name": "com_example_order_placed_data",
+          "properties": {
+            "orderId": {
+              "type": "integer"
+            },
+            "total": {
+              "type": "double"
+            }
+          },
+          "required": [
+            "orderId",
+            "total"
+          ]
+        },
+        "datacontenttype": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "data",
+        "datacontenttype"
+      ]
+    },
+    "com_example_order_shipped": {
+      "type": "object",
+      "name": "com_example_order_shipped",
+      "properties": {
+        "data": {
+          "type": "object",
+          "name": "com_example_order_shipped_data",
+          "properties": {
+            "orderId": {
+              "type": "integer"
+            },
+            "trackingNumber": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "orderId",
+            "trackingNumber"
+          ]
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "data"
+      ]
+    },
+    "com_example_user_created": {
+      "type": "object",
+      "name": "com_example_user_created",
+      "properties": {
+        "data": {
+          "type": "object",
+          "name": "com_example_user_created_data",
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "userId": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "name",
+            "userId"
+          ]
+        },
+        "time": {
+          "type": "datetime"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "data"
+      ]
+    },
+    "com_example_user_deleted": {
+      "type": "object",
+      "name": "com_example_user_deleted",
+      "properties": {
+        "data": {
+          "type": "object",
+          "name": "com_example_user_deleted_data",
+          "properties": {
+            "userId": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "userId"
+          ]
+        },
+        "time": {
+          "type": "datetime"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "data",
+        "time"
+      ]
+    }
+  }
+}

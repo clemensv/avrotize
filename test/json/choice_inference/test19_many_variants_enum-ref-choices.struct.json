@@ -1,0 +1,259 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "choice",
+  "$extends": "#/definitions/DocumentBase",
+  "selector": "shape",
+  "choices": {
+    "arc": {
+      "type": {
+        "$ref": "#/definitions/arc"
+      }
+    },
+    "bezier": {
+      "type": {
+        "$ref": "#/definitions/bezier"
+      }
+    },
+    "circle": {
+      "type": {
+        "$ref": "#/definitions/circle"
+      }
+    },
+    "ellipse": {
+      "type": {
+        "$ref": "#/definitions/ellipse"
+      }
+    },
+    "line": {
+      "type": {
+        "$ref": "#/definitions/line"
+      }
+    },
+    "polygon": {
+      "type": {
+        "$ref": "#/definitions/polygon"
+      }
+    },
+    "rectangle": {
+      "type": {
+        "$ref": "#/definitions/rectangle"
+      }
+    },
+    "square": {
+      "type": {
+        "$ref": "#/definitions/square"
+      }
+    },
+    "triangle": {
+      "type": {
+        "$ref": "#/definitions/triangle"
+      }
+    }
+  },
+  "definitions": {
+    "DocumentBase": {
+      "abstract": true,
+      "type": "object",
+      "name": "DocumentBase",
+      "properties": {
+        "shape": {
+          "type": "string"
+        }
+      }
+    },
+    "arc": {
+      "type": "object",
+      "name": "arc",
+      "properties": {
+        "cx": {
+          "type": "integer"
+        },
+        "cy": {
+          "type": "integer"
+        },
+        "endAngle": {
+          "type": "integer"
+        },
+        "radius": {
+          "type": "integer"
+        },
+        "startAngle": {
+          "type": "integer"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "cx",
+        "cy",
+        "endAngle",
+        "radius",
+        "startAngle"
+      ]
+    },
+    "bezier": {
+      "type": "object",
+      "name": "bezier",
+      "properties": {
+        "points": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "integer"
+            }
+          }
+        },
+        "tension": {
+          "type": "double"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "points",
+        "tension"
+      ]
+    },
+    "circle": {
+      "type": "object",
+      "name": "circle",
+      "properties": {
+        "filled": {
+          "type": "boolean"
+        },
+        "radius": {
+          "type": "integer"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "radius"
+      ]
+    },
+    "ellipse": {
+      "type": "object",
+      "name": "ellipse",
+      "properties": {
+        "rotation": {
+          "type": "integer"
+        },
+        "rx": {
+          "type": "integer"
+        },
+        "ry": {
+          "type": "integer"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "rx",
+        "ry"
+      ]
+    },
+    "line": {
+      "type": "object",
+      "name": "line",
+      "properties": {
+        "strokeWidth": {
+          "type": "integer"
+        },
+        "x1": {
+          "type": "integer"
+        },
+        "x2": {
+          "type": "integer"
+        },
+        "y1": {
+          "type": "integer"
+        },
+        "y2": {
+          "type": "integer"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "x1",
+        "x2",
+        "y1",
+        "y2"
+      ]
+    },
+    "polygon": {
+      "type": "object",
+      "name": "polygon",
+      "properties": {
+        "radius": {
+          "type": "integer"
+        },
+        "rotation": {
+          "type": "integer"
+        },
+        "sides": {
+          "type": "integer"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "radius",
+        "sides"
+      ]
+    },
+    "rectangle": {
+      "type": "object",
+      "name": "rectangle",
+      "properties": {
+        "cornerRadius": {
+          "type": "integer"
+        },
+        "height": {
+          "type": "integer"
+        },
+        "width": {
+          "type": "integer"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "height",
+        "width"
+      ]
+    },
+    "square": {
+      "type": "object",
+      "name": "square",
+      "properties": {
+        "rotation": {
+          "type": "integer"
+        },
+        "side": {
+          "type": "integer"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "side"
+      ]
+    },
+    "triangle": {
+      "type": "object",
+      "name": "triangle",
+      "properties": {
+        "base": {
+          "type": "integer"
+        },
+        "height": {
+          "type": "integer"
+        },
+        "type": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "base",
+        "height"
+      ]
+    }
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "choice",
+  "$extends": "#/definitions/DocumentBase",
+  "selector": "event_type",
+  "choices": {
+    "metric": {
+      "type": {
+        "$ref": "#/definitions/metric"
+      }
+    },
+    "order_placed": {
+      "type": {
+        "$ref": "#/definitions/order_placed"
+      }
+    },
+    "user_signup": {
+      "type": {
+        "$ref": "#/definitions/user_signup"
+      }
+    }
+  },
+  "definitions": {
+    "DocumentBase": {
+      "abstract": true,
+      "type": "object",
+      "name": "DocumentBase",
+      "properties": {
+        "event_type": {
+          "type": "string",
+          "enum": [
+            "metric",
+            "order_placed",
+            "user_signup"
+          ]
+        }
+      }
+    },
+    "metric": {
+      "type": "object",
+      "name": "metric",
+      "properties": {
+        "host": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "tags": {
+          "type": "object",
+          "name": "metric_tags",
+          "properties": {
+            "env": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "env"
+          ]
+        },
+        "unit": {
+          "type": "string",
+          "enum": [
+            "MB",
+            "percent"
+          ]
+        },
+        "value": {
+          "type": "double"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "name",
+        "value"
+      ]
+    },
+    "order_placed": {
+      "type": "object",
+      "name": "order_placed",
+      "properties": {
+        "discount": {
+          "type": "integer"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "name": "order_placed_items",
+            "properties": {
+              "qty": {
+                "type": "integer"
+              },
+              "sku": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "qty",
+              "sku"
+            ]
+          }
+        },
+        "orderId": {
+          "type": "string"
+        },
+        "total": {
+          "type": "double"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "items",
+        "orderId",
+        "total"
+      ]
+    },
+    "user_signup": {
+      "type": "object",
+      "name": "user_signup",
+      "properties": {
+        "age": {
+          "type": "integer"
+        },
+        "email": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "phone": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "email",
+        "name"
+      ]
+    }
+  }
+}

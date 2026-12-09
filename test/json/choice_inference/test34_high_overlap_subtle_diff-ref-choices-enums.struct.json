@@ -1,0 +1,136 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "choice",
+  "$extends": "#/definitions/DocumentBase",
+  "selector": "type",
+  "choices": {
+    "domestic": {
+      "type": {
+        "$ref": "#/definitions/domestic"
+      }
+    },
+    "international": {
+      "type": {
+        "$ref": "#/definitions/international"
+      }
+    }
+  },
+  "definitions": {
+    "DocumentBase": {
+      "abstract": true,
+      "type": "object",
+      "name": "DocumentBase",
+      "properties": {
+        "cost": {
+          "type": "double"
+        },
+        "id": {
+          "type": "integer"
+        },
+        "weight": {
+          "type": "double"
+        },
+        "type": {
+          "type": "string",
+          "enum": [
+            "domestic",
+            "international"
+          ]
+        }
+      },
+      "required": [
+        "cost",
+        "id",
+        "weight"
+      ]
+    },
+    "domestic": {
+      "type": "object",
+      "name": "domestic",
+      "properties": {
+        "carrier": {
+          "type": "string",
+          "enum": [
+            "FedEx",
+            "UPS",
+            "USPS"
+          ]
+        },
+        "destination": {
+          "type": "string",
+          "enum": [
+            "DEN",
+            "LA",
+            "MIA"
+          ]
+        },
+        "insurance": {
+          "type": "boolean"
+        },
+        "origin": {
+          "type": "string",
+          "enum": [
+            "CHI",
+            "NYC",
+            "SEA"
+          ]
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "carrier",
+        "destination",
+        "origin"
+      ]
+    },
+    "international": {
+      "type": "object",
+      "name": "international",
+      "properties": {
+        "carrier": {
+          "type": "string",
+          "enum": [
+            "DHL",
+            "FedEx",
+            "UPS"
+          ]
+        },
+        "customsValue": {
+          "type": "double"
+        },
+        "destination": {
+          "type": "string",
+          "enum": [
+            "LON",
+            "PAR",
+            "TYO"
+          ]
+        },
+        "dutiesPaid": {
+          "type": "boolean"
+        },
+        "hsCode": {
+          "type": "string"
+        },
+        "origin": {
+          "type": "string",
+          "enum": [
+            "LA",
+            "MIA",
+            "NYC"
+          ]
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "carrier",
+        "customsValue",
+        "destination",
+        "hsCode",
+        "origin"
+      ]
+    }
+  }
+}

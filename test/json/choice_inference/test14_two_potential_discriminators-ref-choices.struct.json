@@ -1,0 +1,104 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "choice",
+  "$extends": "#/definitions/DocumentBase",
+  "selector": "type",
+  "choices": {
+    "premium": {
+      "type": {
+        "$ref": "#/definitions/premium"
+      }
+    },
+    "standard": {
+      "type": {
+        "$ref": "#/definitions/standard"
+      }
+    },
+    "trial": {
+      "type": {
+        "$ref": "#/definitions/trial"
+      }
+    }
+  },
+  "definitions": {
+    "DocumentBase": {
+      "abstract": true,
+      "type": "object",
+      "name": "DocumentBase",
+      "properties": {
+        "currency": {
+          "type": "string"
+        },
+        "region": {
+          "type": "string"
+        },
+        "sku": {
+          "type": "string"
+        },
+        "vat": {
+          "type": "integer"
+        },
+        "type": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "currency",
+        "region",
+        "sku"
+      ]
+    },
+    "premium": {
+      "type": "object",
+      "name": "premium",
+      "properties": {
+        "features": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "price": {
+          "type": "double"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "features",
+        "price"
+      ]
+    },
+    "standard": {
+      "type": "object",
+      "name": "standard",
+      "properties": {
+        "price": {
+          "type": "double"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "price"
+      ]
+    },
+    "trial": {
+      "type": "object",
+      "name": "trial",
+      "properties": {
+        "expires": {
+          "type": "date"
+        },
+        "price": {
+          "type": "integer"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "expires",
+        "price"
+      ]
+    }
+  }
+}

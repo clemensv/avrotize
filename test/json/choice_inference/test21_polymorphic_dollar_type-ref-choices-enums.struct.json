@@ -1,0 +1,148 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "choice",
+  "$extends": "#/definitions/DocumentBase",
+  "selector": "_type",
+  "choices": {
+    "com.example.Address": {
+      "type": {
+        "$ref": "#/definitions/com_example_Address"
+      }
+    },
+    "com.example.Company": {
+      "type": {
+        "$ref": "#/definitions/com_example_Company"
+      }
+    },
+    "com.example.Person": {
+      "type": {
+        "$ref": "#/definitions/com_example_Person"
+      }
+    },
+    "com.example.PhoneNumber": {
+      "type": {
+        "$ref": "#/definitions/com_example_PhoneNumber"
+      }
+    }
+  },
+  "definitions": {
+    "DocumentBase": {
+      "abstract": true,
+      "type": "object",
+      "name": "DocumentBase",
+      "properties": {
+        "_type": {
+          "type": "string",
+          "enum": [
+            "com.example.Address",
+            "com.example.Company",
+            "com.example.Person",
+            "com.example.PhoneNumber"
+          ],
+          "altnames": {
+            "json": "$type"
+          }
+        }
+      }
+    },
+    "com_example_Address": {
+      "type": "object",
+      "name": "com_example_Address",
+      "properties": {
+        "apt": {
+          "type": "string"
+        },
+        "city": {
+          "type": "string",
+          "enum": [
+            "LA",
+            "NYC"
+          ]
+        },
+        "street": {
+          "type": "string"
+        },
+        "zip": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "city",
+        "street",
+        "zip"
+      ]
+    },
+    "com_example_Company": {
+      "type": "object",
+      "name": "com_example_Company",
+      "properties": {
+        "employees": {
+          "type": "integer"
+        },
+        "name": {
+          "type": "string"
+        },
+        "public": {
+          "type": "boolean"
+        },
+        "taxId": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "employees",
+        "name",
+        "taxId"
+      ]
+    },
+    "com_example_Person": {
+      "type": "object",
+      "name": "com_example_Person",
+      "properties": {
+        "age": {
+          "type": "integer"
+        },
+        "firstName": {
+          "type": "string"
+        },
+        "lastName": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "age",
+        "firstName",
+        "lastName"
+      ]
+    },
+    "com_example_PhoneNumber": {
+      "type": "object",
+      "name": "com_example_PhoneNumber",
+      "properties": {
+        "country": {
+          "type": "string"
+        },
+        "number": {
+          "type": "string"
+        },
+        "type": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "country",
+        "number",
+        "type"
+      ]
+    }
+  }
+}

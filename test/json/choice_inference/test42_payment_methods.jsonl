@@ -7,3 +7,194 @@
 {"method": "paypal", "email": "bob@example.com", "verified": false, "payerId": "PAY-002"}
 {"method": "crypto", "currency": "BTC", "address": "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa", "network": "mainnet"}
 {"method": "crypto", "currency": "ETH", "address": "0x742d35Cc6634C0532925a3b844Bc9e7595f", "network": "mainnet"}
+{"method": "card", "brand": "visa", "last4": "0010", "expMonth": 12, "expYear": 2026, "funding": "credit"}
+{"method": "card", "brand": "mastercard", "last4": "0011", "expMonth": 6, "expYear": 2027, "funding": "debit"}
+{"method": "card", "brand": "amex", "last4": "0012", "expMonth": 3, "expYear": 2028, "funding": "credit", "cvcCheck": "pass"}
+{"method": "bank_account", "bankName": "Chase-0013", "last4": "0013", "accountType": "checking", "routingNumber": "021000021"}
+{"method": "bank_account", "bankName": "BoA-0014", "last4": "0014", "accountType": "savings", "routingNumber": "026009593"}
+{"method": "paypal", "email": "alice15@example.com", "verified": true, "payerId": "PAY-001-0015"}
+{"method": "paypal", "email": "bob16@example.com", "verified": false, "payerId": "PAY-002-0016"}
+{"method": "crypto", "currency": "BTC", "address": "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa-0017", "network": "mainnet"}
+{"method": "crypto", "currency": "ETH", "address": "0x742d35Cc6634C0532925a3b844Bc9e7595f-0018", "network": "mainnet"}
+{"method": "card", "brand": "visa", "last4": "0019", "expMonth": 12, "expYear": 2035, "funding": "credit"}
+{"method": "card", "brand": "mastercard", "last4": "0020", "expMonth": 6, "expYear": 2026, "funding": "debit"}
+{"method": "card", "brand": "amex", "last4": "0021", "expMonth": 3, "expYear": 2027, "funding": "credit", "cvcCheck": "pass"}
+{"method": "bank_account", "bankName": "Chase-0022", "last4": "0022", "accountType": "checking", "routingNumber": "021000021"}
+{"method": "bank_account", "bankName": "BoA-0023", "last4": "0023", "accountType": "savings", "routingNumber": "026009593"}
+{"method": "paypal", "email": "alice24@example.com", "verified": true, "payerId": "PAY-001-0024"}
+{"method": "paypal", "email": "bob25@example.com", "verified": false, "payerId": "PAY-002-0025"}
+{"method": "crypto", "currency": "BTC", "address": "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa-0026", "network": "mainnet"}
+{"method": "crypto", "currency": "ETH", "address": "0x742d35Cc6634C0532925a3b844Bc9e7595f-0027", "network": "mainnet"}
+{"method": "card", "brand": "visa", "last4": "0028", "expMonth": 12, "expYear": 2034, "funding": "credit"}
+{"method": "card", "brand": "mastercard", "last4": "0029", "expMonth": 6, "expYear": 2035, "funding": "debit"}
+{"method": "card", "brand": "amex", "last4": "0030", "expMonth": 3, "expYear": 2026, "funding": "credit", "cvcCheck": "pass"}
+{"method": "bank_account", "bankName": "Chase-0031", "last4": "0031", "accountType": "checking", "routingNumber": "021000021"}
+{"method": "bank_account", "bankName": "BoA-0032", "last4": "0032", "accountType": "savings", "routingNumber": "026009593"}
+{"method": "paypal", "email": "alice33@example.com", "verified": true, "payerId": "PAY-001-0033"}
+{"method": "paypal", "email": "bob34@example.com", "verified": false, "payerId": "PAY-002-0034"}
+{"method": "crypto", "currency": "BTC", "address": "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa-0035", "network": "mainnet"}
+{"method": "crypto", "currency": "ETH", "address": "0x742d35Cc6634C0532925a3b844Bc9e7595f-0036", "network": "mainnet"}
+{"method": "card", "brand": "visa", "last4": "0037", "expMonth": 12, "expYear": 2033, "funding": "credit"}
+{"method": "card", "brand": "mastercard", "last4": "0038", "expMonth": 6, "expYear": 2034, "funding": "debit"}
+{"method": "card", "brand": "amex", "last4": "0039", "expMonth": 3, "expYear": 2035, "funding": "credit", "cvcCheck": "pass"}
+{"method": "bank_account", "bankName": "Chase-0040", "last4": "0040", "accountType": "checking", "routingNumber": "021000021"}
+{"method": "bank_account", "bankName": "BoA-0041", "last4": "0041", "accountType": "savings", "routingNumber": "026009593"}
+{"method": "paypal", "email": "alice42@example.com", "verified": true, "payerId": "PAY-001-0042"}
+{"method": "paypal", "email": "bob43@example.com", "verified": false, "payerId": "PAY-002-0043"}
+{"method": "crypto", "currency": "BTC", "address": "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa-0044", "network": "mainnet"}
+{"method": "crypto", "currency": "ETH", "address": "0x742d35Cc6634C0532925a3b844Bc9e7595f-0045", "network": "mainnet"}
+{"method": "card", "brand": "visa", "last4": "0046", "expMonth": 12, "expYear": 2032, "funding": "credit"}
+{"method": "card", "brand": "mastercard", "last4": "0047", "expMonth": 6, "expYear": 2033, "funding": "debit"}
+{"method": "card", "brand": "amex", "last4": "0048", "expMonth": 3, "expYear": 2034, "funding": "credit", "cvcCheck": "pass"}
+{"method": "bank_account", "bankName": "Chase-0049", "last4": "0049", "accountType": "checking", "routingNumber": "021000021"}
+{"method": "bank_account", "bankName": "BoA-0050", "last4": "0050", "accountType": "savings", "routingNumber": "026009593"}
+{"method": "paypal", "email": "alice51@example.com", "verified": true, "payerId": "PAY-001-0051"}
+{"method": "paypal", "email": "bob52@example.com", "verified": false, "payerId": "PAY-002-0052"}
+{"method": "crypto", "currency": "BTC", "address": "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa-0053", "network": "mainnet"}
+{"method": "crypto", "currency": "ETH", "address": "0x742d35Cc6634C0532925a3b844Bc9e7595f-0054", "network": "mainnet"}
+{"method": "card", "brand": "visa", "last4": "0055", "expMonth": 12, "expYear": 2031, "funding": "credit"}
+{"method": "card", "brand": "mastercard", "last4": "0056", "expMonth": 6, "expYear": 2032, "funding": "debit"}
+{"method": "card", "brand": "amex", "last4": "0057", "expMonth": 3, "expYear": 2033, "funding": "credit", "cvcCheck": "pass"}
+{"method": "bank_account", "bankName": "Chase-0058", "last4": "0058", "accountType": "checking", "routingNumber": "021000021"}
+{"method": "bank_account", "bankName": "BoA-0059", "last4": "0059", "accountType": "savings", "routingNumber": "026009593"}
+{"method": "paypal", "email": "alice60@example.com", "verified": true, "payerId": "PAY-001-0060"}
+{"method": "paypal", "email": "bob61@example.com", "verified": false, "payerId": "PAY-002-0061"}
+{"method": "crypto", "currency": "BTC", "address": "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa-0062", "network": "mainnet"}
+{"method": "crypto", "currency": "ETH", "address": "0x742d35Cc6634C0532925a3b844Bc9e7595f-0063", "network": "mainnet"}
+{"method": "card", "brand": "visa", "last4": "0064", "expMonth": 12, "expYear": 2030, "funding": "credit"}
+{"method": "card", "brand": "mastercard", "last4": "0065", "expMonth": 6, "expYear": 2031, "funding": "debit"}
+{"method": "card", "brand": "amex", "last4": "0066", "expMonth": 3, "expYear": 2032, "funding": "credit", "cvcCheck": "pass"}
+{"method": "bank_account", "bankName": "Chase-0067", "last4": "0067", "accountType": "checking", "routingNumber": "021000021"}
+{"method": "bank_account", "bankName": "BoA-0068", "last4": "0068", "accountType": "savings", "routingNumber": "026009593"}
+{"method": "paypal", "email": "alice69@example.com", "verified": true, "payerId": "PAY-001-0069"}
+{"method": "paypal", "email": "bob70@example.com", "verified": false, "payerId": "PAY-002-0070"}
+{"method": "crypto", "currency": "BTC", "address": "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa-0071", "network": "mainnet"}
+{"method": "crypto", "currency": "ETH", "address": "0x742d35Cc6634C0532925a3b844Bc9e7595f-0072", "network": "mainnet"}
+{"method": "card", "brand": "visa", "last4": "0073", "expMonth": 12, "expYear": 2029, "funding": "credit"}
+{"method": "card", "brand": "mastercard", "last4": "0074", "expMonth": 6, "expYear": 2030, "funding": "debit"}
+{"method": "card", "brand": "amex", "last4": "0075", "expMonth": 3, "expYear": 2031, "funding": "credit", "cvcCheck": "pass"}
+{"method": "bank_account", "bankName": "Chase-0076", "last4": "0076", "accountType": "checking", "routingNumber": "021000021"}
+{"method": "bank_account", "bankName": "BoA-0077", "last4": "0077", "accountType": "savings", "routingNumber": "026009593"}
+{"method": "paypal", "email": "alice78@example.com", "verified": true, "payerId": "PAY-001-0078"}
+{"method": "paypal", "email": "bob79@example.com", "verified": false, "payerId": "PAY-002-0079"}
+{"method": "crypto", "currency": "BTC", "address": "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa-0080", "network": "mainnet"}
+{"method": "crypto", "currency": "ETH", "address": "0x742d35Cc6634C0532925a3b844Bc9e7595f-0081", "network": "mainnet"}
+{"method": "card", "brand": "visa", "last4": "0082", "expMonth": 12, "expYear": 2028, "funding": "credit"}
+{"method": "card", "brand": "mastercard", "last4": "0083", "expMonth": 6, "expYear": 2029, "funding": "debit"}
+{"method": "card", "brand": "amex", "last4": "0084", "expMonth": 3, "expYear": 2030, "funding": "credit", "cvcCheck": "pass"}
+{"method": "bank_account", "bankName": "Chase-0085", "last4": "0085", "accountType": "checking", "routingNumber": "021000021"}
+{"method": "bank_account", "bankName": "BoA-0086", "last4": "0086", "accountType": "savings", "routingNumber": "026009593"}
+{"method": "paypal", "email": "alice87@example.com", "verified": true, "payerId": "PAY-001-0087"}
+{"method": "paypal", "email": "bob88@example.com", "verified": false, "payerId": "PAY-002-0088"}
+{"method": "crypto", "currency": "BTC", "address": "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa-0089", "network": "mainnet"}
+{"method": "crypto", "currency": "ETH", "address": "0x742d35Cc6634C0532925a3b844Bc9e7595f-0090", "network": "mainnet"}
+{"method": "card", "brand": "visa", "last4": "0091", "expMonth": 12, "expYear": 2027, "funding": "credit"}
+{"method": "card", "brand": "mastercard", "last4": "0092", "expMonth": 6, "expYear": 2028, "funding": "debit"}
+{"method": "card", "brand": "amex", "last4": "0093", "expMonth": 3, "expYear": 2029, "funding": "credit", "cvcCheck": "pass"}
+{"method": "bank_account", "bankName": "Chase-0094", "last4": "0094", "accountType": "checking", "routingNumber": "021000021"}
+{"method": "bank_account", "bankName": "BoA-0095", "last4": "0095", "accountType": "savings", "routingNumber": "026009593"}
+{"method": "paypal", "email": "alice96@example.com", "verified": true, "payerId": "PAY-001-0096"}
+{"method": "paypal", "email": "bob97@example.com", "verified": false, "payerId": "PAY-002-0097"}
+{"method": "crypto", "currency": "BTC", "address": "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa-0098", "network": "mainnet"}
+{"method": "crypto", "currency": "ETH", "address": "0x742d35Cc6634C0532925a3b844Bc9e7595f-0099", "network": "mainnet"}
+{"method": "card", "brand": "visa", "last4": "0100", "expMonth": 12, "expYear": 2026, "funding": "credit"}
+{"method": "card", "brand": "mastercard", "last4": "0101", "expMonth": 6, "expYear": 2027, "funding": "debit"}
+{"method": "card", "brand": "amex", "last4": "0102", "expMonth": 3, "expYear": 2028, "funding": "credit", "cvcCheck": "pass"}
+{"method": "bank_account", "bankName": "Chase-0103", "last4": "0103", "accountType": "checking", "routingNumber": "021000021"}
+{"method": "bank_account", "bankName": "BoA-0104", "last4": "0104", "accountType": "savings", "routingNumber": "026009593"}
+{"method": "paypal", "email": "alice105@example.com", "verified": true, "payerId": "PAY-001-0105"}
+{"method": "paypal", "email": "bob106@example.com", "verified": false, "payerId": "PAY-002-0106"}
+{"method": "crypto", "currency": "BTC", "address": "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa-0107", "network": "mainnet"}
+{"method": "crypto", "currency": "ETH", "address": "0x742d35Cc6634C0532925a3b844Bc9e7595f-0108", "network": "mainnet"}
+{"method": "card", "brand": "visa", "last4": "0109", "expMonth": 12, "expYear": 2035, "funding": "credit"}
+{"method": "card", "brand": "mastercard", "last4": "0110", "expMonth": 6, "expYear": 2026, "funding": "debit"}
+{"method": "card", "brand": "amex", "last4": "0111", "expMonth": 3, "expYear": 2027, "funding": "credit", "cvcCheck": "pass"}
+{"method": "bank_account", "bankName": "Chase-0112", "last4": "0112", "accountType": "checking", "routingNumber": "021000021"}
+{"method": "bank_account", "bankName": "BoA-0113", "last4": "0113", "accountType": "savings", "routingNumber": "026009593"}
+{"method": "paypal", "email": "alice114@example.com", "verified": true, "payerId": "PAY-001-0114"}
+{"method": "paypal", "email": "bob115@example.com", "verified": false, "payerId": "PAY-002-0115"}
+{"method": "crypto", "currency": "BTC", "address": "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa-0116", "network": "mainnet"}
+{"method": "crypto", "currency": "ETH", "address": "0x742d35Cc6634C0532925a3b844Bc9e7595f-0117", "network": "mainnet"}
+{"method": "card", "brand": "visa", "last4": "0118", "expMonth": 12, "expYear": 2034, "funding": "credit"}
+{"method": "card", "brand": "mastercard", "last4": "0119", "expMonth": 6, "expYear": 2035, "funding": "debit"}
+{"method": "card", "brand": "amex", "last4": "0120", "expMonth": 3, "expYear": 2026, "funding": "credit", "cvcCheck": "pass"}
+{"method": "bank_account", "bankName": "Chase-0121", "last4": "0121", "accountType": "checking", "routingNumber": "021000021"}
+{"method": "bank_account", "bankName": "BoA-0122", "last4": "0122", "accountType": "savings", "routingNumber": "026009593"}
+{"method": "paypal", "email": "alice123@example.com", "verified": true, "payerId": "PAY-001-0123"}
+{"method": "paypal", "email": "bob124@example.com", "verified": false, "payerId": "PAY-002-0124"}
+{"method": "crypto", "currency": "BTC", "address": "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa-0125", "network": "mainnet"}
+{"method": "crypto", "currency": "ETH", "address": "0x742d35Cc6634C0532925a3b844Bc9e7595f-0126", "network": "mainnet"}
+{"method": "card", "brand": "visa", "last4": "0127", "expMonth": 12, "expYear": 2033, "funding": "credit"}
+{"method": "card", "brand": "mastercard", "last4": "0128", "expMonth": 6, "expYear": 2034, "funding": "debit"}
+{"method": "card", "brand": "amex", "last4": "0129", "expMonth": 3, "expYear": 2035, "funding": "credit", "cvcCheck": "pass"}
+{"method": "bank_account", "bankName": "Chase-0130", "last4": "0130", "accountType": "checking", "routingNumber": "021000021"}
+{"method": "bank_account", "bankName": "BoA-0131", "last4": "0131", "accountType": "savings", "routingNumber": "026009593"}
+{"method": "paypal", "email": "alice132@example.com", "verified": true, "payerId": "PAY-001-0132"}
+{"method": "paypal", "email": "bob133@example.com", "verified": false, "payerId": "PAY-002-0133"}
+{"method": "crypto", "currency": "BTC", "address": "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa-0134", "network": "mainnet"}
+{"method": "crypto", "currency": "ETH", "address": "0x742d35Cc6634C0532925a3b844Bc9e7595f-0135", "network": "mainnet"}
+{"method": "card", "brand": "visa", "last4": "0136", "expMonth": 12, "expYear": 2032, "funding": "credit"}
+{"method": "card", "brand": "mastercard", "last4": "0137", "expMonth": 6, "expYear": 2033, "funding": "debit"}
+{"method": "card", "brand": "amex", "last4": "0138", "expMonth": 3, "expYear": 2034, "funding": "credit", "cvcCheck": "pass"}
+{"method": "bank_account", "bankName": "Chase-0139", "last4": "0139", "accountType": "checking", "routingNumber": "021000021"}
+{"method": "bank_account", "bankName": "BoA-0140", "last4": "0140", "accountType": "savings", "routingNumber": "026009593"}
+{"method": "paypal", "email": "alice141@example.com", "verified": true, "payerId": "PAY-001-0141"}
+{"method": "paypal", "email": "bob142@example.com", "verified": false, "payerId": "PAY-002-0142"}
+{"method": "crypto", "currency": "BTC", "address": "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa-0143", "network": "mainnet"}
+{"method": "crypto", "currency": "ETH", "address": "0x742d35Cc6634C0532925a3b844Bc9e7595f-0144", "network": "mainnet"}
+{"method": "card", "brand": "visa", "last4": "0145", "expMonth": 12, "expYear": 2031, "funding": "credit"}
+{"method": "card", "brand": "mastercard", "last4": "0146", "expMonth": 6, "expYear": 2032, "funding": "debit"}
+{"method": "card", "brand": "amex", "last4": "0147", "expMonth": 3, "expYear": 2033, "funding": "credit", "cvcCheck": "pass"}
+{"method": "bank_account", "bankName": "Chase-0148", "last4": "0148", "accountType": "checking", "routingNumber": "021000021"}
+{"method": "bank_account", "bankName": "BoA-0149", "last4": "0149", "accountType": "savings", "routingNumber": "026009593"}
+{"method": "paypal", "email": "alice150@example.com", "verified": true, "payerId": "PAY-001-0150"}
+{"method": "paypal", "email": "bob151@example.com", "verified": false, "payerId": "PAY-002-0151"}
+{"method": "crypto", "currency": "BTC", "address": "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa-0152", "network": "mainnet"}
+{"method": "crypto", "currency": "ETH", "address": "0x742d35Cc6634C0532925a3b844Bc9e7595f-0153", "network": "mainnet"}
+{"method": "card", "brand": "visa", "last4": "0154", "expMonth": 12, "expYear": 2030, "funding": "credit"}
+{"method": "card", "brand": "mastercard", "last4": "0155", "expMonth": 6, "expYear": 2031, "funding": "debit"}
+{"method": "card", "brand": "amex", "last4": "0156", "expMonth": 3, "expYear": 2032, "funding": "credit", "cvcCheck": "pass"}
+{"method": "bank_account", "bankName": "Chase-0157", "last4": "0157", "accountType": "checking", "routingNumber": "021000021"}
+{"method": "bank_account", "bankName": "BoA-0158", "last4": "0158", "accountType": "savings", "routingNumber": "026009593"}
+{"method": "paypal", "email": "alice159@example.com", "verified": true, "payerId": "PAY-001-0159"}
+{"method": "paypal", "email": "bob160@example.com", "verified": false, "payerId": "PAY-002-0160"}
+{"method": "crypto", "currency": "BTC", "address": "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa-0161", "network": "mainnet"}
+{"method": "crypto", "currency": "ETH", "address": "0x742d35Cc6634C0532925a3b844Bc9e7595f-0162", "network": "mainnet"}
+{"method": "card", "brand": "visa", "last4": "0163", "expMonth": 12, "expYear": 2029, "funding": "credit"}
+{"method": "card", "brand": "mastercard", "last4": "0164", "expMonth": 6, "expYear": 2030, "funding": "debit"}
+{"method": "card", "brand": "amex", "last4": "0165", "expMonth": 3, "expYear": 2031, "funding": "credit", "cvcCheck": "pass"}
+{"method": "bank_account", "bankName": "Chase-0166", "last4": "0166", "accountType": "checking", "routingNumber": "021000021"}
+{"method": "bank_account", "bankName": "BoA-0167", "last4": "0167", "accountType": "savings", "routingNumber": "026009593"}
+{"method": "paypal", "email": "alice168@example.com", "verified": true, "payerId": "PAY-001-0168"}
+{"method": "paypal", "email": "bob169@example.com", "verified": false, "payerId": "PAY-002-0169"}
+{"method": "crypto", "currency": "BTC", "address": "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa-0170", "network": "mainnet"}
+{"method": "crypto", "currency": "ETH", "address": "0x742d35Cc6634C0532925a3b844Bc9e7595f-0171", "network": "mainnet"}
+{"method": "card", "brand": "visa", "last4": "0172", "expMonth": 12, "expYear": 2028, "funding": "credit"}
+{"method": "card", "brand": "mastercard", "last4": "0173", "expMonth": 6, "expYear": 2029, "funding": "debit"}
+{"method": "card", "brand": "amex", "last4": "0174", "expMonth": 3, "expYear": 2030, "funding": "credit", "cvcCheck": "pass"}
+{"method": "bank_account", "bankName": "Chase-0175", "last4": "0175", "accountType": "checking", "routingNumber": "021000021"}
+{"method": "bank_account", "bankName": "BoA-0176", "last4": "0176", "accountType": "savings", "routingNumber": "026009593"}
+{"method": "paypal", "email": "alice177@example.com", "verified": true, "payerId": "PAY-001-0177"}
+{"method": "paypal", "email": "bob178@example.com", "verified": false, "payerId": "PAY-002-0178"}
+{"method": "crypto", "currency": "BTC", "address": "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa-0179", "network": "mainnet"}
+{"method": "crypto", "currency": "ETH", "address": "0x742d35Cc6634C0532925a3b844Bc9e7595f-0180", "network": "mainnet"}
+{"method": "card", "brand": "visa", "last4": "0181", "expMonth": 12, "expYear": 2027, "funding": "credit"}
+{"method": "card", "brand": "mastercard", "last4": "0182", "expMonth": 6, "expYear": 2028, "funding": "debit"}
+{"method": "card", "brand": "amex", "last4": "0183", "expMonth": 3, "expYear": 2029, "funding": "credit", "cvcCheck": "pass"}
+{"method": "bank_account", "bankName": "Chase-0184", "last4": "0184", "accountType": "checking", "routingNumber": "021000021"}
+{"method": "bank_account", "bankName": "BoA-0185", "last4": "0185", "accountType": "savings", "routingNumber": "026009593"}
+{"method": "paypal", "email": "alice186@example.com", "verified": true, "payerId": "PAY-001-0186"}
+{"method": "paypal", "email": "bob187@example.com", "verified": false, "payerId": "PAY-002-0187"}
+{"method": "crypto", "currency": "BTC", "address": "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa-0188", "network": "mainnet"}
+{"method": "crypto", "currency": "ETH", "address": "0x742d35Cc6634C0532925a3b844Bc9e7595f-0189", "network": "mainnet"}
+{"method": "card", "brand": "visa", "last4": "0190", "expMonth": 12, "expYear": 2026, "funding": "credit"}
+{"method": "card", "brand": "mastercard", "last4": "0191", "expMonth": 6, "expYear": 2027, "funding": "debit"}
+{"method": "card", "brand": "amex", "last4": "0192", "expMonth": 3, "expYear": 2028, "funding": "credit", "cvcCheck": "pass"}
+{"method": "bank_account", "bankName": "Chase-0193", "last4": "0193", "accountType": "checking", "routingNumber": "021000021"}
+{"method": "bank_account", "bankName": "BoA-0194", "last4": "0194", "accountType": "savings", "routingNumber": "026009593"}
+{"method": "paypal", "email": "alice195@example.com", "verified": true, "payerId": "PAY-001-0195"}
+{"method": "paypal", "email": "bob196@example.com", "verified": false, "payerId": "PAY-002-0196"}
+{"method": "crypto", "currency": "BTC", "address": "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa-0197", "network": "mainnet"}
+{"method": "crypto", "currency": "ETH", "address": "0x742d35Cc6634C0532925a3b844Bc9e7595f-0198", "network": "mainnet"}
+{"method": "card", "brand": "visa", "last4": "0199", "expMonth": 12, "expYear": 2035, "funding": "credit"}
+{"method": "card", "brand": "mastercard", "last4": "0200", "expMonth": 6, "expYear": 2026, "funding": "debit"}

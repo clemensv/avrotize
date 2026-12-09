@@ -1,0 +1,126 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "choice",
+  "$extends": "#/definitions/DocumentBase",
+  "selector": "source",
+  "choices": {
+    "computed": {
+      "type": {
+        "$ref": "#/definitions/computed"
+      }
+    },
+    "manual": {
+      "type": {
+        "$ref": "#/definitions/manual"
+      }
+    },
+    "sensor": {
+      "type": {
+        "$ref": "#/definitions/sensor"
+      }
+    }
+  },
+  "definitions": {
+    "DocumentBase": {
+      "abstract": true,
+      "type": "object",
+      "name": "DocumentBase",
+      "properties": {
+        "source": {
+          "type": "string",
+          "enum": [
+            "computed",
+            "manual",
+            "sensor"
+          ]
+        }
+      }
+    },
+    "computed": {
+      "type": "object",
+      "name": "computed",
+      "properties": {
+        "confidence": {
+          "type": "double"
+        },
+        "formula": {
+          "type": "string",
+          "enum": [
+            "avg(temp-*)",
+            "max(humid-*)"
+          ]
+        },
+        "inputs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "result": {
+          "type": "double"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "formula",
+        "inputs",
+        "result"
+      ]
+    },
+    "manual": {
+      "type": "object",
+      "name": "manual",
+      "properties": {
+        "notes": {
+          "type": "string"
+        },
+        "operator": {
+          "type": "string"
+        },
+        "value": {
+          "type": "integer"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "operator",
+        "value"
+      ]
+    },
+    "sensor": {
+      "type": "object",
+      "name": "sensor",
+      "properties": {
+        "battery": {
+          "type": "integer"
+        },
+        "device": {
+          "type": "string"
+        },
+        "reading": {
+          "type": "double"
+        },
+        "timestamp": {
+          "type": "datetime"
+        },
+        "unit": {
+          "type": "string",
+          "enum": [
+            "%",
+            "C",
+            "hPa"
+          ]
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "device",
+        "reading",
+        "timestamp",
+        "unit"
+      ]
+    }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "choice",
+  "$extends": "#/definitions/DocumentBase",
+  "selector": "type",
+  "choices": {
+    "": {
+      "type": {
+        "$ref": "#/definitions/_"
+      }
+    },
+    "group": {
+      "type": {
+        "$ref": "#/definitions/group"
+      }
+    },
+    "user": {
+      "type": {
+        "$ref": "#/definitions/user"
+      }
+    }
+  },
+  "definitions": {
+    "DocumentBase": {
+      "abstract": true,
+      "type": "object",
+      "name": "DocumentBase",
+      "properties": {
+        "type": {
+          "type": "string"
+        }
+      }
+    },
+    "_": {
+      "type": "object",
+      "name": "_",
+      "properties": {
+        "data": {
+          "type": "object",
+          "name": "__data",
+          "properties": {
+            "legacy": {
+              "type": "boolean"
+            },
+            "migrated": {
+              "type": "boolean"
+            },
+            "unknown": {
+              "type": "boolean"
+            }
+          }
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "data"
+      ]
+    },
+    "group": {
+      "type": "object",
+      "name": "group",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "members": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          }
+        },
+        "name": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "id",
+        "members",
+        "name"
+      ]
+    },
+    "user": {
+      "type": "object",
+      "name": "user",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "name": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "id",
+        "name"
+      ]
+    }
+  }
+}

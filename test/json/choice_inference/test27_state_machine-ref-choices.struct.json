@@ -1,0 +1,215 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "choice",
+  "$extends": "#/definitions/DocumentBase",
+  "selector": "state",
+  "choices": {
+    "cancelled": {
+      "type": {
+        "$ref": "#/definitions/cancelled"
+      }
+    },
+    "confirmed": {
+      "type": {
+        "$ref": "#/definitions/confirmed"
+      }
+    },
+    "delivered": {
+      "type": {
+        "$ref": "#/definitions/delivered"
+      }
+    },
+    "draft": {
+      "type": {
+        "$ref": "#/definitions/draft"
+      }
+    },
+    "pending": {
+      "type": {
+        "$ref": "#/definitions/pending"
+      }
+    },
+    "shipped": {
+      "type": {
+        "$ref": "#/definitions/shipped"
+      }
+    }
+  },
+  "definitions": {
+    "DocumentBase": {
+      "abstract": true,
+      "type": "object",
+      "name": "DocumentBase",
+      "properties": {
+        "orderId": {
+          "type": "integer"
+        },
+        "state": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "orderId"
+      ]
+    },
+    "cancelled": {
+      "type": "object",
+      "name": "cancelled",
+      "properties": {
+        "cancelledAt": {
+          "type": "date"
+        },
+        "reason": {
+          "type": "string"
+        },
+        "refundAmount": {
+          "type": "double"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "cancelledAt",
+        "reason",
+        "refundAmount"
+      ]
+    },
+    "confirmed": {
+      "type": "object",
+      "name": "confirmed",
+      "properties": {
+        "confirmedAt": {
+          "type": "date"
+        },
+        "estimatedDelivery": {
+          "type": "date"
+        },
+        "paymentId": {
+          "type": "string"
+        },
+        "priority": {
+          "type": "boolean"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "confirmedAt",
+        "estimatedDelivery",
+        "paymentId"
+      ]
+    },
+    "delivered": {
+      "type": "object",
+      "name": "delivered",
+      "properties": {
+        "deliveredAt": {
+          "type": "date"
+        },
+        "photo": {
+          "type": "string"
+        },
+        "signedBy": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "deliveredAt",
+        "photo",
+        "signedBy"
+      ]
+    },
+    "draft": {
+      "type": "object",
+      "name": "draft",
+      "properties": {
+        "createdAt": {
+          "type": "date"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "name": "draft_items",
+            "properties": {
+              "qty": {
+                "type": "integer"
+              },
+              "sku": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "qty",
+              "sku"
+            ]
+          }
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "createdAt",
+        "items"
+      ]
+    },
+    "pending": {
+      "type": "object",
+      "name": "pending",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "name": "pending_items",
+            "properties": {
+              "qty": {
+                "type": "integer"
+              },
+              "sku": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "qty",
+              "sku"
+            ]
+          }
+        },
+        "paymentMethod": {
+          "type": "string"
+        },
+        "submittedAt": {
+          "type": "date"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "items",
+        "paymentMethod",
+        "submittedAt"
+      ]
+    },
+    "shipped": {
+      "type": "object",
+      "name": "shipped",
+      "properties": {
+        "carrier": {
+          "type": "string"
+        },
+        "shippedAt": {
+          "type": "date"
+        },
+        "trackingNumber": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "carrier",
+        "shippedAt",
+        "trackingNumber"
+      ]
+    }
+  }
+}

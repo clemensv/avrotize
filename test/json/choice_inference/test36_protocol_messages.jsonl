@@ -6,3 +6,195 @@
 {"opcode": 3, "seq": 105, "channel": "random", "content": "Hi there", "timestamp": 1704067205, "mentions": ["user1"]}
 {"opcode": 4, "seq": 106, "error": {"code": 4001, "message": "Invalid token"}, "timestamp": 1704067206}
 {"opcode": 5, "seq": 107, "channels": ["general", "random"], "timestamp": 1704067207}
+{"opcode": 1, "seq": 190, "payload": {"token": "abc123-0009"}, "timestamp": 1704067290}
+{"opcode": 1, "seq": 201, "payload": {"token": "def456-0010"}, "timestamp": 1704067301, "retry": true}
+{"opcode": 2, "seq": 212, "heartbeat": true, "timestamp": 1704067312}
+{"opcode": 2, "seq": 223, "heartbeat": true, "timestamp": 1704067323}
+{"opcode": 3, "seq": 234, "channel": "general", "content": "Hello!-0013", "timestamp": 1704067334}
+{"opcode": 3, "seq": 245, "channel": "random", "content": "Hi there-0014", "timestamp": 1704067345, "mentions": ["user1-0014"]}
+{"opcode": 4, "seq": 256, "error": {"code": 4001, "message": "Invalid token-0015"}, "timestamp": 1704067356}
+{"opcode": 5, "seq": 267, "channels": ["general", "random"], "timestamp": 1704067367}
+{"opcode": 1, "seq": 270, "payload": {"token": "abc123-0017"}, "timestamp": 1704067370}
+{"opcode": 1, "seq": 281, "payload": {"token": "def456-0018"}, "timestamp": 1704067381, "retry": true}
+{"opcode": 2, "seq": 292, "heartbeat": true, "timestamp": 1704067392}
+{"opcode": 2, "seq": 303, "heartbeat": true, "timestamp": 1704067403}
+{"opcode": 3, "seq": 314, "channel": "general", "content": "Hello!-0021", "timestamp": 1704067414}
+{"opcode": 3, "seq": 325, "channel": "random", "content": "Hi there-0022", "timestamp": 1704067425, "mentions": ["user1-0022"]}
+{"opcode": 4, "seq": 336, "error": {"code": 4001, "message": "Invalid token-0023"}, "timestamp": 1704067436}
+{"opcode": 5, "seq": 347, "channels": ["general", "random"], "timestamp": 1704067447}
+{"opcode": 1, "seq": 350, "payload": {"token": "abc123-0025"}, "timestamp": 1704067450}
+{"opcode": 1, "seq": 361, "payload": {"token": "def456-0026"}, "timestamp": 1704067461, "retry": true}
+{"opcode": 2, "seq": 372, "heartbeat": true, "timestamp": 1704067472}
+{"opcode": 2, "seq": 383, "heartbeat": true, "timestamp": 1704067483}
+{"opcode": 3, "seq": 394, "channel": "general", "content": "Hello!-0029", "timestamp": 1704067494}
+{"opcode": 3, "seq": 405, "channel": "random", "content": "Hi there-0030", "timestamp": 1704067505, "mentions": ["user1-0030"]}
+{"opcode": 4, "seq": 416, "error": {"code": 4001, "message": "Invalid token-0031"}, "timestamp": 1704067516}
+{"opcode": 5, "seq": 427, "channels": ["general", "random"], "timestamp": 1704067527}
+{"opcode": 1, "seq": 430, "payload": {"token": "abc123-0033"}, "timestamp": 1704067530}
+{"opcode": 1, "seq": 441, "payload": {"token": "def456-0034"}, "timestamp": 1704067541, "retry": true}
+{"opcode": 2, "seq": 452, "heartbeat": true, "timestamp": 1704067552}
+{"opcode": 2, "seq": 463, "heartbeat": true, "timestamp": 1704067563}
+{"opcode": 3, "seq": 474, "channel": "general", "content": "Hello!-0037", "timestamp": 1704067574}
+{"opcode": 3, "seq": 485, "channel": "random", "content": "Hi there-0038", "timestamp": 1704067585, "mentions": ["user1-0038"]}
+{"opcode": 4, "seq": 496, "error": {"code": 4001, "message": "Invalid token-0039"}, "timestamp": 1704067596}
+{"opcode": 5, "seq": 507, "channels": ["general", "random"], "timestamp": 1704067607}
+{"opcode": 1, "seq": 510, "payload": {"token": "abc123-0041"}, "timestamp": 1704067610}
+{"opcode": 1, "seq": 521, "payload": {"token": "def456-0042"}, "timestamp": 1704067621, "retry": true}
+{"opcode": 2, "seq": 532, "heartbeat": true, "timestamp": 1704067632}
+{"opcode": 2, "seq": 543, "heartbeat": true, "timestamp": 1704067643}
+{"opcode": 3, "seq": 554, "channel": "general", "content": "Hello!-0045", "timestamp": 1704067654}
+{"opcode": 3, "seq": 565, "channel": "random", "content": "Hi there-0046", "timestamp": 1704067665, "mentions": ["user1-0046"]}
+{"opcode": 4, "seq": 576, "error": {"code": 4001, "message": "Invalid token-0047"}, "timestamp": 1704067676}
+{"opcode": 5, "seq": 587, "channels": ["general", "random"], "timestamp": 1704067687}
+{"opcode": 1, "seq": 590, "payload": {"token": "abc123-0049"}, "timestamp": 1704067690}
+{"opcode": 1, "seq": 601, "payload": {"token": "def456-0050"}, "timestamp": 1704067701, "retry": true}
+{"opcode": 2, "seq": 612, "heartbeat": true, "timestamp": 1704067712}
+{"opcode": 2, "seq": 623, "heartbeat": true, "timestamp": 1704067723}
+{"opcode": 3, "seq": 634, "channel": "general", "content": "Hello!-0053", "timestamp": 1704067734}
+{"opcode": 3, "seq": 645, "channel": "random", "content": "Hi there-0054", "timestamp": 1704067745, "mentions": ["user1-0054"]}
+{"opcode": 4, "seq": 656, "error": {"code": 4001, "message": "Invalid token-0055"}, "timestamp": 1704067756}
+{"opcode": 5, "seq": 667, "channels": ["general", "random"], "timestamp": 1704067767}
+{"opcode": 1, "seq": 670, "payload": {"token": "abc123-0057"}, "timestamp": 1704067770}
+{"opcode": 1, "seq": 681, "payload": {"token": "def456-0058"}, "timestamp": 1704067781, "retry": true}
+{"opcode": 2, "seq": 692, "heartbeat": true, "timestamp": 1704067792}
+{"opcode": 2, "seq": 703, "heartbeat": true, "timestamp": 1704067803}
+{"opcode": 3, "seq": 714, "channel": "general", "content": "Hello!-0061", "timestamp": 1704067814}
+{"opcode": 3, "seq": 725, "channel": "random", "content": "Hi there-0062", "timestamp": 1704067825, "mentions": ["user1-0062"]}
+{"opcode": 4, "seq": 736, "error": {"code": 4001, "message": "Invalid token-0063"}, "timestamp": 1704067836}
+{"opcode": 5, "seq": 747, "channels": ["general", "random"], "timestamp": 1704067847}
+{"opcode": 1, "seq": 750, "payload": {"token": "abc123-0065"}, "timestamp": 1704067850}
+{"opcode": 1, "seq": 761, "payload": {"token": "def456-0066"}, "timestamp": 1704067861, "retry": true}
+{"opcode": 2, "seq": 772, "heartbeat": true, "timestamp": 1704067872}
+{"opcode": 2, "seq": 783, "heartbeat": true, "timestamp": 1704067883}
+{"opcode": 3, "seq": 794, "channel": "general", "content": "Hello!-0069", "timestamp": 1704067894}
+{"opcode": 3, "seq": 805, "channel": "random", "content": "Hi there-0070", "timestamp": 1704067905, "mentions": ["user1-0070"]}
+{"opcode": 4, "seq": 816, "error": {"code": 4001, "message": "Invalid token-0071"}, "timestamp": 1704067916}
+{"opcode": 5, "seq": 827, "channels": ["general", "random"], "timestamp": 1704067927}
+{"opcode": 1, "seq": 830, "payload": {"token": "abc123-0073"}, "timestamp": 1704067930}
+{"opcode": 1, "seq": 841, "payload": {"token": "def456-0074"}, "timestamp": 1704067941, "retry": true}
+{"opcode": 2, "seq": 852, "heartbeat": true, "timestamp": 1704067952}
+{"opcode": 2, "seq": 863, "heartbeat": true, "timestamp": 1704067963}
+{"opcode": 3, "seq": 874, "channel": "general", "content": "Hello!-0077", "timestamp": 1704067974}
+{"opcode": 3, "seq": 885, "channel": "random", "content": "Hi there-0078", "timestamp": 1704067985, "mentions": ["user1-0078"]}
+{"opcode": 4, "seq": 896, "error": {"code": 4001, "message": "Invalid token-0079"}, "timestamp": 1704067996}
+{"opcode": 5, "seq": 907, "channels": ["general", "random"], "timestamp": 1704068007}
+{"opcode": 1, "seq": 910, "payload": {"token": "abc123-0081"}, "timestamp": 1704068010}
+{"opcode": 1, "seq": 921, "payload": {"token": "def456-0082"}, "timestamp": 1704068021, "retry": true}
+{"opcode": 2, "seq": 932, "heartbeat": true, "timestamp": 1704068032}
+{"opcode": 2, "seq": 943, "heartbeat": true, "timestamp": 1704068043}
+{"opcode": 3, "seq": 954, "channel": "general", "content": "Hello!-0085", "timestamp": 1704068054}
+{"opcode": 3, "seq": 965, "channel": "random", "content": "Hi there-0086", "timestamp": 1704068065, "mentions": ["user1-0086"]}
+{"opcode": 4, "seq": 976, "error": {"code": 4001, "message": "Invalid token-0087"}, "timestamp": 1704068076}
+{"opcode": 5, "seq": 987, "channels": ["general", "random"], "timestamp": 1704068087}
+{"opcode": 1, "seq": 990, "payload": {"token": "abc123-0089"}, "timestamp": 1704068090}
+{"opcode": 1, "seq": 1001, "payload": {"token": "def456-0090"}, "timestamp": 1704068101, "retry": true}
+{"opcode": 2, "seq": 1012, "heartbeat": true, "timestamp": 1704068112}
+{"opcode": 2, "seq": 1023, "heartbeat": true, "timestamp": 1704068123}
+{"opcode": 3, "seq": 1034, "channel": "general", "content": "Hello!-0093", "timestamp": 1704068134}
+{"opcode": 3, "seq": 1045, "channel": "random", "content": "Hi there-0094", "timestamp": 1704068145, "mentions": ["user1-0094"]}
+{"opcode": 4, "seq": 1056, "error": {"code": 4001, "message": "Invalid token-0095"}, "timestamp": 1704068156}
+{"opcode": 5, "seq": 1067, "channels": ["general", "random"], "timestamp": 1704068167}
+{"opcode": 1, "seq": 1070, "payload": {"token": "abc123-0097"}, "timestamp": 1704068170}
+{"opcode": 1, "seq": 1081, "payload": {"token": "def456-0098"}, "timestamp": 1704068181, "retry": true}
+{"opcode": 2, "seq": 1092, "heartbeat": true, "timestamp": 1704068192}
+{"opcode": 2, "seq": 1103, "heartbeat": true, "timestamp": 1704068203}
+{"opcode": 3, "seq": 1114, "channel": "general", "content": "Hello!-0101", "timestamp": 1704068214}
+{"opcode": 3, "seq": 1125, "channel": "random", "content": "Hi there-0102", "timestamp": 1704068225, "mentions": ["user1-0102"]}
+{"opcode": 4, "seq": 1136, "error": {"code": 4001, "message": "Invalid token-0103"}, "timestamp": 1704068236}
+{"opcode": 5, "seq": 1147, "channels": ["general", "random"], "timestamp": 1704068247}
+{"opcode": 1, "seq": 1150, "payload": {"token": "abc123-0105"}, "timestamp": 1704068250}
+{"opcode": 1, "seq": 1161, "payload": {"token": "def456-0106"}, "timestamp": 1704068261, "retry": true}
+{"opcode": 2, "seq": 1172, "heartbeat": true, "timestamp": 1704068272}
+{"opcode": 2, "seq": 1183, "heartbeat": true, "timestamp": 1704068283}
+{"opcode": 3, "seq": 1194, "channel": "general", "content": "Hello!-0109", "timestamp": 1704068294}
+{"opcode": 3, "seq": 1205, "channel": "random", "content": "Hi there-0110", "timestamp": 1704068305, "mentions": ["user1-0110"]}
+{"opcode": 4, "seq": 1216, "error": {"code": 4001, "message": "Invalid token-0111"}, "timestamp": 1704068316}
+{"opcode": 5, "seq": 1227, "channels": ["general", "random"], "timestamp": 1704068327}
+{"opcode": 1, "seq": 1230, "payload": {"token": "abc123-0113"}, "timestamp": 1704068330}
+{"opcode": 1, "seq": 1241, "payload": {"token": "def456-0114"}, "timestamp": 1704068341, "retry": true}
+{"opcode": 2, "seq": 1252, "heartbeat": true, "timestamp": 1704068352}
+{"opcode": 2, "seq": 1263, "heartbeat": true, "timestamp": 1704068363}
+{"opcode": 3, "seq": 1274, "channel": "general", "content": "Hello!-0117", "timestamp": 1704068374}
+{"opcode": 3, "seq": 1285, "channel": "random", "content": "Hi there-0118", "timestamp": 1704068385, "mentions": ["user1-0118"]}
+{"opcode": 4, "seq": 1296, "error": {"code": 4001, "message": "Invalid token-0119"}, "timestamp": 1704068396}
+{"opcode": 5, "seq": 1307, "channels": ["general", "random"], "timestamp": 1704068407}
+{"opcode": 1, "seq": 1310, "payload": {"token": "abc123-0121"}, "timestamp": 1704068410}
+{"opcode": 1, "seq": 1321, "payload": {"token": "def456-0122"}, "timestamp": 1704068421, "retry": true}
+{"opcode": 2, "seq": 1332, "heartbeat": true, "timestamp": 1704068432}
+{"opcode": 2, "seq": 1343, "heartbeat": true, "timestamp": 1704068443}
+{"opcode": 3, "seq": 1354, "channel": "general", "content": "Hello!-0125", "timestamp": 1704068454}
+{"opcode": 3, "seq": 1365, "channel": "random", "content": "Hi there-0126", "timestamp": 1704068465, "mentions": ["user1-0126"]}
+{"opcode": 4, "seq": 1376, "error": {"code": 4001, "message": "Invalid token-0127"}, "timestamp": 1704068476}
+{"opcode": 5, "seq": 1387, "channels": ["general", "random"], "timestamp": 1704068487}
+{"opcode": 1, "seq": 1390, "payload": {"token": "abc123-0129"}, "timestamp": 1704068490}
+{"opcode": 1, "seq": 1401, "payload": {"token": "def456-0130"}, "timestamp": 1704068501, "retry": true}
+{"opcode": 2, "seq": 1412, "heartbeat": true, "timestamp": 1704068512}
+{"opcode": 2, "seq": 1423, "heartbeat": true, "timestamp": 1704068523}
+{"opcode": 3, "seq": 1434, "channel": "general", "content": "Hello!-0133", "timestamp": 1704068534}
+{"opcode": 3, "seq": 1445, "channel": "random", "content": "Hi there-0134", "timestamp": 1704068545, "mentions": ["user1-0134"]}
+{"opcode": 4, "seq": 1456, "error": {"code": 4001, "message": "Invalid token-0135"}, "timestamp": 1704068556}
+{"opcode": 5, "seq": 1467, "channels": ["general", "random"], "timestamp": 1704068567}
+{"opcode": 1, "seq": 1470, "payload": {"token": "abc123-0137"}, "timestamp": 1704068570}
+{"opcode": 1, "seq": 1481, "payload": {"token": "def456-0138"}, "timestamp": 1704068581, "retry": true}
+{"opcode": 2, "seq": 1492, "heartbeat": true, "timestamp": 1704068592}
+{"opcode": 2, "seq": 1503, "heartbeat": true, "timestamp": 1704068603}
+{"opcode": 3, "seq": 1514, "channel": "general", "content": "Hello!-0141", "timestamp": 1704068614}
+{"opcode": 3, "seq": 1525, "channel": "random", "content": "Hi there-0142", "timestamp": 1704068625, "mentions": ["user1-0142"]}
+{"opcode": 4, "seq": 1536, "error": {"code": 4001, "message": "Invalid token-0143"}, "timestamp": 1704068636}
+{"opcode": 5, "seq": 1547, "channels": ["general", "random"], "timestamp": 1704068647}
+{"opcode": 1, "seq": 1550, "payload": {"token": "abc123-0145"}, "timestamp": 1704068650}
+{"opcode": 1, "seq": 1561, "payload": {"token": "def456-0146"}, "timestamp": 1704068661, "retry": true}
+{"opcode": 2, "seq": 1572, "heartbeat": true, "timestamp": 1704068672}
+{"opcode": 2, "seq": 1583, "heartbeat": true, "timestamp": 1704068683}
+{"opcode": 3, "seq": 1594, "channel": "general", "content": "Hello!-0149", "timestamp": 1704068694}
+{"opcode": 3, "seq": 1605, "channel": "random", "content": "Hi there-0150", "timestamp": 1704068705, "mentions": ["user1-0150"]}
+{"opcode": 4, "seq": 1616, "error": {"code": 4001, "message": "Invalid token-0151"}, "timestamp": 1704068716}
+{"opcode": 5, "seq": 1627, "channels": ["general", "random"], "timestamp": 1704068727}
+{"opcode": 1, "seq": 1630, "payload": {"token": "abc123-0153"}, "timestamp": 1704068730}
+{"opcode": 1, "seq": 1641, "payload": {"token": "def456-0154"}, "timestamp": 1704068741, "retry": true}
+{"opcode": 2, "seq": 1652, "heartbeat": true, "timestamp": 1704068752}
+{"opcode": 2, "seq": 1663, "heartbeat": true, "timestamp": 1704068763}
+{"opcode": 3, "seq": 1674, "channel": "general", "content": "Hello!-0157", "timestamp": 1704068774}
+{"opcode": 3, "seq": 1685, "channel": "random", "content": "Hi there-0158", "timestamp": 1704068785, "mentions": ["user1-0158"]}
+{"opcode": 4, "seq": 1696, "error": {"code": 4001, "message": "Invalid token-0159"}, "timestamp": 1704068796}
+{"opcode": 5, "seq": 1707, "channels": ["general", "random"], "timestamp": 1704068807}
+{"opcode": 1, "seq": 1710, "payload": {"token": "abc123-0161"}, "timestamp": 1704068810}
+{"opcode": 1, "seq": 1721, "payload": {"token": "def456-0162"}, "timestamp": 1704068821, "retry": true}
+{"opcode": 2, "seq": 1732, "heartbeat": true, "timestamp": 1704068832}
+{"opcode": 2, "seq": 1743, "heartbeat": true, "timestamp": 1704068843}
+{"opcode": 3, "seq": 1754, "channel": "general", "content": "Hello!-0165", "timestamp": 1704068854}
+{"opcode": 3, "seq": 1765, "channel": "random", "content": "Hi there-0166", "timestamp": 1704068865, "mentions": ["user1-0166"]}
+{"opcode": 4, "seq": 1776, "error": {"code": 4001, "message": "Invalid token-0167"}, "timestamp": 1704068876}
+{"opcode": 5, "seq": 1787, "channels": ["general", "random"], "timestamp": 1704068887}
+{"opcode": 1, "seq": 1790, "payload": {"token": "abc123-0169"}, "timestamp": 1704068890}
+{"opcode": 1, "seq": 1801, "payload": {"token": "def456-0170"}, "timestamp": 1704068901, "retry": true}
+{"opcode": 2, "seq": 1812, "heartbeat": true, "timestamp": 1704068912}
+{"opcode": 2, "seq": 1823, "heartbeat": true, "timestamp": 1704068923}
+{"opcode": 3, "seq": 1834, "channel": "general", "content": "Hello!-0173", "timestamp": 1704068934}
+{"opcode": 3, "seq": 1845, "channel": "random", "content": "Hi there-0174", "timestamp": 1704068945, "mentions": ["user1-0174"]}
+{"opcode": 4, "seq": 1856, "error": {"code": 4001, "message": "Invalid token-0175"}, "timestamp": 1704068956}
+{"opcode": 5, "seq": 1867, "channels": ["general", "random"], "timestamp": 1704068967}
+{"opcode": 1, "seq": 1870, "payload": {"token": "abc123-0177"}, "timestamp": 1704068970}
+{"opcode": 1, "seq": 1881, "payload": {"token": "def456-0178"}, "timestamp": 1704068981, "retry": true}
+{"opcode": 2, "seq": 1892, "heartbeat": true, "timestamp": 1704068992}
+{"opcode": 2, "seq": 1903, "heartbeat": true, "timestamp": 1704069003}
+{"opcode": 3, "seq": 1914, "channel": "general", "content": "Hello!-0181", "timestamp": 1704069014}
+{"opcode": 3, "seq": 1925, "channel": "random", "content": "Hi there-0182", "timestamp": 1704069025, "mentions": ["user1-0182"]}
+{"opcode": 4, "seq": 1936, "error": {"code": 4001, "message": "Invalid token-0183"}, "timestamp": 1704069036}
+{"opcode": 5, "seq": 1947, "channels": ["general", "random"], "timestamp": 1704069047}
+{"opcode": 1, "seq": 1950, "payload": {"token": "abc123-0185"}, "timestamp": 1704069050}
+{"opcode": 1, "seq": 1961, "payload": {"token": "def456-0186"}, "timestamp": 1704069061, "retry": true}
+{"opcode": 2, "seq": 1972, "heartbeat": true, "timestamp": 1704069072}
+{"opcode": 2, "seq": 1983, "heartbeat": true, "timestamp": 1704069083}
+{"opcode": 3, "seq": 1994, "channel": "general", "content": "Hello!-0189", "timestamp": 1704069094}
+{"opcode": 3, "seq": 2005, "channel": "random", "content": "Hi there-0190", "timestamp": 1704069105, "mentions": ["user1-0190"]}
+{"opcode": 4, "seq": 2016, "error": {"code": 4001, "message": "Invalid token-0191"}, "timestamp": 1704069116}
+{"opcode": 5, "seq": 2027, "channels": ["general", "random"], "timestamp": 1704069127}
+{"opcode": 1, "seq": 2030, "payload": {"token": "abc123-0193"}, "timestamp": 1704069130}
+{"opcode": 1, "seq": 2041, "payload": {"token": "def456-0194"}, "timestamp": 1704069141, "retry": true}
+{"opcode": 2, "seq": 2052, "heartbeat": true, "timestamp": 1704069152}
+{"opcode": 2, "seq": 2063, "heartbeat": true, "timestamp": 1704069163}
+{"opcode": 3, "seq": 2074, "channel": "general", "content": "Hello!-0197", "timestamp": 1704069174}
+{"opcode": 3, "seq": 2085, "channel": "random", "content": "Hi there-0198", "timestamp": 1704069185, "mentions": ["user1-0198"]}
+{"opcode": 4, "seq": 2096, "error": {"code": 4001, "message": "Invalid token-0199"}, "timestamp": 1704069196}
+{"opcode": 5, "seq": 2107, "channels": ["general", "random"], "timestamp": 1704069207}

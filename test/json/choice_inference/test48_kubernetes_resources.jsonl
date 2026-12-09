@@ -5,3 +5,196 @@
 {"apiVersion": "v1", "kind": "Secret", "metadata": {"name": "db-creds"}, "data": {"password": "c2VjcmV0"}, "type": "Opaque"}
 {"apiVersion": "apps/v1", "kind": "Deployment", "metadata": {"name": "web"}, "spec": {"replicas": 3, "template": {"spec": {"containers": []}}}}
 {"apiVersion": "networking.k8s.io/v1", "kind": "Ingress", "metadata": {"name": "web-ingress"}, "spec": {"rules": [{"host": "example.com"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "nginx-0008", "namespace": "default"}, "spec": {"containers": [{"name": "nginx", "image": "nginx:latest"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "redis-0009", "namespace": "default"}, "spec": {"containers": [{"name": "redis", "image": "redis:7"}]}}
+{"apiVersion": "v1", "kind": "Service", "metadata": {"name": "nginx-svc-0010"}, "spec": {"selector": {"app": "nginx"}, "ports": [{"port": 80}]}}
+{"apiVersion": "v1", "kind": "ConfigMap", "metadata": {"name": "app-config-0011"}, "data": {"key": "value"}}
+{"apiVersion": "v1", "kind": "Secret", "metadata": {"name": "db-creds-0012"}, "data": {"password": "c2VjcmV0"}, "type": "Opaque"}
+{"apiVersion": "apps/v1", "kind": "Deployment", "metadata": {"name": "web-0013"}, "spec": {"replicas": 133, "template": {"spec": {"containers": []}}}}
+{"apiVersion": "networking.k8s.io/v1", "kind": "Ingress", "metadata": {"name": "web-ingress-0014"}, "spec": {"rules": [{"host": "example.com-0014"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "nginx-0015", "namespace": "default"}, "spec": {"containers": [{"name": "nginx", "image": "nginx:latest"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "redis-0016", "namespace": "default"}, "spec": {"containers": [{"name": "redis", "image": "redis:7"}]}}
+{"apiVersion": "v1", "kind": "Service", "metadata": {"name": "nginx-svc-0017"}, "spec": {"selector": {"app": "nginx"}, "ports": [{"port": 80}]}}
+{"apiVersion": "v1", "kind": "ConfigMap", "metadata": {"name": "app-config-0018"}, "data": {"key": "value"}}
+{"apiVersion": "v1", "kind": "Secret", "metadata": {"name": "db-creds-0019"}, "data": {"password": "c2VjcmV0"}, "type": "Opaque"}
+{"apiVersion": "apps/v1", "kind": "Deployment", "metadata": {"name": "web-0020"}, "spec": {"replicas": 203, "template": {"spec": {"containers": []}}}}
+{"apiVersion": "networking.k8s.io/v1", "kind": "Ingress", "metadata": {"name": "web-ingress-0021"}, "spec": {"rules": [{"host": "example.com-0021"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "nginx-0022", "namespace": "default"}, "spec": {"containers": [{"name": "nginx", "image": "nginx:latest"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "redis-0023", "namespace": "default"}, "spec": {"containers": [{"name": "redis", "image": "redis:7"}]}}
+{"apiVersion": "v1", "kind": "Service", "metadata": {"name": "nginx-svc-0024"}, "spec": {"selector": {"app": "nginx"}, "ports": [{"port": 80}]}}
+{"apiVersion": "v1", "kind": "ConfigMap", "metadata": {"name": "app-config-0025"}, "data": {"key": "value"}}
+{"apiVersion": "v1", "kind": "Secret", "metadata": {"name": "db-creds-0026"}, "data": {"password": "c2VjcmV0"}, "type": "Opaque"}
+{"apiVersion": "apps/v1", "kind": "Deployment", "metadata": {"name": "web-0027"}, "spec": {"replicas": 273, "template": {"spec": {"containers": []}}}}
+{"apiVersion": "networking.k8s.io/v1", "kind": "Ingress", "metadata": {"name": "web-ingress-0028"}, "spec": {"rules": [{"host": "example.com-0028"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "nginx-0029", "namespace": "default"}, "spec": {"containers": [{"name": "nginx", "image": "nginx:latest"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "redis-0030", "namespace": "default"}, "spec": {"containers": [{"name": "redis", "image": "redis:7"}]}}
+{"apiVersion": "v1", "kind": "Service", "metadata": {"name": "nginx-svc-0031"}, "spec": {"selector": {"app": "nginx"}, "ports": [{"port": 80}]}}
+{"apiVersion": "v1", "kind": "ConfigMap", "metadata": {"name": "app-config-0032"}, "data": {"key": "value"}}
+{"apiVersion": "v1", "kind": "Secret", "metadata": {"name": "db-creds-0033"}, "data": {"password": "c2VjcmV0"}, "type": "Opaque"}
+{"apiVersion": "apps/v1", "kind": "Deployment", "metadata": {"name": "web-0034"}, "spec": {"replicas": 343, "template": {"spec": {"containers": []}}}}
+{"apiVersion": "networking.k8s.io/v1", "kind": "Ingress", "metadata": {"name": "web-ingress-0035"}, "spec": {"rules": [{"host": "example.com-0035"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "nginx-0036", "namespace": "default"}, "spec": {"containers": [{"name": "nginx", "image": "nginx:latest"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "redis-0037", "namespace": "default"}, "spec": {"containers": [{"name": "redis", "image": "redis:7"}]}}
+{"apiVersion": "v1", "kind": "Service", "metadata": {"name": "nginx-svc-0038"}, "spec": {"selector": {"app": "nginx"}, "ports": [{"port": 80}]}}
+{"apiVersion": "v1", "kind": "ConfigMap", "metadata": {"name": "app-config-0039"}, "data": {"key": "value"}}
+{"apiVersion": "v1", "kind": "Secret", "metadata": {"name": "db-creds-0040"}, "data": {"password": "c2VjcmV0"}, "type": "Opaque"}
+{"apiVersion": "apps/v1", "kind": "Deployment", "metadata": {"name": "web-0041"}, "spec": {"replicas": 413, "template": {"spec": {"containers": []}}}}
+{"apiVersion": "networking.k8s.io/v1", "kind": "Ingress", "metadata": {"name": "web-ingress-0042"}, "spec": {"rules": [{"host": "example.com-0042"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "nginx-0043", "namespace": "default"}, "spec": {"containers": [{"name": "nginx", "image": "nginx:latest"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "redis-0044", "namespace": "default"}, "spec": {"containers": [{"name": "redis", "image": "redis:7"}]}}
+{"apiVersion": "v1", "kind": "Service", "metadata": {"name": "nginx-svc-0045"}, "spec": {"selector": {"app": "nginx"}, "ports": [{"port": 80}]}}
+{"apiVersion": "v1", "kind": "ConfigMap", "metadata": {"name": "app-config-0046"}, "data": {"key": "value"}}
+{"apiVersion": "v1", "kind": "Secret", "metadata": {"name": "db-creds-0047"}, "data": {"password": "c2VjcmV0"}, "type": "Opaque"}
+{"apiVersion": "apps/v1", "kind": "Deployment", "metadata": {"name": "web-0048"}, "spec": {"replicas": 483, "template": {"spec": {"containers": []}}}}
+{"apiVersion": "networking.k8s.io/v1", "kind": "Ingress", "metadata": {"name": "web-ingress-0049"}, "spec": {"rules": [{"host": "example.com-0049"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "nginx-0050", "namespace": "default"}, "spec": {"containers": [{"name": "nginx", "image": "nginx:latest"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "redis-0051", "namespace": "default"}, "spec": {"containers": [{"name": "redis", "image": "redis:7"}]}}
+{"apiVersion": "v1", "kind": "Service", "metadata": {"name": "nginx-svc-0052"}, "spec": {"selector": {"app": "nginx"}, "ports": [{"port": 80}]}}
+{"apiVersion": "v1", "kind": "ConfigMap", "metadata": {"name": "app-config-0053"}, "data": {"key": "value"}}
+{"apiVersion": "v1", "kind": "Secret", "metadata": {"name": "db-creds-0054"}, "data": {"password": "c2VjcmV0"}, "type": "Opaque"}
+{"apiVersion": "apps/v1", "kind": "Deployment", "metadata": {"name": "web-0055"}, "spec": {"replicas": 553, "template": {"spec": {"containers": []}}}}
+{"apiVersion": "networking.k8s.io/v1", "kind": "Ingress", "metadata": {"name": "web-ingress-0056"}, "spec": {"rules": [{"host": "example.com-0056"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "nginx-0057", "namespace": "default"}, "spec": {"containers": [{"name": "nginx", "image": "nginx:latest"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "redis-0058", "namespace": "default"}, "spec": {"containers": [{"name": "redis", "image": "redis:7"}]}}
+{"apiVersion": "v1", "kind": "Service", "metadata": {"name": "nginx-svc-0059"}, "spec": {"selector": {"app": "nginx"}, "ports": [{"port": 80}]}}
+{"apiVersion": "v1", "kind": "ConfigMap", "metadata": {"name": "app-config-0060"}, "data": {"key": "value"}}
+{"apiVersion": "v1", "kind": "Secret", "metadata": {"name": "db-creds-0061"}, "data": {"password": "c2VjcmV0"}, "type": "Opaque"}
+{"apiVersion": "apps/v1", "kind": "Deployment", "metadata": {"name": "web-0062"}, "spec": {"replicas": 623, "template": {"spec": {"containers": []}}}}
+{"apiVersion": "networking.k8s.io/v1", "kind": "Ingress", "metadata": {"name": "web-ingress-0063"}, "spec": {"rules": [{"host": "example.com-0063"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "nginx-0064", "namespace": "default"}, "spec": {"containers": [{"name": "nginx", "image": "nginx:latest"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "redis-0065", "namespace": "default"}, "spec": {"containers": [{"name": "redis", "image": "redis:7"}]}}
+{"apiVersion": "v1", "kind": "Service", "metadata": {"name": "nginx-svc-0066"}, "spec": {"selector": {"app": "nginx"}, "ports": [{"port": 80}]}}
+{"apiVersion": "v1", "kind": "ConfigMap", "metadata": {"name": "app-config-0067"}, "data": {"key": "value"}}
+{"apiVersion": "v1", "kind": "Secret", "metadata": {"name": "db-creds-0068"}, "data": {"password": "c2VjcmV0"}, "type": "Opaque"}
+{"apiVersion": "apps/v1", "kind": "Deployment", "metadata": {"name": "web-0069"}, "spec": {"replicas": 693, "template": {"spec": {"containers": []}}}}
+{"apiVersion": "networking.k8s.io/v1", "kind": "Ingress", "metadata": {"name": "web-ingress-0070"}, "spec": {"rules": [{"host": "example.com-0070"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "nginx-0071", "namespace": "default"}, "spec": {"containers": [{"name": "nginx", "image": "nginx:latest"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "redis-0072", "namespace": "default"}, "spec": {"containers": [{"name": "redis", "image": "redis:7"}]}}
+{"apiVersion": "v1", "kind": "Service", "metadata": {"name": "nginx-svc-0073"}, "spec": {"selector": {"app": "nginx"}, "ports": [{"port": 80}]}}
+{"apiVersion": "v1", "kind": "ConfigMap", "metadata": {"name": "app-config-0074"}, "data": {"key": "value"}}
+{"apiVersion": "v1", "kind": "Secret", "metadata": {"name": "db-creds-0075"}, "data": {"password": "c2VjcmV0"}, "type": "Opaque"}
+{"apiVersion": "apps/v1", "kind": "Deployment", "metadata": {"name": "web-0076"}, "spec": {"replicas": 763, "template": {"spec": {"containers": []}}}}
+{"apiVersion": "networking.k8s.io/v1", "kind": "Ingress", "metadata": {"name": "web-ingress-0077"}, "spec": {"rules": [{"host": "example.com-0077"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "nginx-0078", "namespace": "default"}, "spec": {"containers": [{"name": "nginx", "image": "nginx:latest"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "redis-0079", "namespace": "default"}, "spec": {"containers": [{"name": "redis", "image": "redis:7"}]}}
+{"apiVersion": "v1", "kind": "Service", "metadata": {"name": "nginx-svc-0080"}, "spec": {"selector": {"app": "nginx"}, "ports": [{"port": 80}]}}
+{"apiVersion": "v1", "kind": "ConfigMap", "metadata": {"name": "app-config-0081"}, "data": {"key": "value"}}
+{"apiVersion": "v1", "kind": "Secret", "metadata": {"name": "db-creds-0082"}, "data": {"password": "c2VjcmV0"}, "type": "Opaque"}
+{"apiVersion": "apps/v1", "kind": "Deployment", "metadata": {"name": "web-0083"}, "spec": {"replicas": 833, "template": {"spec": {"containers": []}}}}
+{"apiVersion": "networking.k8s.io/v1", "kind": "Ingress", "metadata": {"name": "web-ingress-0084"}, "spec": {"rules": [{"host": "example.com-0084"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "nginx-0085", "namespace": "default"}, "spec": {"containers": [{"name": "nginx", "image": "nginx:latest"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "redis-0086", "namespace": "default"}, "spec": {"containers": [{"name": "redis", "image": "redis:7"}]}}
+{"apiVersion": "v1", "kind": "Service", "metadata": {"name": "nginx-svc-0087"}, "spec": {"selector": {"app": "nginx"}, "ports": [{"port": 80}]}}
+{"apiVersion": "v1", "kind": "ConfigMap", "metadata": {"name": "app-config-0088"}, "data": {"key": "value"}}
+{"apiVersion": "v1", "kind": "Secret", "metadata": {"name": "db-creds-0089"}, "data": {"password": "c2VjcmV0"}, "type": "Opaque"}
+{"apiVersion": "apps/v1", "kind": "Deployment", "metadata": {"name": "web-0090"}, "spec": {"replicas": 903, "template": {"spec": {"containers": []}}}}
+{"apiVersion": "networking.k8s.io/v1", "kind": "Ingress", "metadata": {"name": "web-ingress-0091"}, "spec": {"rules": [{"host": "example.com-0091"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "nginx-0092", "namespace": "default"}, "spec": {"containers": [{"name": "nginx", "image": "nginx:latest"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "redis-0093", "namespace": "default"}, "spec": {"containers": [{"name": "redis", "image": "redis:7"}]}}
+{"apiVersion": "v1", "kind": "Service", "metadata": {"name": "nginx-svc-0094"}, "spec": {"selector": {"app": "nginx"}, "ports": [{"port": 80}]}}
+{"apiVersion": "v1", "kind": "ConfigMap", "metadata": {"name": "app-config-0095"}, "data": {"key": "value"}}
+{"apiVersion": "v1", "kind": "Secret", "metadata": {"name": "db-creds-0096"}, "data": {"password": "c2VjcmV0"}, "type": "Opaque"}
+{"apiVersion": "apps/v1", "kind": "Deployment", "metadata": {"name": "web-0097"}, "spec": {"replicas": 973, "template": {"spec": {"containers": []}}}}
+{"apiVersion": "networking.k8s.io/v1", "kind": "Ingress", "metadata": {"name": "web-ingress-0098"}, "spec": {"rules": [{"host": "example.com-0098"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "nginx-0099", "namespace": "default"}, "spec": {"containers": [{"name": "nginx", "image": "nginx:latest"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "redis-0100", "namespace": "default"}, "spec": {"containers": [{"name": "redis", "image": "redis:7"}]}}
+{"apiVersion": "v1", "kind": "Service", "metadata": {"name": "nginx-svc-0101"}, "spec": {"selector": {"app": "nginx"}, "ports": [{"port": 80}]}}
+{"apiVersion": "v1", "kind": "ConfigMap", "metadata": {"name": "app-config-0102"}, "data": {"key": "value"}}
+{"apiVersion": "v1", "kind": "Secret", "metadata": {"name": "db-creds-0103"}, "data": {"password": "c2VjcmV0"}, "type": "Opaque"}
+{"apiVersion": "apps/v1", "kind": "Deployment", "metadata": {"name": "web-0104"}, "spec": {"replicas": 1043, "template": {"spec": {"containers": []}}}}
+{"apiVersion": "networking.k8s.io/v1", "kind": "Ingress", "metadata": {"name": "web-ingress-0105"}, "spec": {"rules": [{"host": "example.com-0105"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "nginx-0106", "namespace": "default"}, "spec": {"containers": [{"name": "nginx", "image": "nginx:latest"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "redis-0107", "namespace": "default"}, "spec": {"containers": [{"name": "redis", "image": "redis:7"}]}}
+{"apiVersion": "v1", "kind": "Service", "metadata": {"name": "nginx-svc-0108"}, "spec": {"selector": {"app": "nginx"}, "ports": [{"port": 80}]}}
+{"apiVersion": "v1", "kind": "ConfigMap", "metadata": {"name": "app-config-0109"}, "data": {"key": "value"}}
+{"apiVersion": "v1", "kind": "Secret", "metadata": {"name": "db-creds-0110"}, "data": {"password": "c2VjcmV0"}, "type": "Opaque"}
+{"apiVersion": "apps/v1", "kind": "Deployment", "metadata": {"name": "web-0111"}, "spec": {"replicas": 1113, "template": {"spec": {"containers": []}}}}
+{"apiVersion": "networking.k8s.io/v1", "kind": "Ingress", "metadata": {"name": "web-ingress-0112"}, "spec": {"rules": [{"host": "example.com-0112"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "nginx-0113", "namespace": "default"}, "spec": {"containers": [{"name": "nginx", "image": "nginx:latest"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "redis-0114", "namespace": "default"}, "spec": {"containers": [{"name": "redis", "image": "redis:7"}]}}
+{"apiVersion": "v1", "kind": "Service", "metadata": {"name": "nginx-svc-0115"}, "spec": {"selector": {"app": "nginx"}, "ports": [{"port": 80}]}}
+{"apiVersion": "v1", "kind": "ConfigMap", "metadata": {"name": "app-config-0116"}, "data": {"key": "value"}}
+{"apiVersion": "v1", "kind": "Secret", "metadata": {"name": "db-creds-0117"}, "data": {"password": "c2VjcmV0"}, "type": "Opaque"}
+{"apiVersion": "apps/v1", "kind": "Deployment", "metadata": {"name": "web-0118"}, "spec": {"replicas": 1183, "template": {"spec": {"containers": []}}}}
+{"apiVersion": "networking.k8s.io/v1", "kind": "Ingress", "metadata": {"name": "web-ingress-0119"}, "spec": {"rules": [{"host": "example.com-0119"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "nginx-0120", "namespace": "default"}, "spec": {"containers": [{"name": "nginx", "image": "nginx:latest"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "redis-0121", "namespace": "default"}, "spec": {"containers": [{"name": "redis", "image": "redis:7"}]}}
+{"apiVersion": "v1", "kind": "Service", "metadata": {"name": "nginx-svc-0122"}, "spec": {"selector": {"app": "nginx"}, "ports": [{"port": 80}]}}
+{"apiVersion": "v1", "kind": "ConfigMap", "metadata": {"name": "app-config-0123"}, "data": {"key": "value"}}
+{"apiVersion": "v1", "kind": "Secret", "metadata": {"name": "db-creds-0124"}, "data": {"password": "c2VjcmV0"}, "type": "Opaque"}
+{"apiVersion": "apps/v1", "kind": "Deployment", "metadata": {"name": "web-0125"}, "spec": {"replicas": 1253, "template": {"spec": {"containers": []}}}}
+{"apiVersion": "networking.k8s.io/v1", "kind": "Ingress", "metadata": {"name": "web-ingress-0126"}, "spec": {"rules": [{"host": "example.com-0126"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "nginx-0127", "namespace": "default"}, "spec": {"containers": [{"name": "nginx", "image": "nginx:latest"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "redis-0128", "namespace": "default"}, "spec": {"containers": [{"name": "redis", "image": "redis:7"}]}}
+{"apiVersion": "v1", "kind": "Service", "metadata": {"name": "nginx-svc-0129"}, "spec": {"selector": {"app": "nginx"}, "ports": [{"port": 80}]}}
+{"apiVersion": "v1", "kind": "ConfigMap", "metadata": {"name": "app-config-0130"}, "data": {"key": "value"}}
+{"apiVersion": "v1", "kind": "Secret", "metadata": {"name": "db-creds-0131"}, "data": {"password": "c2VjcmV0"}, "type": "Opaque"}
+{"apiVersion": "apps/v1", "kind": "Deployment", "metadata": {"name": "web-0132"}, "spec": {"replicas": 1323, "template": {"spec": {"containers": []}}}}
+{"apiVersion": "networking.k8s.io/v1", "kind": "Ingress", "metadata": {"name": "web-ingress-0133"}, "spec": {"rules": [{"host": "example.com-0133"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "nginx-0134", "namespace": "default"}, "spec": {"containers": [{"name": "nginx", "image": "nginx:latest"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "redis-0135", "namespace": "default"}, "spec": {"containers": [{"name": "redis", "image": "redis:7"}]}}
+{"apiVersion": "v1", "kind": "Service", "metadata": {"name": "nginx-svc-0136"}, "spec": {"selector": {"app": "nginx"}, "ports": [{"port": 80}]}}
+{"apiVersion": "v1", "kind": "ConfigMap", "metadata": {"name": "app-config-0137"}, "data": {"key": "value"}}
+{"apiVersion": "v1", "kind": "Secret", "metadata": {"name": "db-creds-0138"}, "data": {"password": "c2VjcmV0"}, "type": "Opaque"}
+{"apiVersion": "apps/v1", "kind": "Deployment", "metadata": {"name": "web-0139"}, "spec": {"replicas": 1393, "template": {"spec": {"containers": []}}}}
+{"apiVersion": "networking.k8s.io/v1", "kind": "Ingress", "metadata": {"name": "web-ingress-0140"}, "spec": {"rules": [{"host": "example.com-0140"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "nginx-0141", "namespace": "default"}, "spec": {"containers": [{"name": "nginx", "image": "nginx:latest"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "redis-0142", "namespace": "default"}, "spec": {"containers": [{"name": "redis", "image": "redis:7"}]}}
+{"apiVersion": "v1", "kind": "Service", "metadata": {"name": "nginx-svc-0143"}, "spec": {"selector": {"app": "nginx"}, "ports": [{"port": 80}]}}
+{"apiVersion": "v1", "kind": "ConfigMap", "metadata": {"name": "app-config-0144"}, "data": {"key": "value"}}
+{"apiVersion": "v1", "kind": "Secret", "metadata": {"name": "db-creds-0145"}, "data": {"password": "c2VjcmV0"}, "type": "Opaque"}
+{"apiVersion": "apps/v1", "kind": "Deployment", "metadata": {"name": "web-0146"}, "spec": {"replicas": 1463, "template": {"spec": {"containers": []}}}}
+{"apiVersion": "networking.k8s.io/v1", "kind": "Ingress", "metadata": {"name": "web-ingress-0147"}, "spec": {"rules": [{"host": "example.com-0147"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "nginx-0148", "namespace": "default"}, "spec": {"containers": [{"name": "nginx", "image": "nginx:latest"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "redis-0149", "namespace": "default"}, "spec": {"containers": [{"name": "redis", "image": "redis:7"}]}}
+{"apiVersion": "v1", "kind": "Service", "metadata": {"name": "nginx-svc-0150"}, "spec": {"selector": {"app": "nginx"}, "ports": [{"port": 80}]}}
+{"apiVersion": "v1", "kind": "ConfigMap", "metadata": {"name": "app-config-0151"}, "data": {"key": "value"}}
+{"apiVersion": "v1", "kind": "Secret", "metadata": {"name": "db-creds-0152"}, "data": {"password": "c2VjcmV0"}, "type": "Opaque"}
+{"apiVersion": "apps/v1", "kind": "Deployment", "metadata": {"name": "web-0153"}, "spec": {"replicas": 1533, "template": {"spec": {"containers": []}}}}
+{"apiVersion": "networking.k8s.io/v1", "kind": "Ingress", "metadata": {"name": "web-ingress-0154"}, "spec": {"rules": [{"host": "example.com-0154"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "nginx-0155", "namespace": "default"}, "spec": {"containers": [{"name": "nginx", "image": "nginx:latest"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "redis-0156", "namespace": "default"}, "spec": {"containers": [{"name": "redis", "image": "redis:7"}]}}
+{"apiVersion": "v1", "kind": "Service", "metadata": {"name": "nginx-svc-0157"}, "spec": {"selector": {"app": "nginx"}, "ports": [{"port": 80}]}}
+{"apiVersion": "v1", "kind": "ConfigMap", "metadata": {"name": "app-config-0158"}, "data": {"key": "value"}}
+{"apiVersion": "v1", "kind": "Secret", "metadata": {"name": "db-creds-0159"}, "data": {"password": "c2VjcmV0"}, "type": "Opaque"}
+{"apiVersion": "apps/v1", "kind": "Deployment", "metadata": {"name": "web-0160"}, "spec": {"replicas": 1603, "template": {"spec": {"containers": []}}}}
+{"apiVersion": "networking.k8s.io/v1", "kind": "Ingress", "metadata": {"name": "web-ingress-0161"}, "spec": {"rules": [{"host": "example.com-0161"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "nginx-0162", "namespace": "default"}, "spec": {"containers": [{"name": "nginx", "image": "nginx:latest"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "redis-0163", "namespace": "default"}, "spec": {"containers": [{"name": "redis", "image": "redis:7"}]}}
+{"apiVersion": "v1", "kind": "Service", "metadata": {"name": "nginx-svc-0164"}, "spec": {"selector": {"app": "nginx"}, "ports": [{"port": 80}]}}
+{"apiVersion": "v1", "kind": "ConfigMap", "metadata": {"name": "app-config-0165"}, "data": {"key": "value"}}
+{"apiVersion": "v1", "kind": "Secret", "metadata": {"name": "db-creds-0166"}, "data": {"password": "c2VjcmV0"}, "type": "Opaque"}
+{"apiVersion": "apps/v1", "kind": "Deployment", "metadata": {"name": "web-0167"}, "spec": {"replicas": 1673, "template": {"spec": {"containers": []}}}}
+{"apiVersion": "networking.k8s.io/v1", "kind": "Ingress", "metadata": {"name": "web-ingress-0168"}, "spec": {"rules": [{"host": "example.com-0168"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "nginx-0169", "namespace": "default"}, "spec": {"containers": [{"name": "nginx", "image": "nginx:latest"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "redis-0170", "namespace": "default"}, "spec": {"containers": [{"name": "redis", "image": "redis:7"}]}}
+{"apiVersion": "v1", "kind": "Service", "metadata": {"name": "nginx-svc-0171"}, "spec": {"selector": {"app": "nginx"}, "ports": [{"port": 80}]}}
+{"apiVersion": "v1", "kind": "ConfigMap", "metadata": {"name": "app-config-0172"}, "data": {"key": "value"}}
+{"apiVersion": "v1", "kind": "Secret", "metadata": {"name": "db-creds-0173"}, "data": {"password": "c2VjcmV0"}, "type": "Opaque"}
+{"apiVersion": "apps/v1", "kind": "Deployment", "metadata": {"name": "web-0174"}, "spec": {"replicas": 1743, "template": {"spec": {"containers": []}}}}
+{"apiVersion": "networking.k8s.io/v1", "kind": "Ingress", "metadata": {"name": "web-ingress-0175"}, "spec": {"rules": [{"host": "example.com-0175"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "nginx-0176", "namespace": "default"}, "spec": {"containers": [{"name": "nginx", "image": "nginx:latest"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "redis-0177", "namespace": "default"}, "spec": {"containers": [{"name": "redis", "image": "redis:7"}]}}
+{"apiVersion": "v1", "kind": "Service", "metadata": {"name": "nginx-svc-0178"}, "spec": {"selector": {"app": "nginx"}, "ports": [{"port": 80}]}}
+{"apiVersion": "v1", "kind": "ConfigMap", "metadata": {"name": "app-config-0179"}, "data": {"key": "value"}}
+{"apiVersion": "v1", "kind": "Secret", "metadata": {"name": "db-creds-0180"}, "data": {"password": "c2VjcmV0"}, "type": "Opaque"}
+{"apiVersion": "apps/v1", "kind": "Deployment", "metadata": {"name": "web-0181"}, "spec": {"replicas": 1813, "template": {"spec": {"containers": []}}}}
+{"apiVersion": "networking.k8s.io/v1", "kind": "Ingress", "metadata": {"name": "web-ingress-0182"}, "spec": {"rules": [{"host": "example.com-0182"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "nginx-0183", "namespace": "default"}, "spec": {"containers": [{"name": "nginx", "image": "nginx:latest"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "redis-0184", "namespace": "default"}, "spec": {"containers": [{"name": "redis", "image": "redis:7"}]}}
+{"apiVersion": "v1", "kind": "Service", "metadata": {"name": "nginx-svc-0185"}, "spec": {"selector": {"app": "nginx"}, "ports": [{"port": 80}]}}
+{"apiVersion": "v1", "kind": "ConfigMap", "metadata": {"name": "app-config-0186"}, "data": {"key": "value"}}
+{"apiVersion": "v1", "kind": "Secret", "metadata": {"name": "db-creds-0187"}, "data": {"password": "c2VjcmV0"}, "type": "Opaque"}
+{"apiVersion": "apps/v1", "kind": "Deployment", "metadata": {"name": "web-0188"}, "spec": {"replicas": 1883, "template": {"spec": {"containers": []}}}}
+{"apiVersion": "networking.k8s.io/v1", "kind": "Ingress", "metadata": {"name": "web-ingress-0189"}, "spec": {"rules": [{"host": "example.com-0189"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "nginx-0190", "namespace": "default"}, "spec": {"containers": [{"name": "nginx", "image": "nginx:latest"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "redis-0191", "namespace": "default"}, "spec": {"containers": [{"name": "redis", "image": "redis:7"}]}}
+{"apiVersion": "v1", "kind": "Service", "metadata": {"name": "nginx-svc-0192"}, "spec": {"selector": {"app": "nginx"}, "ports": [{"port": 80}]}}
+{"apiVersion": "v1", "kind": "ConfigMap", "metadata": {"name": "app-config-0193"}, "data": {"key": "value"}}
+{"apiVersion": "v1", "kind": "Secret", "metadata": {"name": "db-creds-0194"}, "data": {"password": "c2VjcmV0"}, "type": "Opaque"}
+{"apiVersion": "apps/v1", "kind": "Deployment", "metadata": {"name": "web-0195"}, "spec": {"replicas": 1953, "template": {"spec": {"containers": []}}}}
+{"apiVersion": "networking.k8s.io/v1", "kind": "Ingress", "metadata": {"name": "web-ingress-0196"}, "spec": {"rules": [{"host": "example.com-0196"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "nginx-0197", "namespace": "default"}, "spec": {"containers": [{"name": "nginx", "image": "nginx:latest"}]}}
+{"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "redis-0198", "namespace": "default"}, "spec": {"containers": [{"name": "redis", "image": "redis:7"}]}}
+{"apiVersion": "v1", "kind": "Service", "metadata": {"name": "nginx-svc-0199"}, "spec": {"selector": {"app": "nginx"}, "ports": [{"port": 80}]}}
+{"apiVersion": "v1", "kind": "ConfigMap", "metadata": {"name": "app-config-0200"}, "data": {"key": "value"}}

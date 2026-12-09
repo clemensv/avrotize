@@ -6,3 +6,195 @@
 {"componentType": "response", "name": "Success", "description": "Operation successful", "content": {"application/json": {"schema": "Result"}}}
 {"componentType": "securityScheme", "name": "bearerAuth", "type": "http", "scheme": "bearer", "bearerFormat": "JWT"}
 {"componentType": "requestBody", "name": "CreateUser", "required": true, "content": {"application/json": {"schema": "UserInput"}}}
+{"componentType": "schema", "name": "User-0009", "type": "object", "properties": {"id": "integer", "name": "string"}, "required": ["id"]}
+{"componentType": "schema", "name": "Order-0010", "type": "object", "properties": {"orderId": "integer", "total": "number"}, "required": ["orderId", "total"]}
+{"componentType": "parameter", "name": "userId-0011", "in": "path", "required": true, "schema": {"type": "integer"}}
+{"componentType": "parameter", "name": "limit-0012", "in": "query", "required": false, "schema": {"type": "integer", "default": 130}}
+{"componentType": "response", "name": "NotFound-0013", "description": "Resource not found-0013", "content": {"application/json": {"schema": "Error"}}}
+{"componentType": "response", "name": "Success-0014", "description": "Operation successful-0014", "content": {"application/json": {"schema": "Result"}}}
+{"componentType": "securityScheme", "name": "bearerAuth-0015", "type": "http", "scheme": "bearer", "bearerFormat": "JWT"}
+{"componentType": "requestBody", "name": "CreateUser-0016", "required": true, "content": {"application/json": {"schema": "UserInput"}}}
+{"componentType": "schema", "name": "User-0017", "type": "object", "properties": {"id": "integer", "name": "string"}, "required": ["id"]}
+{"componentType": "schema", "name": "Order-0018", "type": "object", "properties": {"orderId": "integer", "total": "number"}, "required": ["orderId", "total"]}
+{"componentType": "parameter", "name": "userId-0019", "in": "path", "required": true, "schema": {"type": "integer"}}
+{"componentType": "parameter", "name": "limit-0020", "in": "query", "required": false, "schema": {"type": "integer", "default": 210}}
+{"componentType": "response", "name": "NotFound-0021", "description": "Resource not found-0021", "content": {"application/json": {"schema": "Error"}}}
+{"componentType": "response", "name": "Success-0022", "description": "Operation successful-0022", "content": {"application/json": {"schema": "Result"}}}
+{"componentType": "securityScheme", "name": "bearerAuth-0023", "type": "http", "scheme": "bearer", "bearerFormat": "JWT"}
+{"componentType": "requestBody", "name": "CreateUser-0024", "required": true, "content": {"application/json": {"schema": "UserInput"}}}
+{"componentType": "schema", "name": "User-0025", "type": "object", "properties": {"id": "integer", "name": "string"}, "required": ["id"]}
+{"componentType": "schema", "name": "Order-0026", "type": "object", "properties": {"orderId": "integer", "total": "number"}, "required": ["orderId", "total"]}
+{"componentType": "parameter", "name": "userId-0027", "in": "path", "required": true, "schema": {"type": "integer"}}
+{"componentType": "parameter", "name": "limit-0028", "in": "query", "required": false, "schema": {"type": "integer", "default": 290}}
+{"componentType": "response", "name": "NotFound-0029", "description": "Resource not found-0029", "content": {"application/json": {"schema": "Error"}}}
+{"componentType": "response", "name": "Success-0030", "description": "Operation successful-0030", "content": {"application/json": {"schema": "Result"}}}
+{"componentType": "securityScheme", "name": "bearerAuth-0031", "type": "http", "scheme": "bearer", "bearerFormat": "JWT"}
+{"componentType": "requestBody", "name": "CreateUser-0032", "required": true, "content": {"application/json": {"schema": "UserInput"}}}
+{"componentType": "schema", "name": "User-0033", "type": "object", "properties": {"id": "integer", "name": "string"}, "required": ["id"]}
+{"componentType": "schema", "name": "Order-0034", "type": "object", "properties": {"orderId": "integer", "total": "number"}, "required": ["orderId", "total"]}
+{"componentType": "parameter", "name": "userId-0035", "in": "path", "required": true, "schema": {"type": "integer"}}
+{"componentType": "parameter", "name": "limit-0036", "in": "query", "required": false, "schema": {"type": "integer", "default": 370}}
+{"componentType": "response", "name": "NotFound-0037", "description": "Resource not found-0037", "content": {"application/json": {"schema": "Error"}}}
+{"componentType": "response", "name": "Success-0038", "description": "Operation successful-0038", "content": {"application/json": {"schema": "Result"}}}
+{"componentType": "securityScheme", "name": "bearerAuth-0039", "type": "http", "scheme": "bearer", "bearerFormat": "JWT"}
+{"componentType": "requestBody", "name": "CreateUser-0040", "required": true, "content": {"application/json": {"schema": "UserInput"}}}
+{"componentType": "schema", "name": "User-0041", "type": "object", "properties": {"id": "integer", "name": "string"}, "required": ["id"]}
+{"componentType": "schema", "name": "Order-0042", "type": "object", "properties": {"orderId": "integer", "total": "number"}, "required": ["orderId", "total"]}
+{"componentType": "parameter", "name": "userId-0043", "in": "path", "required": true, "schema": {"type": "integer"}}
+{"componentType": "parameter", "name": "limit-0044", "in": "query", "required": false, "schema": {"type": "integer", "default": 450}}
+{"componentType": "response", "name": "NotFound-0045", "description": "Resource not found-0045", "content": {"application/json": {"schema": "Error"}}}
+{"componentType": "response", "name": "Success-0046", "description": "Operation successful-0046", "content": {"application/json": {"schema": "Result"}}}
+{"componentType": "securityScheme", "name": "bearerAuth-0047", "type": "http", "scheme": "bearer", "bearerFormat": "JWT"}
+{"componentType": "requestBody", "name": "CreateUser-0048", "required": true, "content": {"application/json": {"schema": "UserInput"}}}
+{"componentType": "schema", "name": "User-0049", "type": "object", "properties": {"id": "integer", "name": "string"}, "required": ["id"]}
+{"componentType": "schema", "name": "Order-0050", "type": "object", "properties": {"orderId": "integer", "total": "number"}, "required": ["orderId", "total"]}
+{"componentType": "parameter", "name": "userId-0051", "in": "path", "required": true, "schema": {"type": "integer"}}
+{"componentType": "parameter", "name": "limit-0052", "in": "query", "required": false, "schema": {"type": "integer", "default": 530}}
+{"componentType": "response", "name": "NotFound-0053", "description": "Resource not found-0053", "content": {"application/json": {"schema": "Error"}}}
+{"componentType": "response", "name": "Success-0054", "description": "Operation successful-0054", "content": {"application/json": {"schema": "Result"}}}
+{"componentType": "securityScheme", "name": "bearerAuth-0055", "type": "http", "scheme": "bearer", "bearerFormat": "JWT"}
+{"componentType": "requestBody", "name": "CreateUser-0056", "required": true, "content": {"application/json": {"schema": "UserInput"}}}
+{"componentType": "schema", "name": "User-0057", "type": "object", "properties": {"id": "integer", "name": "string"}, "required": ["id"]}
+{"componentType": "schema", "name": "Order-0058", "type": "object", "properties": {"orderId": "integer", "total": "number"}, "required": ["orderId", "total"]}
+{"componentType": "parameter", "name": "userId-0059", "in": "path", "required": true, "schema": {"type": "integer"}}
+{"componentType": "parameter", "name": "limit-0060", "in": "query", "required": false, "schema": {"type": "integer", "default": 610}}
+{"componentType": "response", "name": "NotFound-0061", "description": "Resource not found-0061", "content": {"application/json": {"schema": "Error"}}}
+{"componentType": "response", "name": "Success-0062", "description": "Operation successful-0062", "content": {"application/json": {"schema": "Result"}}}
+{"componentType": "securityScheme", "name": "bearerAuth-0063", "type": "http", "scheme": "bearer", "bearerFormat": "JWT"}
+{"componentType": "requestBody", "name": "CreateUser-0064", "required": true, "content": {"application/json": {"schema": "UserInput"}}}
+{"componentType": "schema", "name": "User-0065", "type": "object", "properties": {"id": "integer", "name": "string"}, "required": ["id"]}
+{"componentType": "schema", "name": "Order-0066", "type": "object", "properties": {"orderId": "integer", "total": "number"}, "required": ["orderId", "total"]}
+{"componentType": "parameter", "name": "userId-0067", "in": "path", "required": true, "schema": {"type": "integer"}}
+{"componentType": "parameter", "name": "limit-0068", "in": "query", "required": false, "schema": {"type": "integer", "default": 690}}
+{"componentType": "response", "name": "NotFound-0069", "description": "Resource not found-0069", "content": {"application/json": {"schema": "Error"}}}
+{"componentType": "response", "name": "Success-0070", "description": "Operation successful-0070", "content": {"application/json": {"schema": "Result"}}}
+{"componentType": "securityScheme", "name": "bearerAuth-0071", "type": "http", "scheme": "bearer", "bearerFormat": "JWT"}
+{"componentType": "requestBody", "name": "CreateUser-0072", "required": true, "content": {"application/json": {"schema": "UserInput"}}}
+{"componentType": "schema", "name": "User-0073", "type": "object", "properties": {"id": "integer", "name": "string"}, "required": ["id"]}
+{"componentType": "schema", "name": "Order-0074", "type": "object", "properties": {"orderId": "integer", "total": "number"}, "required": ["orderId", "total"]}
+{"componentType": "parameter", "name": "userId-0075", "in": "path", "required": true, "schema": {"type": "integer"}}
+{"componentType": "parameter", "name": "limit-0076", "in": "query", "required": false, "schema": {"type": "integer", "default": 770}}
+{"componentType": "response", "name": "NotFound-0077", "description": "Resource not found-0077", "content": {"application/json": {"schema": "Error"}}}
+{"componentType": "response", "name": "Success-0078", "description": "Operation successful-0078", "content": {"application/json": {"schema": "Result"}}}
+{"componentType": "securityScheme", "name": "bearerAuth-0079", "type": "http", "scheme": "bearer", "bearerFormat": "JWT"}
+{"componentType": "requestBody", "name": "CreateUser-0080", "required": true, "content": {"application/json": {"schema": "UserInput"}}}
+{"componentType": "schema", "name": "User-0081", "type": "object", "properties": {"id": "integer", "name": "string"}, "required": ["id"]}
+{"componentType": "schema", "name": "Order-0082", "type": "object", "properties": {"orderId": "integer", "total": "number"}, "required": ["orderId", "total"]}
+{"componentType": "parameter", "name": "userId-0083", "in": "path", "required": true, "schema": {"type": "integer"}}
+{"componentType": "parameter", "name": "limit-0084", "in": "query", "required": false, "schema": {"type": "integer", "default": 850}}
+{"componentType": "response", "name": "NotFound-0085", "description": "Resource not found-0085", "content": {"application/json": {"schema": "Error"}}}
+{"componentType": "response", "name": "Success-0086", "description": "Operation successful-0086", "content": {"application/json": {"schema": "Result"}}}
+{"componentType": "securityScheme", "name": "bearerAuth-0087", "type": "http", "scheme": "bearer", "bearerFormat": "JWT"}
+{"componentType": "requestBody", "name": "CreateUser-0088", "required": true, "content": {"application/json": {"schema": "UserInput"}}}
+{"componentType": "schema", "name": "User-0089", "type": "object", "properties": {"id": "integer", "name": "string"}, "required": ["id"]}
+{"componentType": "schema", "name": "Order-0090", "type": "object", "properties": {"orderId": "integer", "total": "number"}, "required": ["orderId", "total"]}
+{"componentType": "parameter", "name": "userId-0091", "in": "path", "required": true, "schema": {"type": "integer"}}
+{"componentType": "parameter", "name": "limit-0092", "in": "query", "required": false, "schema": {"type": "integer", "default": 930}}
+{"componentType": "response", "name": "NotFound-0093", "description": "Resource not found-0093", "content": {"application/json": {"schema": "Error"}}}
+{"componentType": "response", "name": "Success-0094", "description": "Operation successful-0094", "content": {"application/json": {"schema": "Result"}}}
+{"componentType": "securityScheme", "name": "bearerAuth-0095", "type": "http", "scheme": "bearer", "bearerFormat": "JWT"}
+{"componentType": "requestBody", "name": "CreateUser-0096", "required": true, "content": {"application/json": {"schema": "UserInput"}}}
+{"componentType": "schema", "name": "User-0097", "type": "object", "properties": {"id": "integer", "name": "string"}, "required": ["id"]}
+{"componentType": "schema", "name": "Order-0098", "type": "object", "properties": {"orderId": "integer", "total": "number"}, "required": ["orderId", "total"]}
+{"componentType": "parameter", "name": "userId-0099", "in": "path", "required": true, "schema": {"type": "integer"}}
+{"componentType": "parameter", "name": "limit-0100", "in": "query", "required": false, "schema": {"type": "integer", "default": 1010}}
+{"componentType": "response", "name": "NotFound-0101", "description": "Resource not found-0101", "content": {"application/json": {"schema": "Error"}}}
+{"componentType": "response", "name": "Success-0102", "description": "Operation successful-0102", "content": {"application/json": {"schema": "Result"}}}
+{"componentType": "securityScheme", "name": "bearerAuth-0103", "type": "http", "scheme": "bearer", "bearerFormat": "JWT"}
+{"componentType": "requestBody", "name": "CreateUser-0104", "required": true, "content": {"application/json": {"schema": "UserInput"}}}
+{"componentType": "schema", "name": "User-0105", "type": "object", "properties": {"id": "integer", "name": "string"}, "required": ["id"]}
+{"componentType": "schema", "name": "Order-0106", "type": "object", "properties": {"orderId": "integer", "total": "number"}, "required": ["orderId", "total"]}
+{"componentType": "parameter", "name": "userId-0107", "in": "path", "required": true, "schema": {"type": "integer"}}
+{"componentType": "parameter", "name": "limit-0108", "in": "query", "required": false, "schema": {"type": "integer", "default": 1090}}
+{"componentType": "response", "name": "NotFound-0109", "description": "Resource not found-0109", "content": {"application/json": {"schema": "Error"}}}
+{"componentType": "response", "name": "Success-0110", "description": "Operation successful-0110", "content": {"application/json": {"schema": "Result"}}}
+{"componentType": "securityScheme", "name": "bearerAuth-0111", "type": "http", "scheme": "bearer", "bearerFormat": "JWT"}
+{"componentType": "requestBody", "name": "CreateUser-0112", "required": true, "content": {"application/json": {"schema": "UserInput"}}}
+{"componentType": "schema", "name": "User-0113", "type": "object", "properties": {"id": "integer", "name": "string"}, "required": ["id"]}
+{"componentType": "schema", "name": "Order-0114", "type": "object", "properties": {"orderId": "integer", "total": "number"}, "required": ["orderId", "total"]}
+{"componentType": "parameter", "name": "userId-0115", "in": "path", "required": true, "schema": {"type": "integer"}}
+{"componentType": "parameter", "name": "limit-0116", "in": "query", "required": false, "schema": {"type": "integer", "default": 1170}}
+{"componentType": "response", "name": "NotFound-0117", "description": "Resource not found-0117", "content": {"application/json": {"schema": "Error"}}}
+{"componentType": "response", "name": "Success-0118", "description": "Operation successful-0118", "content": {"application/json": {"schema": "Result"}}}
+{"componentType": "securityScheme", "name": "bearerAuth-0119", "type": "http", "scheme": "bearer", "bearerFormat": "JWT"}
+{"componentType": "requestBody", "name": "CreateUser-0120", "required": true, "content": {"application/json": {"schema": "UserInput"}}}
+{"componentType": "schema", "name": "User-0121", "type": "object", "properties": {"id": "integer", "name": "string"}, "required": ["id"]}
+{"componentType": "schema", "name": "Order-0122", "type": "object", "properties": {"orderId": "integer", "total": "number"}, "required": ["orderId", "total"]}
+{"componentType": "parameter", "name": "userId-0123", "in": "path", "required": true, "schema": {"type": "integer"}}
+{"componentType": "parameter", "name": "limit-0124", "in": "query", "required": false, "schema": {"type": "integer", "default": 1250}}
+{"componentType": "response", "name": "NotFound-0125", "description": "Resource not found-0125", "content": {"application/json": {"schema": "Error"}}}
+{"componentType": "response", "name": "Success-0126", "description": "Operation successful-0126", "content": {"application/json": {"schema": "Result"}}}
+{"componentType": "securityScheme", "name": "bearerAuth-0127", "type": "http", "scheme": "bearer", "bearerFormat": "JWT"}
+{"componentType": "requestBody", "name": "CreateUser-0128", "required": true, "content": {"application/json": {"schema": "UserInput"}}}
+{"componentType": "schema", "name": "User-0129", "type": "object", "properties": {"id": "integer", "name": "string"}, "required": ["id"]}
+{"componentType": "schema", "name": "Order-0130", "type": "object", "properties": {"orderId": "integer", "total": "number"}, "required": ["orderId", "total"]}
+{"componentType": "parameter", "name": "userId-0131", "in": "path", "required": true, "schema": {"type": "integer"}}
+{"componentType": "parameter", "name": "limit-0132", "in": "query", "required": false, "schema": {"type": "integer", "default": 1330}}
+{"componentType": "response", "name": "NotFound-0133", "description": "Resource not found-0133", "content": {"application/json": {"schema": "Error"}}}
+{"componentType": "response", "name": "Success-0134", "description": "Operation successful-0134", "content": {"application/json": {"schema": "Result"}}}
+{"componentType": "securityScheme", "name": "bearerAuth-0135", "type": "http", "scheme": "bearer", "bearerFormat": "JWT"}
+{"componentType": "requestBody", "name": "CreateUser-0136", "required": true, "content": {"application/json": {"schema": "UserInput"}}}
+{"componentType": "schema", "name": "User-0137", "type": "object", "properties": {"id": "integer", "name": "string"}, "required": ["id"]}
+{"componentType": "schema", "name": "Order-0138", "type": "object", "properties": {"orderId": "integer", "total": "number"}, "required": ["orderId", "total"]}
+{"componentType": "parameter", "name": "userId-0139", "in": "path", "required": true, "schema": {"type": "integer"}}
+{"componentType": "parameter", "name": "limit-0140", "in": "query", "required": false, "schema": {"type": "integer", "default": 1410}}
+{"componentType": "response", "name": "NotFound-0141", "description": "Resource not found-0141", "content": {"application/json": {"schema": "Error"}}}
+{"componentType": "response", "name": "Success-0142", "description": "Operation successful-0142", "content": {"application/json": {"schema": "Result"}}}
+{"componentType": "securityScheme", "name": "bearerAuth-0143", "type": "http", "scheme": "bearer", "bearerFormat": "JWT"}
+{"componentType": "requestBody", "name": "CreateUser-0144", "required": true, "content": {"application/json": {"schema": "UserInput"}}}
+{"componentType": "schema", "name": "User-0145", "type": "object", "properties": {"id": "integer", "name": "string"}, "required": ["id"]}
+{"componentType": "schema", "name": "Order-0146", "type": "object", "properties": {"orderId": "integer", "total": "number"}, "required": ["orderId", "total"]}
+{"componentType": "parameter", "name": "userId-0147", "in": "path", "required": true, "schema": {"type": "integer"}}
+{"componentType": "parameter", "name": "limit-0148", "in": "query", "required": false, "schema": {"type": "integer", "default": 1490}}
+{"componentType": "response", "name": "NotFound-0149", "description": "Resource not found-0149", "content": {"application/json": {"schema": "Error"}}}
+{"componentType": "response", "name": "Success-0150", "description": "Operation successful-0150", "content": {"application/json": {"schema": "Result"}}}
+{"componentType": "securityScheme", "name": "bearerAuth-0151", "type": "http", "scheme": "bearer", "bearerFormat": "JWT"}
+{"componentType": "requestBody", "name": "CreateUser-0152", "required": true, "content": {"application/json": {"schema": "UserInput"}}}
+{"componentType": "schema", "name": "User-0153", "type": "object", "properties": {"id": "integer", "name": "string"}, "required": ["id"]}
+{"componentType": "schema", "name": "Order-0154", "type": "object", "properties": {"orderId": "integer", "total": "number"}, "required": ["orderId", "total"]}
+{"componentType": "parameter", "name": "userId-0155", "in": "path", "required": true, "schema": {"type": "integer"}}
+{"componentType": "parameter", "name": "limit-0156", "in": "query", "required": false, "schema": {"type": "integer", "default": 1570}}
+{"componentType": "response", "name": "NotFound-0157", "description": "Resource not found-0157", "content": {"application/json": {"schema": "Error"}}}
+{"componentType": "response", "name": "Success-0158", "description": "Operation successful-0158", "content": {"application/json": {"schema": "Result"}}}
+{"componentType": "securityScheme", "name": "bearerAuth-0159", "type": "http", "scheme": "bearer", "bearerFormat": "JWT"}
+{"componentType": "requestBody", "name": "CreateUser-0160", "required": true, "content": {"application/json": {"schema": "UserInput"}}}
+{"componentType": "schema", "name": "User-0161", "type": "object", "properties": {"id": "integer", "name": "string"}, "required": ["id"]}
+{"componentType": "schema", "name": "Order-0162", "type": "object", "properties": {"orderId": "integer", "total": "number"}, "required": ["orderId", "total"]}
+{"componentType": "parameter", "name": "userId-0163", "in": "path", "required": true, "schema": {"type": "integer"}}
+{"componentType": "parameter", "name": "limit-0164", "in": "query", "required": false, "schema": {"type": "integer", "default": 1650}}
+{"componentType": "response", "name": "NotFound-0165", "description": "Resource not found-0165", "content": {"application/json": {"schema": "Error"}}}
+{"componentType": "response", "name": "Success-0166", "description": "Operation successful-0166", "content": {"application/json": {"schema": "Result"}}}
+{"componentType": "securityScheme", "name": "bearerAuth-0167", "type": "http", "scheme": "bearer", "bearerFormat": "JWT"}
+{"componentType": "requestBody", "name": "CreateUser-0168", "required": true, "content": {"application/json": {"schema": "UserInput"}}}
+{"componentType": "schema", "name": "User-0169", "type": "object", "properties": {"id": "integer", "name": "string"}, "required": ["id"]}
+{"componentType": "schema", "name": "Order-0170", "type": "object", "properties": {"orderId": "integer", "total": "number"}, "required": ["orderId", "total"]}
+{"componentType": "parameter", "name": "userId-0171", "in": "path", "required": true, "schema": {"type": "integer"}}
+{"componentType": "parameter", "name": "limit-0172", "in": "query", "required": false, "schema": {"type": "integer", "default": 1730}}
+{"componentType": "response", "name": "NotFound-0173", "description": "Resource not found-0173", "content": {"application/json": {"schema": "Error"}}}
+{"componentType": "response", "name": "Success-0174", "description": "Operation successful-0174", "content": {"application/json": {"schema": "Result"}}}
+{"componentType": "securityScheme", "name": "bearerAuth-0175", "type": "http", "scheme": "bearer", "bearerFormat": "JWT"}
+{"componentType": "requestBody", "name": "CreateUser-0176", "required": true, "content": {"application/json": {"schema": "UserInput"}}}
+{"componentType": "schema", "name": "User-0177", "type": "object", "properties": {"id": "integer", "name": "string"}, "required": ["id"]}
+{"componentType": "schema", "name": "Order-0178", "type": "object", "properties": {"orderId": "integer", "total": "number"}, "required": ["orderId", "total"]}
+{"componentType": "parameter", "name": "userId-0179", "in": "path", "required": true, "schema": {"type": "integer"}}
+{"componentType": "parameter", "name": "limit-0180", "in": "query", "required": false, "schema": {"type": "integer", "default": 1810}}
+{"componentType": "response", "name": "NotFound-0181", "description": "Resource not found-0181", "content": {"application/json": {"schema": "Error"}}}
+{"componentType": "response", "name": "Success-0182", "description": "Operation successful-0182", "content": {"application/json": {"schema": "Result"}}}
+{"componentType": "securityScheme", "name": "bearerAuth-0183", "type": "http", "scheme": "bearer", "bearerFormat": "JWT"}
+{"componentType": "requestBody", "name": "CreateUser-0184", "required": true, "content": {"application/json": {"schema": "UserInput"}}}
+{"componentType": "schema", "name": "User-0185", "type": "object", "properties": {"id": "integer", "name": "string"}, "required": ["id"]}
+{"componentType": "schema", "name": "Order-0186", "type": "object", "properties": {"orderId": "integer", "total": "number"}, "required": ["orderId", "total"]}
+{"componentType": "parameter", "name": "userId-0187", "in": "path", "required": true, "schema": {"type": "integer"}}
+{"componentType": "parameter", "name": "limit-0188", "in": "query", "required": false, "schema": {"type": "integer", "default": 1890}}
+{"componentType": "response", "name": "NotFound-0189", "description": "Resource not found-0189", "content": {"application/json": {"schema": "Error"}}}
+{"componentType": "response", "name": "Success-0190", "description": "Operation successful-0190", "content": {"application/json": {"schema": "Result"}}}
+{"componentType": "securityScheme", "name": "bearerAuth-0191", "type": "http", "scheme": "bearer", "bearerFormat": "JWT"}
+{"componentType": "requestBody", "name": "CreateUser-0192", "required": true, "content": {"application/json": {"schema": "UserInput"}}}
+{"componentType": "schema", "name": "User-0193", "type": "object", "properties": {"id": "integer", "name": "string"}, "required": ["id"]}
+{"componentType": "schema", "name": "Order-0194", "type": "object", "properties": {"orderId": "integer", "total": "number"}, "required": ["orderId", "total"]}
+{"componentType": "parameter", "name": "userId-0195", "in": "path", "required": true, "schema": {"type": "integer"}}
+{"componentType": "parameter", "name": "limit-0196", "in": "query", "required": false, "schema": {"type": "integer", "default": 1970}}
+{"componentType": "response", "name": "NotFound-0197", "description": "Resource not found-0197", "content": {"application/json": {"schema": "Error"}}}
+{"componentType": "response", "name": "Success-0198", "description": "Operation successful-0198", "content": {"application/json": {"schema": "Result"}}}
+{"componentType": "securityScheme", "name": "bearerAuth-0199", "type": "http", "scheme": "bearer", "bearerFormat": "JWT"}
+{"componentType": "requestBody", "name": "CreateUser-0200", "required": true, "content": {"application/json": {"schema": "UserInput"}}}

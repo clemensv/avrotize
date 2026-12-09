@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "bedLength": {
+      "type": "double"
+    },
+    "bodyType": {
+      "type": "string"
+    },
+    "crewCab": {
+      "type": "boolean"
+    },
+    "doors": {
+      "type": "integer"
+    },
+    "engineCC": {
+      "type": "integer"
+    },
+    "entityType": {
+      "type": "string"
+    },
+    "id": {
+      "type": "integer"
+    },
+    "make": {
+      "type": "string"
+    },
+    "model": {
+      "type": "string"
+    },
+    "towingCapacity": {
+      "type": "integer"
+    },
+    "type": {
+      "type": "string"
+    },
+    "year": {
+      "type": "integer"
+    }
+  },
+  "required": [
+    "entityType",
+    "id",
+    "make",
+    "model",
+    "year"
+  ]
+}

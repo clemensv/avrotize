@@ -1,0 +1,209 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "choice",
+  "$extends": "#/definitions/DocumentBase",
+  "selector": "detail_type",
+  "choices": {
+    "EC2 Instance State-change Notification": {
+      "type": {
+        "$ref": "#/definitions/EC2_Instance_State_change_Notification"
+      }
+    },
+    "Lambda Function Invocation Result": {
+      "type": {
+        "$ref": "#/definitions/Lambda_Function_Invocation_Result"
+      }
+    },
+    "Object Created": {
+      "type": {
+        "$ref": "#/definitions/Object_Created"
+      }
+    },
+    "Object Deleted": {
+      "type": {
+        "$ref": "#/definitions/Object_Deleted"
+      }
+    },
+    "OrderPlaced": {
+      "type": {
+        "$ref": "#/definitions/OrderPlaced"
+      }
+    }
+  },
+  "definitions": {
+    "DocumentBase": {
+      "abstract": true,
+      "type": "object",
+      "name": "DocumentBase",
+      "properties": {
+        "region": {
+          "type": "string"
+        },
+        "source": {
+          "type": "string"
+        },
+        "time": {
+          "type": "datetime"
+        },
+        "detail_type": {
+          "type": "string",
+          "altnames": {
+            "json": "detail-type"
+          }
+        }
+      },
+      "required": [
+        "region",
+        "source",
+        "time"
+      ]
+    },
+    "EC2_Instance_State_change_Notification": {
+      "type": "object",
+      "name": "EC2_Instance_State_change_Notification",
+      "properties": {
+        "detail": {
+          "type": "object",
+          "name": "EC2_Instance_State_change_Notification_detail",
+          "properties": {
+            "instance_id": {
+              "type": "string",
+              "altnames": {
+                "json": "instance-id"
+              }
+            },
+            "state": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "instance_id",
+            "state"
+          ]
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "detail"
+      ]
+    },
+    "Lambda_Function_Invocation_Result": {
+      "type": "object",
+      "name": "Lambda_Function_Invocation_Result",
+      "properties": {
+        "detail": {
+          "type": "object",
+          "name": "Lambda_Function_Invocation_Result_detail",
+          "properties": {
+            "duration": {
+              "type": "integer"
+            },
+            "functionName": {
+              "type": "string"
+            },
+            "success": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "duration",
+            "functionName",
+            "success"
+          ]
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "detail"
+      ]
+    },
+    "Object_Created": {
+      "type": "object",
+      "name": "Object_Created",
+      "properties": {
+        "detail": {
+          "type": "object",
+          "name": "Object_Created_detail",
+          "properties": {
+            "bucket": {
+              "type": "string"
+            },
+            "key": {
+              "type": "string"
+            },
+            "size": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "bucket",
+            "key",
+            "size"
+          ]
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "detail"
+      ]
+    },
+    "Object_Deleted": {
+      "type": "object",
+      "name": "Object_Deleted",
+      "properties": {
+        "detail": {
+          "type": "object",
+          "name": "Object_Deleted_detail",
+          "properties": {
+            "bucket": {
+              "type": "string"
+            },
+            "key": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "bucket",
+            "key"
+          ]
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "detail"
+      ]
+    },
+    "OrderPlaced": {
+      "type": "object",
+      "name": "OrderPlaced",
+      "properties": {
+        "account": {
+          "type": "string"
+        },
+        "detail": {
+          "type": "object",
+          "name": "OrderPlaced_detail",
+          "properties": {
+            "amount": {
+              "type": "double"
+            },
+            "orderId": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "amount",
+            "orderId"
+          ]
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "account",
+        "detail"
+      ]
+    }
+  }
+}

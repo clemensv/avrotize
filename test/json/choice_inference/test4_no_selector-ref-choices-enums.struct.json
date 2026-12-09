@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "$root": "#/definitions/DocumentValue",
+  "definitions": {
+    "DocumentVariant1": {
+      "type": "object",
+      "name": "DocumentVariant1",
+      "properties": {
+        "birthDate": {
+          "type": "date"
+        },
+        "firstName": {
+          "type": "string"
+        },
+        "lastName": {
+          "type": "string"
+        },
+        "ssn": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "birthDate",
+        "firstName",
+        "lastName"
+      ]
+    },
+    "DocumentVariant2": {
+      "type": "object",
+      "name": "DocumentVariant2",
+      "properties": {
+        "companyName": {
+          "type": "string"
+        },
+        "employees": {
+          "type": "integer"
+        },
+        "founded": {
+          "type": "date"
+        },
+        "industry": {
+          "type": "string"
+        },
+        "taxId": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "companyName",
+        "taxId"
+      ]
+    },
+    "DocumentValue": {
+      "type": [
+        {
+          "$ref": "#/definitions/DocumentVariant1"
+        },
+        {
+          "$ref": "#/definitions/DocumentVariant2"
+        }
+      ]
+    }
+  }
+}

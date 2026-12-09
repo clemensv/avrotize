@@ -1,0 +1,84 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "age": {
+      "type": "integer"
+    },
+    "discount": {
+      "type": "integer"
+    },
+    "email": {
+      "type": "string"
+    },
+    "event_type": {
+      "type": "string",
+      "enum": [
+        "metric",
+        "order_placed",
+        "user_signup"
+      ]
+    },
+    "host": {
+      "type": "string"
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "name": "Document_items",
+        "properties": {
+          "qty": {
+            "type": "integer"
+          },
+          "sku": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "qty",
+          "sku"
+        ]
+      }
+    },
+    "name": {
+      "type": "string"
+    },
+    "orderId": {
+      "type": "string"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "tags": {
+      "type": "object",
+      "name": "Document_tags",
+      "properties": {
+        "env": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "env"
+      ]
+    },
+    "total": {
+      "type": "double"
+    },
+    "unit": {
+      "type": "string",
+      "enum": [
+        "MB",
+        "percent"
+      ]
+    },
+    "value": {
+      "type": "double"
+    }
+  },
+  "required": [
+    "event_type"
+  ]
+}

@@ -6,3 +6,195 @@
 {"region": "us", "type": "trial", "sku": "SKU003", "price": 0, "currency": "USD", "expires": "2024-12-31"}
 {"region": "eu", "type": "trial", "sku": "SKU003", "price": 0, "currency": "EUR", "expires": "2024-12-31", "vat": 0}
 {"region": "asia", "type": "premium", "sku": "SKU002", "price": 2800, "currency": "JPY", "features": ["fast"]}
+{"region": "us", "type": "standard", "sku": "SKU001-0009", "price": 11.125, "currency": "USD"}
+{"region": "us", "type": "premium", "sku": "SKU002-0010", "price": 26.25, "currency": "USD", "features": ["fast", "support"]}
+{"region": "eu", "type": "standard", "sku": "SKU001-0011", "price": 10.375, "currency": "EUR", "vat": 19}
+{"region": "eu", "type": "premium", "sku": "SKU002-0012", "price": 23.5, "currency": "EUR", "vat": 19, "features": ["fast", "support"]}
+{"region": "asia", "type": "standard", "sku": "SKU001-0013", "price": 1230, "currency": "JPY"}
+{"region": "us", "type": "trial", "sku": "SKU003-0014", "price": 140, "currency": "USD", "expires": "2024-12-31"}
+{"region": "eu", "type": "trial", "sku": "SKU003-0015", "price": 150, "currency": "EUR", "expires": "2024-12-31", "vat": 0}
+{"region": "asia", "type": "premium", "sku": "SKU002-0016", "price": 2960, "currency": "JPY", "features": ["fast"]}
+{"region": "us", "type": "standard", "sku": "SKU001-0017", "price": 12.125, "currency": "USD"}
+{"region": "us", "type": "premium", "sku": "SKU002-0018", "price": 27.25, "currency": "USD", "features": ["fast", "support"]}
+{"region": "eu", "type": "standard", "sku": "SKU001-0019", "price": 11.375, "currency": "EUR", "vat": 19}
+{"region": "eu", "type": "premium", "sku": "SKU002-0020", "price": 24.5, "currency": "EUR", "vat": 19, "features": ["fast", "support"]}
+{"region": "asia", "type": "standard", "sku": "SKU001-0021", "price": 1310, "currency": "JPY"}
+{"region": "us", "type": "trial", "sku": "SKU003-0022", "price": 220, "currency": "USD", "expires": "2024-12-31"}
+{"region": "eu", "type": "trial", "sku": "SKU003-0023", "price": 230, "currency": "EUR", "expires": "2024-12-31", "vat": 0}
+{"region": "asia", "type": "premium", "sku": "SKU002-0024", "price": 3040, "currency": "JPY", "features": ["fast"]}
+{"region": "us", "type": "standard", "sku": "SKU001-0025", "price": 13.125, "currency": "USD"}
+{"region": "us", "type": "premium", "sku": "SKU002-0026", "price": 28.25, "currency": "USD", "features": ["fast", "support"]}
+{"region": "eu", "type": "standard", "sku": "SKU001-0027", "price": 12.375, "currency": "EUR", "vat": 19}
+{"region": "eu", "type": "premium", "sku": "SKU002-0028", "price": 25.5, "currency": "EUR", "vat": 19, "features": ["fast", "support"]}
+{"region": "asia", "type": "standard", "sku": "SKU001-0029", "price": 1390, "currency": "JPY"}
+{"region": "us", "type": "trial", "sku": "SKU003-0030", "price": 300, "currency": "USD", "expires": "2024-12-31"}
+{"region": "eu", "type": "trial", "sku": "SKU003-0031", "price": 310, "currency": "EUR", "expires": "2024-12-31", "vat": 0}
+{"region": "asia", "type": "premium", "sku": "SKU002-0032", "price": 3120, "currency": "JPY", "features": ["fast"]}
+{"region": "us", "type": "standard", "sku": "SKU001-0033", "price": 14.125, "currency": "USD"}
+{"region": "us", "type": "premium", "sku": "SKU002-0034", "price": 29.25, "currency": "USD", "features": ["fast", "support"]}
+{"region": "eu", "type": "standard", "sku": "SKU001-0035", "price": 13.375, "currency": "EUR", "vat": 19}
+{"region": "eu", "type": "premium", "sku": "SKU002-0036", "price": 26.5, "currency": "EUR", "vat": 19, "features": ["fast", "support"]}
+{"region": "asia", "type": "standard", "sku": "SKU001-0037", "price": 1470, "currency": "JPY"}
+{"region": "us", "type": "trial", "sku": "SKU003-0038", "price": 380, "currency": "USD", "expires": "2024-12-31"}
+{"region": "eu", "type": "trial", "sku": "SKU003-0039", "price": 390, "currency": "EUR", "expires": "2024-12-31", "vat": 0}
+{"region": "asia", "type": "premium", "sku": "SKU002-0040", "price": 3200, "currency": "JPY", "features": ["fast"]}
+{"region": "us", "type": "standard", "sku": "SKU001-0041", "price": 15.125, "currency": "USD"}
+{"region": "us", "type": "premium", "sku": "SKU002-0042", "price": 30.25, "currency": "USD", "features": ["fast", "support"]}
+{"region": "eu", "type": "standard", "sku": "SKU001-0043", "price": 14.375, "currency": "EUR", "vat": 19}
+{"region": "eu", "type": "premium", "sku": "SKU002-0044", "price": 27.5, "currency": "EUR", "vat": 19, "features": ["fast", "support"]}
+{"region": "asia", "type": "standard", "sku": "SKU001-0045", "price": 1550, "currency": "JPY"}
+{"region": "us", "type": "trial", "sku": "SKU003-0046", "price": 460, "currency": "USD", "expires": "2024-12-31"}
+{"region": "eu", "type": "trial", "sku": "SKU003-0047", "price": 470, "currency": "EUR", "expires": "2024-12-31", "vat": 0}
+{"region": "asia", "type": "premium", "sku": "SKU002-0048", "price": 3280, "currency": "JPY", "features": ["fast"]}
+{"region": "us", "type": "standard", "sku": "SKU001-0049", "price": 16.125, "currency": "USD"}
+{"region": "us", "type": "premium", "sku": "SKU002-0050", "price": 31.25, "currency": "USD", "features": ["fast", "support"]}
+{"region": "eu", "type": "standard", "sku": "SKU001-0051", "price": 15.375, "currency": "EUR", "vat": 19}
+{"region": "eu", "type": "premium", "sku": "SKU002-0052", "price": 28.5, "currency": "EUR", "vat": 19, "features": ["fast", "support"]}
+{"region": "asia", "type": "standard", "sku": "SKU001-0053", "price": 1630, "currency": "JPY"}
+{"region": "us", "type": "trial", "sku": "SKU003-0054", "price": 540, "currency": "USD", "expires": "2024-12-31"}
+{"region": "eu", "type": "trial", "sku": "SKU003-0055", "price": 550, "currency": "EUR", "expires": "2024-12-31", "vat": 0}
+{"region": "asia", "type": "premium", "sku": "SKU002-0056", "price": 3360, "currency": "JPY", "features": ["fast"]}
+{"region": "us", "type": "standard", "sku": "SKU001-0057", "price": 17.125, "currency": "USD"}
+{"region": "us", "type": "premium", "sku": "SKU002-0058", "price": 32.25, "currency": "USD", "features": ["fast", "support"]}
+{"region": "eu", "type": "standard", "sku": "SKU001-0059", "price": 16.375, "currency": "EUR", "vat": 19}
+{"region": "eu", "type": "premium", "sku": "SKU002-0060", "price": 29.5, "currency": "EUR", "vat": 19, "features": ["fast", "support"]}
+{"region": "asia", "type": "standard", "sku": "SKU001-0061", "price": 1710, "currency": "JPY"}
+{"region": "us", "type": "trial", "sku": "SKU003-0062", "price": 620, "currency": "USD", "expires": "2024-12-31"}
+{"region": "eu", "type": "trial", "sku": "SKU003-0063", "price": 630, "currency": "EUR", "expires": "2024-12-31", "vat": 0}
+{"region": "asia", "type": "premium", "sku": "SKU002-0064", "price": 3440, "currency": "JPY", "features": ["fast"]}
+{"region": "us", "type": "standard", "sku": "SKU001-0065", "price": 18.125, "currency": "USD"}
+{"region": "us", "type": "premium", "sku": "SKU002-0066", "price": 33.25, "currency": "USD", "features": ["fast", "support"]}
+{"region": "eu", "type": "standard", "sku": "SKU001-0067", "price": 17.375, "currency": "EUR", "vat": 19}
+{"region": "eu", "type": "premium", "sku": "SKU002-0068", "price": 30.5, "currency": "EUR", "vat": 19, "features": ["fast", "support"]}
+{"region": "asia", "type": "standard", "sku": "SKU001-0069", "price": 1790, "currency": "JPY"}
+{"region": "us", "type": "trial", "sku": "SKU003-0070", "price": 700, "currency": "USD", "expires": "2024-12-31"}
+{"region": "eu", "type": "trial", "sku": "SKU003-0071", "price": 710, "currency": "EUR", "expires": "2024-12-31", "vat": 0}
+{"region": "asia", "type": "premium", "sku": "SKU002-0072", "price": 3520, "currency": "JPY", "features": ["fast"]}
+{"region": "us", "type": "standard", "sku": "SKU001-0073", "price": 19.125, "currency": "USD"}
+{"region": "us", "type": "premium", "sku": "SKU002-0074", "price": 34.25, "currency": "USD", "features": ["fast", "support"]}
+{"region": "eu", "type": "standard", "sku": "SKU001-0075", "price": 18.375, "currency": "EUR", "vat": 19}
+{"region": "eu", "type": "premium", "sku": "SKU002-0076", "price": 31.5, "currency": "EUR", "vat": 19, "features": ["fast", "support"]}
+{"region": "asia", "type": "standard", "sku": "SKU001-0077", "price": 1870, "currency": "JPY"}
+{"region": "us", "type": "trial", "sku": "SKU003-0078", "price": 780, "currency": "USD", "expires": "2024-12-31"}
+{"region": "eu", "type": "trial", "sku": "SKU003-0079", "price": 790, "currency": "EUR", "expires": "2024-12-31", "vat": 0}
+{"region": "asia", "type": "premium", "sku": "SKU002-0080", "price": 3600, "currency": "JPY", "features": ["fast"]}
+{"region": "us", "type": "standard", "sku": "SKU001-0081", "price": 20.125, "currency": "USD"}
+{"region": "us", "type": "premium", "sku": "SKU002-0082", "price": 35.25, "currency": "USD", "features": ["fast", "support"]}
+{"region": "eu", "type": "standard", "sku": "SKU001-0083", "price": 19.375, "currency": "EUR", "vat": 19}
+{"region": "eu", "type": "premium", "sku": "SKU002-0084", "price": 32.5, "currency": "EUR", "vat": 19, "features": ["fast", "support"]}
+{"region": "asia", "type": "standard", "sku": "SKU001-0085", "price": 1950, "currency": "JPY"}
+{"region": "us", "type": "trial", "sku": "SKU003-0086", "price": 860, "currency": "USD", "expires": "2024-12-31"}
+{"region": "eu", "type": "trial", "sku": "SKU003-0087", "price": 870, "currency": "EUR", "expires": "2024-12-31", "vat": 0}
+{"region": "asia", "type": "premium", "sku": "SKU002-0088", "price": 3680, "currency": "JPY", "features": ["fast"]}
+{"region": "us", "type": "standard", "sku": "SKU001-0089", "price": 21.125, "currency": "USD"}
+{"region": "us", "type": "premium", "sku": "SKU002-0090", "price": 36.25, "currency": "USD", "features": ["fast", "support"]}
+{"region": "eu", "type": "standard", "sku": "SKU001-0091", "price": 20.375, "currency": "EUR", "vat": 19}
+{"region": "eu", "type": "premium", "sku": "SKU002-0092", "price": 33.5, "currency": "EUR", "vat": 19, "features": ["fast", "support"]}
+{"region": "asia", "type": "standard", "sku": "SKU001-0093", "price": 2030, "currency": "JPY"}
+{"region": "us", "type": "trial", "sku": "SKU003-0094", "price": 940, "currency": "USD", "expires": "2024-12-31"}
+{"region": "eu", "type": "trial", "sku": "SKU003-0095", "price": 950, "currency": "EUR", "expires": "2024-12-31", "vat": 0}
+{"region": "asia", "type": "premium", "sku": "SKU002-0096", "price": 3760, "currency": "JPY", "features": ["fast"]}
+{"region": "us", "type": "standard", "sku": "SKU001-0097", "price": 22.125, "currency": "USD"}
+{"region": "us", "type": "premium", "sku": "SKU002-0098", "price": 37.25, "currency": "USD", "features": ["fast", "support"]}
+{"region": "eu", "type": "standard", "sku": "SKU001-0099", "price": 21.375, "currency": "EUR", "vat": 19}
+{"region": "eu", "type": "premium", "sku": "SKU002-0100", "price": 34.5, "currency": "EUR", "vat": 19, "features": ["fast", "support"]}
+{"region": "asia", "type": "standard", "sku": "SKU001-0101", "price": 2110, "currency": "JPY"}
+{"region": "us", "type": "trial", "sku": "SKU003-0102", "price": 1020, "currency": "USD", "expires": "2024-12-31"}
+{"region": "eu", "type": "trial", "sku": "SKU003-0103", "price": 1030, "currency": "EUR", "expires": "2024-12-31", "vat": 0}
+{"region": "asia", "type": "premium", "sku": "SKU002-0104", "price": 3840, "currency": "JPY", "features": ["fast"]}
+{"region": "us", "type": "standard", "sku": "SKU001-0105", "price": 23.125, "currency": "USD"}
+{"region": "us", "type": "premium", "sku": "SKU002-0106", "price": 38.25, "currency": "USD", "features": ["fast", "support"]}
+{"region": "eu", "type": "standard", "sku": "SKU001-0107", "price": 22.375, "currency": "EUR", "vat": 19}
+{"region": "eu", "type": "premium", "sku": "SKU002-0108", "price": 35.5, "currency": "EUR", "vat": 19, "features": ["fast", "support"]}
+{"region": "asia", "type": "standard", "sku": "SKU001-0109", "price": 2190, "currency": "JPY"}
+{"region": "us", "type": "trial", "sku": "SKU003-0110", "price": 1100, "currency": "USD", "expires": "2024-12-31"}
+{"region": "eu", "type": "trial", "sku": "SKU003-0111", "price": 1110, "currency": "EUR", "expires": "2024-12-31", "vat": 0}
+{"region": "asia", "type": "premium", "sku": "SKU002-0112", "price": 3920, "currency": "JPY", "features": ["fast"]}
+{"region": "us", "type": "standard", "sku": "SKU001-0113", "price": 24.125, "currency": "USD"}
+{"region": "us", "type": "premium", "sku": "SKU002-0114", "price": 39.25, "currency": "USD", "features": ["fast", "support"]}
+{"region": "eu", "type": "standard", "sku": "SKU001-0115", "price": 23.375, "currency": "EUR", "vat": 19}
+{"region": "eu", "type": "premium", "sku": "SKU002-0116", "price": 36.5, "currency": "EUR", "vat": 19, "features": ["fast", "support"]}
+{"region": "asia", "type": "standard", "sku": "SKU001-0117", "price": 2270, "currency": "JPY"}
+{"region": "us", "type": "trial", "sku": "SKU003-0118", "price": 1180, "currency": "USD", "expires": "2024-12-31"}
+{"region": "eu", "type": "trial", "sku": "SKU003-0119", "price": 1190, "currency": "EUR", "expires": "2024-12-31", "vat": 0}
+{"region": "asia", "type": "premium", "sku": "SKU002-0120", "price": 4000, "currency": "JPY", "features": ["fast"]}
+{"region": "us", "type": "standard", "sku": "SKU001-0121", "price": 25.125, "currency": "USD"}
+{"region": "us", "type": "premium", "sku": "SKU002-0122", "price": 40.25, "currency": "USD", "features": ["fast", "support"]}
+{"region": "eu", "type": "standard", "sku": "SKU001-0123", "price": 24.375, "currency": "EUR", "vat": 19}
+{"region": "eu", "type": "premium", "sku": "SKU002-0124", "price": 37.5, "currency": "EUR", "vat": 19, "features": ["fast", "support"]}
+{"region": "asia", "type": "standard", "sku": "SKU001-0125", "price": 2350, "currency": "JPY"}
+{"region": "us", "type": "trial", "sku": "SKU003-0126", "price": 1260, "currency": "USD", "expires": "2024-12-31"}
+{"region": "eu", "type": "trial", "sku": "SKU003-0127", "price": 1270, "currency": "EUR", "expires": "2024-12-31", "vat": 0}
+{"region": "asia", "type": "premium", "sku": "SKU002-0128", "price": 4080, "currency": "JPY", "features": ["fast"]}
+{"region": "us", "type": "standard", "sku": "SKU001-0129", "price": 26.125, "currency": "USD"}
+{"region": "us", "type": "premium", "sku": "SKU002-0130", "price": 41.25, "currency": "USD", "features": ["fast", "support"]}
+{"region": "eu", "type": "standard", "sku": "SKU001-0131", "price": 25.375, "currency": "EUR", "vat": 19}
+{"region": "eu", "type": "premium", "sku": "SKU002-0132", "price": 38.5, "currency": "EUR", "vat": 19, "features": ["fast", "support"]}
+{"region": "asia", "type": "standard", "sku": "SKU001-0133", "price": 2430, "currency": "JPY"}
+{"region": "us", "type": "trial", "sku": "SKU003-0134", "price": 1340, "currency": "USD", "expires": "2024-12-31"}
+{"region": "eu", "type": "trial", "sku": "SKU003-0135", "price": 1350, "currency": "EUR", "expires": "2024-12-31", "vat": 0}
+{"region": "asia", "type": "premium", "sku": "SKU002-0136", "price": 4160, "currency": "JPY", "features": ["fast"]}
+{"region": "us", "type": "standard", "sku": "SKU001-0137", "price": 27.125, "currency": "USD"}
+{"region": "us", "type": "premium", "sku": "SKU002-0138", "price": 42.25, "currency": "USD", "features": ["fast", "support"]}
+{"region": "eu", "type": "standard", "sku": "SKU001-0139", "price": 26.375, "currency": "EUR", "vat": 19}
+{"region": "eu", "type": "premium", "sku": "SKU002-0140", "price": 39.5, "currency": "EUR", "vat": 19, "features": ["fast", "support"]}
+{"region": "asia", "type": "standard", "sku": "SKU001-0141", "price": 2510, "currency": "JPY"}
+{"region": "us", "type": "trial", "sku": "SKU003-0142", "price": 1420, "currency": "USD", "expires": "2024-12-31"}
+{"region": "eu", "type": "trial", "sku": "SKU003-0143", "price": 1430, "currency": "EUR", "expires": "2024-12-31", "vat": 0}
+{"region": "asia", "type": "premium", "sku": "SKU002-0144", "price": 4240, "currency": "JPY", "features": ["fast"]}
+{"region": "us", "type": "standard", "sku": "SKU001-0145", "price": 28.125, "currency": "USD"}
+{"region": "us", "type": "premium", "sku": "SKU002-0146", "price": 43.25, "currency": "USD", "features": ["fast", "support"]}
+{"region": "eu", "type": "standard", "sku": "SKU001-0147", "price": 27.375, "currency": "EUR", "vat": 19}
+{"region": "eu", "type": "premium", "sku": "SKU002-0148", "price": 40.5, "currency": "EUR", "vat": 19, "features": ["fast", "support"]}
+{"region": "asia", "type": "standard", "sku": "SKU001-0149", "price": 2590, "currency": "JPY"}
+{"region": "us", "type": "trial", "sku": "SKU003-0150", "price": 1500, "currency": "USD", "expires": "2024-12-31"}
+{"region": "eu", "type": "trial", "sku": "SKU003-0151", "price": 1510, "currency": "EUR", "expires": "2024-12-31", "vat": 0}
+{"region": "asia", "type": "premium", "sku": "SKU002-0152", "price": 4320, "currency": "JPY", "features": ["fast"]}
+{"region": "us", "type": "standard", "sku": "SKU001-0153", "price": 29.125, "currency": "USD"}
+{"region": "us", "type": "premium", "sku": "SKU002-0154", "price": 44.25, "currency": "USD", "features": ["fast", "support"]}
+{"region": "eu", "type": "standard", "sku": "SKU001-0155", "price": 28.375, "currency": "EUR", "vat": 19}
+{"region": "eu", "type": "premium", "sku": "SKU002-0156", "price": 41.5, "currency": "EUR", "vat": 19, "features": ["fast", "support"]}
+{"region": "asia", "type": "standard", "sku": "SKU001-0157", "price": 2670, "currency": "JPY"}
+{"region": "us", "type": "trial", "sku": "SKU003-0158", "price": 1580, "currency": "USD", "expires": "2024-12-31"}
+{"region": "eu", "type": "trial", "sku": "SKU003-0159", "price": 1590, "currency": "EUR", "expires": "2024-12-31", "vat": 0}
+{"region": "asia", "type": "premium", "sku": "SKU002-0160", "price": 4400, "currency": "JPY", "features": ["fast"]}
+{"region": "us", "type": "standard", "sku": "SKU001-0161", "price": 30.125, "currency": "USD"}
+{"region": "us", "type": "premium", "sku": "SKU002-0162", "price": 45.25, "currency": "USD", "features": ["fast", "support"]}
+{"region": "eu", "type": "standard", "sku": "SKU001-0163", "price": 29.375, "currency": "EUR", "vat": 19}
+{"region": "eu", "type": "premium", "sku": "SKU002-0164", "price": 42.5, "currency": "EUR", "vat": 19, "features": ["fast", "support"]}
+{"region": "asia", "type": "standard", "sku": "SKU001-0165", "price": 2750, "currency": "JPY"}
+{"region": "us", "type": "trial", "sku": "SKU003-0166", "price": 1660, "currency": "USD", "expires": "2024-12-31"}
+{"region": "eu", "type": "trial", "sku": "SKU003-0167", "price": 1670, "currency": "EUR", "expires": "2024-12-31", "vat": 0}
+{"region": "asia", "type": "premium", "sku": "SKU002-0168", "price": 4480, "currency": "JPY", "features": ["fast"]}
+{"region": "us", "type": "standard", "sku": "SKU001-0169", "price": 31.125, "currency": "USD"}
+{"region": "us", "type": "premium", "sku": "SKU002-0170", "price": 46.25, "currency": "USD", "features": ["fast", "support"]}
+{"region": "eu", "type": "standard", "sku": "SKU001-0171", "price": 30.375, "currency": "EUR", "vat": 19}
+{"region": "eu", "type": "premium", "sku": "SKU002-0172", "price": 43.5, "currency": "EUR", "vat": 19, "features": ["fast", "support"]}
+{"region": "asia", "type": "standard", "sku": "SKU001-0173", "price": 2830, "currency": "JPY"}
+{"region": "us", "type": "trial", "sku": "SKU003-0174", "price": 1740, "currency": "USD", "expires": "2024-12-31"}
+{"region": "eu", "type": "trial", "sku": "SKU003-0175", "price": 1750, "currency": "EUR", "expires": "2024-12-31", "vat": 0}
+{"region": "asia", "type": "premium", "sku": "SKU002-0176", "price": 4560, "currency": "JPY", "features": ["fast"]}
+{"region": "us", "type": "standard", "sku": "SKU001-0177", "price": 32.125, "currency": "USD"}
+{"region": "us", "type": "premium", "sku": "SKU002-0178", "price": 47.25, "currency": "USD", "features": ["fast", "support"]}
+{"region": "eu", "type": "standard", "sku": "SKU001-0179", "price": 31.375, "currency": "EUR", "vat": 19}
+{"region": "eu", "type": "premium", "sku": "SKU002-0180", "price": 44.5, "currency": "EUR", "vat": 19, "features": ["fast", "support"]}
+{"region": "asia", "type": "standard", "sku": "SKU001-0181", "price": 2910, "currency": "JPY"}
+{"region": "us", "type": "trial", "sku": "SKU003-0182", "price": 1820, "currency": "USD", "expires": "2024-12-31"}
+{"region": "eu", "type": "trial", "sku": "SKU003-0183", "price": 1830, "currency": "EUR", "expires": "2024-12-31", "vat": 0}
+{"region": "asia", "type": "premium", "sku": "SKU002-0184", "price": 4640, "currency": "JPY", "features": ["fast"]}
+{"region": "us", "type": "standard", "sku": "SKU001-0185", "price": 33.125, "currency": "USD"}
+{"region": "us", "type": "premium", "sku": "SKU002-0186", "price": 48.25, "currency": "USD", "features": ["fast", "support"]}
+{"region": "eu", "type": "standard", "sku": "SKU001-0187", "price": 32.375, "currency": "EUR", "vat": 19}
+{"region": "eu", "type": "premium", "sku": "SKU002-0188", "price": 45.5, "currency": "EUR", "vat": 19, "features": ["fast", "support"]}
+{"region": "asia", "type": "standard", "sku": "SKU001-0189", "price": 2990, "currency": "JPY"}
+{"region": "us", "type": "trial", "sku": "SKU003-0190", "price": 1900, "currency": "USD", "expires": "2024-12-31"}
+{"region": "eu", "type": "trial", "sku": "SKU003-0191", "price": 1910, "currency": "EUR", "expires": "2024-12-31", "vat": 0}
+{"region": "asia", "type": "premium", "sku": "SKU002-0192", "price": 4720, "currency": "JPY", "features": ["fast"]}
+{"region": "us", "type": "standard", "sku": "SKU001-0193", "price": 34.125, "currency": "USD"}
+{"region": "us", "type": "premium", "sku": "SKU002-0194", "price": 49.25, "currency": "USD", "features": ["fast", "support"]}
+{"region": "eu", "type": "standard", "sku": "SKU001-0195", "price": 33.375, "currency": "EUR", "vat": 19}
+{"region": "eu", "type": "premium", "sku": "SKU002-0196", "price": 46.5, "currency": "EUR", "vat": 19, "features": ["fast", "support"]}
+{"region": "asia", "type": "standard", "sku": "SKU001-0197", "price": 3070, "currency": "JPY"}
+{"region": "us", "type": "trial", "sku": "SKU003-0198", "price": 1980, "currency": "USD", "expires": "2024-12-31"}
+{"region": "eu", "type": "trial", "sku": "SKU003-0199", "price": 1990, "currency": "EUR", "expires": "2024-12-31", "vat": 0}
+{"region": "asia", "type": "premium", "sku": "SKU002-0200", "price": 4800, "currency": "JPY", "features": ["fast"]}

@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "active": {
+      "type": "boolean"
+    },
+    "discontinuedDate": {
+      "type": "date"
+    },
+    "lastSold": {
+      "type": "date"
+    },
+    "name": {
+      "type": "string"
+    },
+    "price": {
+      "type": "double"
+    },
+    "reason": {
+      "type": "string"
+    },
+    "replacedBy": {
+      "type": "string"
+    },
+    "stock": {
+      "type": "integer"
+    }
+  },
+  "required": [
+    "active",
+    "name"
+  ]
+}

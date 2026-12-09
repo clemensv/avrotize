@@ -1,0 +1,217 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "alternate": {
+      "type": [
+        {
+          "$ref": "#/definitions/Document_alternate"
+        },
+        "null"
+      ]
+    },
+    "argument": {
+      "type": [
+        {
+          "$ref": "#/definitions/Document_argument"
+        },
+        "null"
+      ]
+    },
+    "async": {
+      "type": "boolean"
+    },
+    "body": {
+      "type": [
+        {
+          "$ref": "#/definitions/Document_body"
+        },
+        {
+          "$ref": "#/definitions/Document_body_array"
+        }
+      ]
+    },
+    "consequent": {
+      "type": "object",
+      "name": "Document_consequent",
+      "properties": {
+        "type": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "type"
+      ]
+    },
+    "declarations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "name": "Document_declarations",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "init": {
+            "type": [
+              "integer",
+              "string"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "init"
+        ]
+      }
+    },
+    "generator": {
+      "type": "boolean"
+    },
+    "id": {
+      "type": "object",
+      "name": "Document_id",
+      "properties": {
+        "name": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "name"
+      ]
+    },
+    "kind": {
+      "type": "string",
+      "enum": [
+        "const",
+        "let"
+      ]
+    },
+    "left": {
+      "type": "object",
+      "name": "Document_left",
+      "properties": {
+        "type": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "type"
+      ]
+    },
+    "nodeKind": {
+      "type": "string",
+      "enum": [
+        "BinaryExpression",
+        "FunctionDeclaration",
+        "IfStatement",
+        "Program",
+        "ReturnStatement",
+        "VariableDeclaration"
+      ]
+    },
+    "operator": {
+      "type": "string"
+    },
+    "params": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "name": "Document_params",
+        "properties": {
+          "name": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "name"
+        ]
+      }
+    },
+    "right": {
+      "type": "object",
+      "name": "Document_right",
+      "properties": {
+        "type": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "type"
+      ]
+    },
+    "sourceType": {
+      "type": "string"
+    },
+    "test": {
+      "type": "object",
+      "name": "Document_test",
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "BinaryExpression",
+            "Identifier"
+          ]
+        }
+      },
+      "required": [
+        "type"
+      ]
+    }
+  },
+  "required": [
+    "nodeKind"
+  ],
+  "definitions": {
+    "Document_alternate": {
+      "type": "object",
+      "name": "Document_alternate",
+      "properties": {
+        "type": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "type"
+      ]
+    },
+    "Document_argument": {
+      "type": "object",
+      "name": "Document_argument",
+      "properties": {
+        "type": {
+          "type": "string"
+        },
+        "value": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "type",
+        "value"
+      ]
+    },
+    "Document_body": {
+      "type": "object",
+      "name": "Document_body",
+      "properties": {
+        "type": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "type"
+      ]
+    },
+    "Document_body_array": {
+      "type": "array",
+      "items": {
+        "type": "integer"
+      },
+      "name": "Document_body_array"
+    }
+  }
+}

@@ -6,3 +6,195 @@
 {"jsonrpc": "2.0", "error": {"code": -32600, "message": "Invalid Request"}, "id": null}
 {"jsonrpc": "2.0", "error": {"code": -32601, "message": "Method not found", "data": {"method": "unknown"}}, "id": 99}
 {"jsonrpc": "2.0", "method": "notify", "params": {"event": "ping"}}
+{"jsonrpc": "2.0", "method": "getUser", "params": {"id": 91}, "id": 91}
+{"jsonrpc": "2.0", "method": "listUsers", "params": {"limit": 110}, "id": 102}
+{"jsonrpc": "2.0", "method": "createUser", "params": {"name": "Alice-0011", "email": "alice11@example.com"}, "id": 113}
+{"jsonrpc": "2.0", "result": {"id": 121, "name": "Alice-0012"}, "id": 121}
+{"jsonrpc": "2.0", "result": [{"id": 131}, {"id": 132}], "id": 132}
+{"jsonrpc": "2.0", "error": {"code": -32600, "message": "Invalid Request"}, "id": null}
+{"jsonrpc": "2.0", "error": {"code": -32601, "message": "Method not found", "data": {"method": "unknown"}}, "id": 249}
+{"jsonrpc": "2.0", "method": "notify", "params": {"event": "ping"}}
+{"jsonrpc": "2.0", "method": "getUser", "params": {"id": 171}, "id": 171}
+{"jsonrpc": "2.0", "method": "listUsers", "params": {"limit": 190}, "id": 182}
+{"jsonrpc": "2.0", "method": "createUser", "params": {"name": "Alice-0019", "email": "alice19@example.com"}, "id": 193}
+{"jsonrpc": "2.0", "result": {"id": 201, "name": "Alice-0020"}, "id": 201}
+{"jsonrpc": "2.0", "result": [{"id": 211}, {"id": 212}], "id": 212}
+{"jsonrpc": "2.0", "error": {"code": -32600, "message": "Invalid Request"}, "id": null}
+{"jsonrpc": "2.0", "error": {"code": -32601, "message": "Method not found", "data": {"method": "unknown"}}, "id": 329}
+{"jsonrpc": "2.0", "method": "notify", "params": {"event": "ping"}}
+{"jsonrpc": "2.0", "method": "getUser", "params": {"id": 251}, "id": 251}
+{"jsonrpc": "2.0", "method": "listUsers", "params": {"limit": 270}, "id": 262}
+{"jsonrpc": "2.0", "method": "createUser", "params": {"name": "Alice-0027", "email": "alice27@example.com"}, "id": 273}
+{"jsonrpc": "2.0", "result": {"id": 281, "name": "Alice-0028"}, "id": 281}
+{"jsonrpc": "2.0", "result": [{"id": 291}, {"id": 292}], "id": 292}
+{"jsonrpc": "2.0", "error": {"code": -32600, "message": "Invalid Request"}, "id": null}
+{"jsonrpc": "2.0", "error": {"code": -32601, "message": "Method not found", "data": {"method": "unknown"}}, "id": 409}
+{"jsonrpc": "2.0", "method": "notify", "params": {"event": "ping"}}
+{"jsonrpc": "2.0", "method": "getUser", "params": {"id": 331}, "id": 331}
+{"jsonrpc": "2.0", "method": "listUsers", "params": {"limit": 350}, "id": 342}
+{"jsonrpc": "2.0", "method": "createUser", "params": {"name": "Alice-0035", "email": "alice35@example.com"}, "id": 353}
+{"jsonrpc": "2.0", "result": {"id": 361, "name": "Alice-0036"}, "id": 361}
+{"jsonrpc": "2.0", "result": [{"id": 371}, {"id": 372}], "id": 372}
+{"jsonrpc": "2.0", "error": {"code": -32600, "message": "Invalid Request"}, "id": null}
+{"jsonrpc": "2.0", "error": {"code": -32601, "message": "Method not found", "data": {"method": "unknown"}}, "id": 489}
+{"jsonrpc": "2.0", "method": "notify", "params": {"event": "ping"}}
+{"jsonrpc": "2.0", "method": "getUser", "params": {"id": 411}, "id": 411}
+{"jsonrpc": "2.0", "method": "listUsers", "params": {"limit": 430}, "id": 422}
+{"jsonrpc": "2.0", "method": "createUser", "params": {"name": "Alice-0043", "email": "alice43@example.com"}, "id": 433}
+{"jsonrpc": "2.0", "result": {"id": 441, "name": "Alice-0044"}, "id": 441}
+{"jsonrpc": "2.0", "result": [{"id": 451}, {"id": 452}], "id": 452}
+{"jsonrpc": "2.0", "error": {"code": -32600, "message": "Invalid Request"}, "id": null}
+{"jsonrpc": "2.0", "error": {"code": -32601, "message": "Method not found", "data": {"method": "unknown"}}, "id": 569}
+{"jsonrpc": "2.0", "method": "notify", "params": {"event": "ping"}}
+{"jsonrpc": "2.0", "method": "getUser", "params": {"id": 491}, "id": 491}
+{"jsonrpc": "2.0", "method": "listUsers", "params": {"limit": 510}, "id": 502}
+{"jsonrpc": "2.0", "method": "createUser", "params": {"name": "Alice-0051", "email": "alice51@example.com"}, "id": 513}
+{"jsonrpc": "2.0", "result": {"id": 521, "name": "Alice-0052"}, "id": 521}
+{"jsonrpc": "2.0", "result": [{"id": 531}, {"id": 532}], "id": 532}
+{"jsonrpc": "2.0", "error": {"code": -32600, "message": "Invalid Request"}, "id": null}
+{"jsonrpc": "2.0", "error": {"code": -32601, "message": "Method not found", "data": {"method": "unknown"}}, "id": 649}
+{"jsonrpc": "2.0", "method": "notify", "params": {"event": "ping"}}
+{"jsonrpc": "2.0", "method": "getUser", "params": {"id": 571}, "id": 571}
+{"jsonrpc": "2.0", "method": "listUsers", "params": {"limit": 590}, "id": 582}
+{"jsonrpc": "2.0", "method": "createUser", "params": {"name": "Alice-0059", "email": "alice59@example.com"}, "id": 593}
+{"jsonrpc": "2.0", "result": {"id": 601, "name": "Alice-0060"}, "id": 601}
+{"jsonrpc": "2.0", "result": [{"id": 611}, {"id": 612}], "id": 612}
+{"jsonrpc": "2.0", "error": {"code": -32600, "message": "Invalid Request"}, "id": null}
+{"jsonrpc": "2.0", "error": {"code": -32601, "message": "Method not found", "data": {"method": "unknown"}}, "id": 729}
+{"jsonrpc": "2.0", "method": "notify", "params": {"event": "ping"}}
+{"jsonrpc": "2.0", "method": "getUser", "params": {"id": 651}, "id": 651}
+{"jsonrpc": "2.0", "method": "listUsers", "params": {"limit": 670}, "id": 662}
+{"jsonrpc": "2.0", "method": "createUser", "params": {"name": "Alice-0067", "email": "alice67@example.com"}, "id": 673}
+{"jsonrpc": "2.0", "result": {"id": 681, "name": "Alice-0068"}, "id": 681}
+{"jsonrpc": "2.0", "result": [{"id": 691}, {"id": 692}], "id": 692}
+{"jsonrpc": "2.0", "error": {"code": -32600, "message": "Invalid Request"}, "id": null}
+{"jsonrpc": "2.0", "error": {"code": -32601, "message": "Method not found", "data": {"method": "unknown"}}, "id": 809}
+{"jsonrpc": "2.0", "method": "notify", "params": {"event": "ping"}}
+{"jsonrpc": "2.0", "method": "getUser", "params": {"id": 731}, "id": 731}
+{"jsonrpc": "2.0", "method": "listUsers", "params": {"limit": 750}, "id": 742}
+{"jsonrpc": "2.0", "method": "createUser", "params": {"name": "Alice-0075", "email": "alice75@example.com"}, "id": 753}
+{"jsonrpc": "2.0", "result": {"id": 761, "name": "Alice-0076"}, "id": 761}
+{"jsonrpc": "2.0", "result": [{"id": 771}, {"id": 772}], "id": 772}
+{"jsonrpc": "2.0", "error": {"code": -32600, "message": "Invalid Request"}, "id": null}
+{"jsonrpc": "2.0", "error": {"code": -32601, "message": "Method not found", "data": {"method": "unknown"}}, "id": 889}
+{"jsonrpc": "2.0", "method": "notify", "params": {"event": "ping"}}
+{"jsonrpc": "2.0", "method": "getUser", "params": {"id": 811}, "id": 811}
+{"jsonrpc": "2.0", "method": "listUsers", "params": {"limit": 830}, "id": 822}
+{"jsonrpc": "2.0", "method": "createUser", "params": {"name": "Alice-0083", "email": "alice83@example.com"}, "id": 833}
+{"jsonrpc": "2.0", "result": {"id": 841, "name": "Alice-0084"}, "id": 841}
+{"jsonrpc": "2.0", "result": [{"id": 851}, {"id": 852}], "id": 852}
+{"jsonrpc": "2.0", "error": {"code": -32600, "message": "Invalid Request"}, "id": null}
+{"jsonrpc": "2.0", "error": {"code": -32601, "message": "Method not found", "data": {"method": "unknown"}}, "id": 969}
+{"jsonrpc": "2.0", "method": "notify", "params": {"event": "ping"}}
+{"jsonrpc": "2.0", "method": "getUser", "params": {"id": 891}, "id": 891}
+{"jsonrpc": "2.0", "method": "listUsers", "params": {"limit": 910}, "id": 902}
+{"jsonrpc": "2.0", "method": "createUser", "params": {"name": "Alice-0091", "email": "alice91@example.com"}, "id": 913}
+{"jsonrpc": "2.0", "result": {"id": 921, "name": "Alice-0092"}, "id": 921}
+{"jsonrpc": "2.0", "result": [{"id": 931}, {"id": 932}], "id": 932}
+{"jsonrpc": "2.0", "error": {"code": -32600, "message": "Invalid Request"}, "id": null}
+{"jsonrpc": "2.0", "error": {"code": -32601, "message": "Method not found", "data": {"method": "unknown"}}, "id": 1049}
+{"jsonrpc": "2.0", "method": "notify", "params": {"event": "ping"}}
+{"jsonrpc": "2.0", "method": "getUser", "params": {"id": 971}, "id": 971}
+{"jsonrpc": "2.0", "method": "listUsers", "params": {"limit": 990}, "id": 982}
+{"jsonrpc": "2.0", "method": "createUser", "params": {"name": "Alice-0099", "email": "alice99@example.com"}, "id": 993}
+{"jsonrpc": "2.0", "result": {"id": 1001, "name": "Alice-0100"}, "id": 1001}
+{"jsonrpc": "2.0", "result": [{"id": 1011}, {"id": 1012}], "id": 1012}
+{"jsonrpc": "2.0", "error": {"code": -32600, "message": "Invalid Request"}, "id": null}
+{"jsonrpc": "2.0", "error": {"code": -32601, "message": "Method not found", "data": {"method": "unknown"}}, "id": 1129}
+{"jsonrpc": "2.0", "method": "notify", "params": {"event": "ping"}}
+{"jsonrpc": "2.0", "method": "getUser", "params": {"id": 1051}, "id": 1051}
+{"jsonrpc": "2.0", "method": "listUsers", "params": {"limit": 1070}, "id": 1062}
+{"jsonrpc": "2.0", "method": "createUser", "params": {"name": "Alice-0107", "email": "alice107@example.com"}, "id": 1073}
+{"jsonrpc": "2.0", "result": {"id": 1081, "name": "Alice-0108"}, "id": 1081}
+{"jsonrpc": "2.0", "result": [{"id": 1091}, {"id": 1092}], "id": 1092}
+{"jsonrpc": "2.0", "error": {"code": -32600, "message": "Invalid Request"}, "id": null}
+{"jsonrpc": "2.0", "error": {"code": -32601, "message": "Method not found", "data": {"method": "unknown"}}, "id": 1209}
+{"jsonrpc": "2.0", "method": "notify", "params": {"event": "ping"}}
+{"jsonrpc": "2.0", "method": "getUser", "params": {"id": 1131}, "id": 1131}
+{"jsonrpc": "2.0", "method": "listUsers", "params": {"limit": 1150}, "id": 1142}
+{"jsonrpc": "2.0", "method": "createUser", "params": {"name": "Alice-0115", "email": "alice115@example.com"}, "id": 1153}
+{"jsonrpc": "2.0", "result": {"id": 1161, "name": "Alice-0116"}, "id": 1161}
+{"jsonrpc": "2.0", "result": [{"id": 1171}, {"id": 1172}], "id": 1172}
+{"jsonrpc": "2.0", "error": {"code": -32600, "message": "Invalid Request"}, "id": null}
+{"jsonrpc": "2.0", "error": {"code": -32601, "message": "Method not found", "data": {"method": "unknown"}}, "id": 1289}
+{"jsonrpc": "2.0", "method": "notify", "params": {"event": "ping"}}
+{"jsonrpc": "2.0", "method": "getUser", "params": {"id": 1211}, "id": 1211}
+{"jsonrpc": "2.0", "method": "listUsers", "params": {"limit": 1230}, "id": 1222}
+{"jsonrpc": "2.0", "method": "createUser", "params": {"name": "Alice-0123", "email": "alice123@example.com"}, "id": 1233}
+{"jsonrpc": "2.0", "result": {"id": 1241, "name": "Alice-0124"}, "id": 1241}
+{"jsonrpc": "2.0", "result": [{"id": 1251}, {"id": 1252}], "id": 1252}
+{"jsonrpc": "2.0", "error": {"code": -32600, "message": "Invalid Request"}, "id": null}
+{"jsonrpc": "2.0", "error": {"code": -32601, "message": "Method not found", "data": {"method": "unknown"}}, "id": 1369}
+{"jsonrpc": "2.0", "method": "notify", "params": {"event": "ping"}}
+{"jsonrpc": "2.0", "method": "getUser", "params": {"id": 1291}, "id": 1291}
+{"jsonrpc": "2.0", "method": "listUsers", "params": {"limit": 1310}, "id": 1302}
+{"jsonrpc": "2.0", "method": "createUser", "params": {"name": "Alice-0131", "email": "alice131@example.com"}, "id": 1313}
+{"jsonrpc": "2.0", "result": {"id": 1321, "name": "Alice-0132"}, "id": 1321}
+{"jsonrpc": "2.0", "result": [{"id": 1331}, {"id": 1332}], "id": 1332}
+{"jsonrpc": "2.0", "error": {"code": -32600, "message": "Invalid Request"}, "id": null}
+{"jsonrpc": "2.0", "error": {"code": -32601, "message": "Method not found", "data": {"method": "unknown"}}, "id": 1449}
+{"jsonrpc": "2.0", "method": "notify", "params": {"event": "ping"}}
+{"jsonrpc": "2.0", "method": "getUser", "params": {"id": 1371}, "id": 1371}
+{"jsonrpc": "2.0", "method": "listUsers", "params": {"limit": 1390}, "id": 1382}
+{"jsonrpc": "2.0", "method": "createUser", "params": {"name": "Alice-0139", "email": "alice139@example.com"}, "id": 1393}
+{"jsonrpc": "2.0", "result": {"id": 1401, "name": "Alice-0140"}, "id": 1401}
+{"jsonrpc": "2.0", "result": [{"id": 1411}, {"id": 1412}], "id": 1412}
+{"jsonrpc": "2.0", "error": {"code": -32600, "message": "Invalid Request"}, "id": null}
+{"jsonrpc": "2.0", "error": {"code": -32601, "message": "Method not found", "data": {"method": "unknown"}}, "id": 1529}
+{"jsonrpc": "2.0", "method": "notify", "params": {"event": "ping"}}
+{"jsonrpc": "2.0", "method": "getUser", "params": {"id": 1451}, "id": 1451}
+{"jsonrpc": "2.0", "method": "listUsers", "params": {"limit": 1470}, "id": 1462}
+{"jsonrpc": "2.0", "method": "createUser", "params": {"name": "Alice-0147", "email": "alice147@example.com"}, "id": 1473}
+{"jsonrpc": "2.0", "result": {"id": 1481, "name": "Alice-0148"}, "id": 1481}
+{"jsonrpc": "2.0", "result": [{"id": 1491}, {"id": 1492}], "id": 1492}
+{"jsonrpc": "2.0", "error": {"code": -32600, "message": "Invalid Request"}, "id": null}
+{"jsonrpc": "2.0", "error": {"code": -32601, "message": "Method not found", "data": {"method": "unknown"}}, "id": 1609}
+{"jsonrpc": "2.0", "method": "notify", "params": {"event": "ping"}}
+{"jsonrpc": "2.0", "method": "getUser", "params": {"id": 1531}, "id": 1531}
+{"jsonrpc": "2.0", "method": "listUsers", "params": {"limit": 1550}, "id": 1542}
+{"jsonrpc": "2.0", "method": "createUser", "params": {"name": "Alice-0155", "email": "alice155@example.com"}, "id": 1553}
+{"jsonrpc": "2.0", "result": {"id": 1561, "name": "Alice-0156"}, "id": 1561}
+{"jsonrpc": "2.0", "result": [{"id": 1571}, {"id": 1572}], "id": 1572}
+{"jsonrpc": "2.0", "error": {"code": -32600, "message": "Invalid Request"}, "id": null}
+{"jsonrpc": "2.0", "error": {"code": -32601, "message": "Method not found", "data": {"method": "unknown"}}, "id": 1689}
+{"jsonrpc": "2.0", "method": "notify", "params": {"event": "ping"}}
+{"jsonrpc": "2.0", "method": "getUser", "params": {"id": 1611}, "id": 1611}
+{"jsonrpc": "2.0", "method": "listUsers", "params": {"limit": 1630}, "id": 1622}
+{"jsonrpc": "2.0", "method": "createUser", "params": {"name": "Alice-0163", "email": "alice163@example.com"}, "id": 1633}
+{"jsonrpc": "2.0", "result": {"id": 1641, "name": "Alice-0164"}, "id": 1641}
+{"jsonrpc": "2.0", "result": [{"id": 1651}, {"id": 1652}], "id": 1652}
+{"jsonrpc": "2.0", "error": {"code": -32600, "message": "Invalid Request"}, "id": null}
+{"jsonrpc": "2.0", "error": {"code": -32601, "message": "Method not found", "data": {"method": "unknown"}}, "id": 1769}
+{"jsonrpc": "2.0", "method": "notify", "params": {"event": "ping"}}
+{"jsonrpc": "2.0", "method": "getUser", "params": {"id": 1691}, "id": 1691}
+{"jsonrpc": "2.0", "method": "listUsers", "params": {"limit": 1710}, "id": 1702}
+{"jsonrpc": "2.0", "method": "createUser", "params": {"name": "Alice-0171", "email": "alice171@example.com"}, "id": 1713}
+{"jsonrpc": "2.0", "result": {"id": 1721, "name": "Alice-0172"}, "id": 1721}
+{"jsonrpc": "2.0", "result": [{"id": 1731}, {"id": 1732}], "id": 1732}
+{"jsonrpc": "2.0", "error": {"code": -32600, "message": "Invalid Request"}, "id": null}
+{"jsonrpc": "2.0", "error": {"code": -32601, "message": "Method not found", "data": {"method": "unknown"}}, "id": 1849}
+{"jsonrpc": "2.0", "method": "notify", "params": {"event": "ping"}}
+{"jsonrpc": "2.0", "method": "getUser", "params": {"id": 1771}, "id": 1771}
+{"jsonrpc": "2.0", "method": "listUsers", "params": {"limit": 1790}, "id": 1782}
+{"jsonrpc": "2.0", "method": "createUser", "params": {"name": "Alice-0179", "email": "alice179@example.com"}, "id": 1793}
+{"jsonrpc": "2.0", "result": {"id": 1801, "name": "Alice-0180"}, "id": 1801}
+{"jsonrpc": "2.0", "result": [{"id": 1811}, {"id": 1812}], "id": 1812}
+{"jsonrpc": "2.0", "error": {"code": -32600, "message": "Invalid Request"}, "id": null}
+{"jsonrpc": "2.0", "error": {"code": -32601, "message": "Method not found", "data": {"method": "unknown"}}, "id": 1929}
+{"jsonrpc": "2.0", "method": "notify", "params": {"event": "ping"}}
+{"jsonrpc": "2.0", "method": "getUser", "params": {"id": 1851}, "id": 1851}
+{"jsonrpc": "2.0", "method": "listUsers", "params": {"limit": 1870}, "id": 1862}
+{"jsonrpc": "2.0", "method": "createUser", "params": {"name": "Alice-0187", "email": "alice187@example.com"}, "id": 1873}
+{"jsonrpc": "2.0", "result": {"id": 1881, "name": "Alice-0188"}, "id": 1881}
+{"jsonrpc": "2.0", "result": [{"id": 1891}, {"id": 1892}], "id": 1892}
+{"jsonrpc": "2.0", "error": {"code": -32600, "message": "Invalid Request"}, "id": null}
+{"jsonrpc": "2.0", "error": {"code": -32601, "message": "Method not found", "data": {"method": "unknown"}}, "id": 2009}
+{"jsonrpc": "2.0", "method": "notify", "params": {"event": "ping"}}
+{"jsonrpc": "2.0", "method": "getUser", "params": {"id": 1931}, "id": 1931}
+{"jsonrpc": "2.0", "method": "listUsers", "params": {"limit": 1950}, "id": 1942}
+{"jsonrpc": "2.0", "method": "createUser", "params": {"name": "Alice-0195", "email": "alice195@example.com"}, "id": 1953}
+{"jsonrpc": "2.0", "result": {"id": 1961, "name": "Alice-0196"}, "id": 1961}
+{"jsonrpc": "2.0", "result": [{"id": 1971}, {"id": 1972}], "id": 1972}
+{"jsonrpc": "2.0", "error": {"code": -32600, "message": "Invalid Request"}, "id": null}
+{"jsonrpc": "2.0", "error": {"code": -32601, "message": "Method not found", "data": {"method": "unknown"}}, "id": 2089}
+{"jsonrpc": "2.0", "method": "notify", "params": {"event": "ping"}}

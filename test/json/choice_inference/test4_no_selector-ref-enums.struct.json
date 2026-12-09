@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "birthDate": {
+      "type": "date"
+    },
+    "companyName": {
+      "type": "string"
+    },
+    "employees": {
+      "type": "integer"
+    },
+    "firstName": {
+      "type": "string"
+    },
+    "founded": {
+      "type": "date"
+    },
+    "industry": {
+      "type": "string"
+    },
+    "lastName": {
+      "type": "string"
+    },
+    "ssn": {
+      "type": "string"
+    },
+    "taxId": {
+      "type": "string"
+    }
+  }
+}

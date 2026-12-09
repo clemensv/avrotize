@@ -1,0 +1,354 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "choice",
+  "$extends": "#/definitions/DocumentBase",
+  "selector": "kind",
+  "choices": {
+    "ConfigMap": {
+      "type": {
+        "$ref": "#/definitions/ConfigMap"
+      }
+    },
+    "Deployment": {
+      "type": {
+        "$ref": "#/definitions/Deployment"
+      }
+    },
+    "Ingress": {
+      "type": {
+        "$ref": "#/definitions/Ingress"
+      }
+    },
+    "Pod": {
+      "type": {
+        "$ref": "#/definitions/Pod"
+      }
+    },
+    "Secret": {
+      "type": {
+        "$ref": "#/definitions/Secret"
+      }
+    },
+    "Service": {
+      "type": {
+        "$ref": "#/definitions/Service"
+      }
+    }
+  },
+  "definitions": {
+    "DocumentBase": {
+      "abstract": true,
+      "type": "object",
+      "name": "DocumentBase",
+      "properties": {
+        "apiVersion": {
+          "type": "string"
+        },
+        "kind": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "apiVersion"
+      ]
+    },
+    "ConfigMap": {
+      "type": "object",
+      "name": "ConfigMap",
+      "properties": {
+        "data": {
+          "type": "object",
+          "name": "ConfigMap_data",
+          "properties": {
+            "key": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "key"
+          ]
+        },
+        "metadata": {
+          "type": "object",
+          "name": "ConfigMap_metadata",
+          "properties": {
+            "name": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "name"
+          ]
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "data",
+        "metadata"
+      ]
+    },
+    "Deployment": {
+      "type": "object",
+      "name": "Deployment",
+      "properties": {
+        "metadata": {
+          "type": "object",
+          "name": "Deployment_metadata",
+          "properties": {
+            "name": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "name"
+          ]
+        },
+        "spec": {
+          "type": "object",
+          "name": "Deployment_spec",
+          "properties": {
+            "replicas": {
+              "type": "integer"
+            },
+            "template": {
+              "type": "object",
+              "name": "Deployment_spec_template",
+              "properties": {
+                "spec": {
+                  "type": "object",
+                  "name": "Deployment_spec_template_spec",
+                  "properties": {
+                    "containers": {
+                      "type": "array",
+                      "items": {
+                        "type": "any"
+                      }
+                    }
+                  },
+                  "required": [
+                    "containers"
+                  ]
+                }
+              },
+              "required": [
+                "spec"
+              ]
+            }
+          },
+          "required": [
+            "replicas",
+            "template"
+          ]
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "metadata",
+        "spec"
+      ]
+    },
+    "Ingress": {
+      "type": "object",
+      "name": "Ingress",
+      "properties": {
+        "metadata": {
+          "type": "object",
+          "name": "Ingress_metadata",
+          "properties": {
+            "name": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "name"
+          ]
+        },
+        "spec": {
+          "type": "object",
+          "name": "Ingress_spec",
+          "properties": {
+            "rules": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "name": "Ingress_spec_rules",
+                "properties": {
+                  "host": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "host"
+                ]
+              }
+            }
+          },
+          "required": [
+            "rules"
+          ]
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "metadata",
+        "spec"
+      ]
+    },
+    "Pod": {
+      "type": "object",
+      "name": "Pod",
+      "properties": {
+        "metadata": {
+          "type": "object",
+          "name": "Pod_metadata",
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "namespace": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "name",
+            "namespace"
+          ]
+        },
+        "spec": {
+          "type": "object",
+          "name": "Pod_spec",
+          "properties": {
+            "containers": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "name": "Pod_spec_containers",
+                "properties": {
+                  "image": {
+                    "type": "string"
+                  },
+                  "name": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "image",
+                  "name"
+                ]
+              }
+            }
+          },
+          "required": [
+            "containers"
+          ]
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "metadata",
+        "spec"
+      ]
+    },
+    "Secret": {
+      "type": "object",
+      "name": "Secret",
+      "properties": {
+        "data": {
+          "type": "object",
+          "name": "Secret_data",
+          "properties": {
+            "password": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "password"
+          ]
+        },
+        "metadata": {
+          "type": "object",
+          "name": "Secret_metadata",
+          "properties": {
+            "name": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "name"
+          ]
+        },
+        "type": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "data",
+        "metadata",
+        "type"
+      ]
+    },
+    "Service": {
+      "type": "object",
+      "name": "Service",
+      "properties": {
+        "metadata": {
+          "type": "object",
+          "name": "Service_metadata",
+          "properties": {
+            "name": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "name"
+          ]
+        },
+        "spec": {
+          "type": "object",
+          "name": "Service_spec",
+          "properties": {
+            "ports": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "name": "Service_spec_ports",
+                "properties": {
+                  "port": {
+                    "type": "integer"
+                  }
+                },
+                "required": [
+                  "port"
+                ]
+              }
+            },
+            "selector": {
+              "type": "object",
+              "name": "Service_spec_selector",
+              "properties": {
+                "app": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "app"
+              ]
+            }
+          },
+          "required": [
+            "ports",
+            "selector"
+          ]
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "metadata",
+        "spec"
+      ]
+    }
+  }
+}

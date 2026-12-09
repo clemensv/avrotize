@@ -1,0 +1,120 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "choice",
+  "$extends": "#/definitions/DocumentBase",
+  "selector": "entityType",
+  "choices": {
+    "car": {
+      "type": {
+        "$ref": "#/definitions/car"
+      }
+    },
+    "motorcycle": {
+      "type": {
+        "$ref": "#/definitions/motorcycle"
+      }
+    },
+    "truck": {
+      "type": {
+        "$ref": "#/definitions/truck"
+      }
+    },
+    "vehicle": {
+      "type": {
+        "$ref": "#/definitions/vehicle"
+      }
+    }
+  },
+  "definitions": {
+    "DocumentBase": {
+      "abstract": true,
+      "type": "object",
+      "name": "DocumentBase",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "make": {
+          "type": "string"
+        },
+        "model": {
+          "type": "string"
+        },
+        "year": {
+          "type": "integer"
+        },
+        "entityType": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "make",
+        "model",
+        "year"
+      ]
+    },
+    "car": {
+      "type": "object",
+      "name": "car",
+      "properties": {
+        "bodyType": {
+          "type": "string"
+        },
+        "doors": {
+          "type": "integer"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "bodyType",
+        "doors"
+      ]
+    },
+    "motorcycle": {
+      "type": "object",
+      "name": "motorcycle",
+      "properties": {
+        "engineCC": {
+          "type": "integer"
+        },
+        "type": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "engineCC",
+        "type"
+      ]
+    },
+    "truck": {
+      "type": "object",
+      "name": "truck",
+      "properties": {
+        "bedLength": {
+          "type": "double"
+        },
+        "crewCab": {
+          "type": "boolean"
+        },
+        "towingCapacity": {
+          "type": "integer"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "bedLength",
+        "towingCapacity"
+      ]
+    },
+    "vehicle": {
+      "type": "object",
+      "name": "vehicle",
+      "properties": {},
+      "$extends": "#/definitions/DocumentBase"
+    }
+  }
+}

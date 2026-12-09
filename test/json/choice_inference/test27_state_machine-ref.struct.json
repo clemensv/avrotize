@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "cancelledAt": {
+      "type": "date"
+    },
+    "carrier": {
+      "type": "string"
+    },
+    "confirmedAt": {
+      "type": "date"
+    },
+    "createdAt": {
+      "type": "date"
+    },
+    "deliveredAt": {
+      "type": "date"
+    },
+    "estimatedDelivery": {
+      "type": "date"
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "name": "Document_items",
+        "properties": {
+          "qty": {
+            "type": "integer"
+          },
+          "sku": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "qty",
+          "sku"
+        ]
+      }
+    },
+    "orderId": {
+      "type": "integer"
+    },
+    "paymentId": {
+      "type": "string"
+    },
+    "paymentMethod": {
+      "type": "string"
+    },
+    "photo": {
+      "type": "string"
+    },
+    "priority": {
+      "type": "boolean"
+    },
+    "reason": {
+      "type": "string"
+    },
+    "refundAmount": {
+      "type": "double"
+    },
+    "shippedAt": {
+      "type": "date"
+    },
+    "signedBy": {
+      "type": "string"
+    },
+    "state": {
+      "type": "string"
+    },
+    "submittedAt": {
+      "type": "date"
+    },
+    "trackingNumber": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "orderId",
+    "state"
+  ]
+}

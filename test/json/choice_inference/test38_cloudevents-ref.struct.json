@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "data": {
+      "type": "object",
+      "name": "Document_data",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "orderId": {
+          "type": "integer"
+        },
+        "quantity": {
+          "type": "integer"
+        },
+        "sku": {
+          "type": "string"
+        },
+        "total": {
+          "type": "double"
+        },
+        "trackingNumber": {
+          "type": "string"
+        },
+        "userId": {
+          "type": "integer"
+        }
+      }
+    },
+    "datacontenttype": {
+      "type": "string"
+    },
+    "id": {
+      "type": "string"
+    },
+    "source": {
+      "type": "string"
+    },
+    "specversion": {
+      "type": "string"
+    },
+    "subject": {
+      "type": "string"
+    },
+    "time": {
+      "type": "datetime"
+    },
+    "type": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "data",
+    "id",
+    "source",
+    "specversion",
+    "type"
+  ]
+}

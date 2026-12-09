@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "payload": {
+      "type": "object",
+      "name": "Document_payload",
+      "properties": {
+        "codec": {
+          "type": "string"
+        },
+        "content": {
+          "type": "string"
+        },
+        "duration": {
+          "type": "integer"
+        },
+        "format": {
+          "type": "string"
+        },
+        "height": {
+          "type": "integer"
+        },
+        "type": {
+          "type": "string",
+          "enum": [
+            "audio",
+            "image",
+            "text",
+            "video"
+          ]
+        },
+        "url": {
+          "type": "string"
+        },
+        "width": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "type"
+      ]
+    },
+    "version": {
+      "type": "integer"
+    }
+  },
+  "required": [
+    "payload",
+    "version"
+  ]
+}

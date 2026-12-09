@@ -1,0 +1,182 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "choice",
+  "$extends": "#/definitions/DocumentBase",
+  "selector": "topic",
+  "choices": {
+    "metrics": {
+      "type": {
+        "$ref": "#/definitions/metrics"
+      }
+    },
+    "orders": {
+      "type": {
+        "$ref": "#/definitions/orders"
+      }
+    },
+    "users": {
+      "type": {
+        "$ref": "#/definitions/users"
+      }
+    }
+  },
+  "definitions": {
+    "DocumentBase": {
+      "abstract": true,
+      "type": "object",
+      "name": "DocumentBase",
+      "properties": {
+        "offset": {
+          "type": "integer"
+        },
+        "partition": {
+          "type": "integer"
+        },
+        "topic": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "offset",
+        "partition"
+      ]
+    },
+    "metrics": {
+      "type": "object",
+      "name": "metrics",
+      "properties": {
+        "headers": {
+          "type": "map",
+          "name": "metrics_headers",
+          "values": {
+            "type": "any"
+          }
+        },
+        "key": {
+          "type": "null"
+        },
+        "timestamp": {
+          "type": "integer"
+        },
+        "value": {
+          "type": "object",
+          "name": "metrics_value",
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "value": {
+              "type": "double"
+            }
+          },
+          "required": [
+            "name",
+            "value"
+          ]
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "headers",
+        "key",
+        "timestamp",
+        "value"
+      ]
+    },
+    "orders": {
+      "type": "object",
+      "name": "orders",
+      "properties": {
+        "headers": {
+          "type": "object",
+          "name": "orders_headers",
+          "properties": {
+            "contentType": {
+              "type": "string"
+            },
+            "traceId": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "contentType"
+          ]
+        },
+        "key": {
+          "type": "string"
+        },
+        "value": {
+          "type": "object",
+          "name": "orders_value",
+          "properties": {
+            "items": {
+              "type": "integer"
+            },
+            "orderId": {
+              "type": "integer"
+            },
+            "total": {
+              "type": "double"
+            }
+          },
+          "required": [
+            "items",
+            "orderId",
+            "total"
+          ]
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "headers",
+        "key",
+        "value"
+      ]
+    },
+    "users": {
+      "type": "object",
+      "name": "users",
+      "properties": {
+        "headers": {
+          "type": "object",
+          "name": "users_headers",
+          "properties": {
+            "contentType": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "contentType"
+          ]
+        },
+        "key": {
+          "type": "string"
+        },
+        "value": {
+          "type": "object",
+          "name": "users_value",
+          "properties": {
+            "id": {
+              "type": "integer"
+            },
+            "name": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "id",
+            "name"
+          ]
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "headers",
+        "key",
+        "value"
+      ]
+    }
+  }
+}

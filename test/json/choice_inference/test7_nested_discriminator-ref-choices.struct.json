@@ -1,0 +1,128 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "payload": {
+      "type": "choice",
+      "name": "Document_payload",
+      "$extends": "#/definitions/Document_payloadBase",
+      "selector": "type",
+      "choices": {
+        "audio": {
+          "type": {
+            "$ref": "#/definitions/audio"
+          }
+        },
+        "image": {
+          "type": {
+            "$ref": "#/definitions/image"
+          }
+        },
+        "text": {
+          "type": {
+            "$ref": "#/definitions/text"
+          }
+        },
+        "video": {
+          "type": {
+            "$ref": "#/definitions/video"
+          }
+        }
+      }
+    },
+    "version": {
+      "type": "integer"
+    }
+  },
+  "required": [
+    "payload",
+    "version"
+  ],
+  "definitions": {
+    "Document_payloadBase": {
+      "abstract": true,
+      "type": "object",
+      "name": "Document_payloadBase",
+      "properties": {
+        "type": {
+          "type": "string"
+        }
+      }
+    },
+    "audio": {
+      "type": "object",
+      "name": "audio",
+      "properties": {
+        "duration": {
+          "type": "integer"
+        },
+        "url": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/Document_payloadBase",
+      "required": [
+        "duration",
+        "url"
+      ]
+    },
+    "image": {
+      "type": "object",
+      "name": "image",
+      "properties": {
+        "height": {
+          "type": "integer"
+        },
+        "url": {
+          "type": "string"
+        },
+        "width": {
+          "type": "integer"
+        }
+      },
+      "$extends": "#/definitions/Document_payloadBase",
+      "required": [
+        "url"
+      ]
+    },
+    "text": {
+      "type": "object",
+      "name": "text",
+      "properties": {
+        "content": {
+          "type": "string"
+        },
+        "format": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/Document_payloadBase",
+      "required": [
+        "content"
+      ]
+    },
+    "video": {
+      "type": "object",
+      "name": "video",
+      "properties": {
+        "codec": {
+          "type": "string"
+        },
+        "duration": {
+          "type": "integer"
+        },
+        "url": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/Document_payloadBase",
+      "required": [
+        "codec",
+        "duration",
+        "url"
+      ]
+    }
+  }
+}

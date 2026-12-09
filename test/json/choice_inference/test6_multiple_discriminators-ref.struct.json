@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "body": {
+      "type": "object",
+      "name": "Document_body",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "name": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "name"
+      ]
+    },
+    "code": {
+      "type": "string"
+    },
+    "details": {
+      "type": "object",
+      "name": "Document_details",
+      "properties": {
+        "realm": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "realm"
+      ]
+    },
+    "error": {
+      "type": "string"
+    },
+    "headers": {
+      "type": "object",
+      "name": "Document_headers",
+      "properties": {
+        "accept": {
+          "type": "string"
+        },
+        "content_type": {
+          "type": "string",
+          "altnames": {
+            "json": "content-type"
+          }
+        }
+      }
+    },
+    "kind": {
+      "type": "string"
+    },
+    "message": {
+      "type": "string"
+    },
+    "method": {
+      "type": "string"
+    },
+    "retryable": {
+      "type": "boolean"
+    },
+    "status": {
+      "type": "integer"
+    },
+    "url": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "kind"
+  ]
+}

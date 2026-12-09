@@ -11,7 +11,22 @@ then detects fields whose values correlate strongly with cluster membership.
 
 from collections import defaultdict
 from dataclasses import dataclass, field
+import json
+import re
 from typing import Any, Dict, List, Optional, Set, Tuple
+
+
+@dataclass(frozen=True)
+class NativeDiscriminatorValue:
+    """Keep native scalar identity separate from equivalent string labels."""
+    kind: str
+    value: int | float | bool
+
+    def __str__(self) -> str:
+        return json.dumps(self.value)
+
+
+DiscriminatorValue = str | NativeDiscriminatorValue
 
 
 @dataclass
@@ -20,7 +35,7 @@ class DocumentInfo:
     index: int
     data: Dict[str, Any]
     field_signature: frozenset  # Set of top-level field names
-    field_values: Dict[str, str]  # String field values (potential discriminators)
+    field_values: Dict[str, DiscriminatorValue]
 
 
 @dataclass
@@ -45,9 +60,10 @@ class SchemaCluster:
 class DiscriminatorCandidate:
     """A potential discriminator field."""
     field_name: str
-    values: Set[str]
-    correlation: Dict[str, int]  # value -> cluster_id mapping
+    values: Set[DiscriminatorValue]
+    correlation: Dict[DiscriminatorValue, int]  # value -> cluster_id mapping
     correlation_score: float  # 0-1, how well values map to clusters
+    structural_cohesion: float = 0.0
 
 
 @dataclass 
@@ -55,7 +71,7 @@ class NestedDiscriminatorResult:
     """Result of nested discriminator analysis."""
     field_path: str  # e.g., "payload.type" or "data.kind"
     discriminator_field: str  # The actual discriminator within the nested object
-    values: Set[str]  # The discriminator values
+    values: Set[DiscriminatorValue]
     nested_clusters: List[SchemaCluster]
 
 
@@ -64,7 +80,7 @@ class ChoiceInferenceResult:
     """Result of choice type inference."""
     is_choice: bool  # True if this is a discriminated union
     discriminator_field: Optional[str]  # Top-level discriminator field name
-    discriminator_values: Set[str]  # The discriminator values
+    discriminator_values: Set[DiscriminatorValue]
     clusters: List[SchemaCluster]  # Schema clusters (variants)
     nested_discriminator: Optional[NestedDiscriminatorResult]  # For envelope patterns
     recommendation: str  # Human-readable description
@@ -84,14 +100,12 @@ def _extract_document_info(index: int, data: Dict[str, Any]) -> DocumentInfo:
     field_signature = frozenset(data.keys())
     
     # Extract potential discriminator values (string, number, boolean)
-    field_values = {}
+    field_values: Dict[str, DiscriminatorValue] = {}
     for key, value in data.items():
         if isinstance(value, str):
             field_values[key] = value
-        elif isinstance(value, (int, float)) and not isinstance(value, bool):
-            field_values[key] = str(value)
-        elif isinstance(value, bool):
-            field_values[key] = str(value).lower()
+        elif isinstance(value, (int, float, bool)):
+            field_values[key] = NativeDiscriminatorValue(type(value).__name__, value)
     
     return DocumentInfo(
         index=index,
@@ -176,6 +190,74 @@ def _cluster_by_similarity(
     return clusters
 
 
+def _nested_field_shapes(data: Dict[str, Any]) -> frozenset[Tuple[Tuple[str, ...], str]]:
+    """Describe nested fields without using payload values or array positions."""
+    shapes: Set[Tuple[Tuple[str, ...], str]] = set()
+
+    def visit(value: Any, path: Tuple[str, ...], depth: int) -> None:
+        if len(path) > 1:
+            kind = 'number' if isinstance(value, (int, float)) and not isinstance(value, bool) else type(value).__name__
+            shapes.add((path, kind))
+        if depth <= 0:
+            return
+        if isinstance(value, dict):
+            for key, child in value.items():
+                visit(child, path + (key,), depth - 1)
+        elif isinstance(value, list):
+            for child in value:
+                visit(child, path + ('[]',), depth - 1)
+
+    visit(data, (), 3)
+    return frozenset(shapes)
+
+
+def _nested_shapes_discriminate(groups: Dict[DiscriminatorValue, List[DocumentInfo]]) -> bool:
+    """Require supported, structural differences between every pair of groups."""
+    if any(len(documents) < 2 for documents in groups.values()):
+        return False
+    required_shapes = []
+    possible_shapes = []
+    for documents in groups.values():
+        signatures = [_nested_field_shapes(document.data) for document in documents]
+        required_shapes.append(frozenset.intersection(*signatures))
+        possible_shapes.append(frozenset.union(*signatures))
+        # A label grouping unrelated payload shapes is not a precise selector.
+        payload_fields = [
+            frozenset(path for path, _ in signature if len(path) == 2)
+            for signature in signatures
+        ]
+        if jaccard_similarity(
+            frozenset.intersection(*payload_fields), frozenset.union(*payload_fields),
+        ) < 0.5:
+            return False
+    for i, required in enumerate(required_shapes):
+        for j in range(i + 1, len(required_shapes)):
+            if not (required - possible_shapes[j] or required_shapes[j] - possible_shapes[i]):
+                return False
+    return len(groups) > 1
+
+
+def _field_shapes_discriminate(groups: Dict[DiscriminatorValue, List[DocumentInfo]]) -> float:
+    """Score supported required-versus-possible field differences."""
+    if len(groups) < 2 or any(len(documents) < 2 for documents in groups.values()):
+        return 0.0
+    required = []
+    possible = []
+    cohesion = []
+    for documents in groups.values():
+        signatures = [document.field_signature for document in documents]
+        required.append(frozenset.intersection(*signatures))
+        possible.append(frozenset.union(*signatures))
+        cohesion.append(jaccard_similarity(required[-1], possible[-1]))
+    if min(cohesion) < 0.5:
+        return 0.0
+    for i, fields in enumerate(required):
+        for j in range(i + 1, len(required)):
+            if not (fields - possible[j] or required[j] - possible[i]):
+                return 0.0
+    return sum(cohesion) / len(cohesion)
+
+
 def _detect_discriminators(
     documents: List[DocumentInfo],
     clusters: List[SchemaCluster],
@@ -188,7 +270,7 @@ def _detect_discriminators(
             doc_to_cluster[doc.index] = cluster.id
     
     field_presence: Dict[str, int] = defaultdict(int)
-    field_values_by_doc: Dict[str, Dict[int, str]] = defaultdict(dict)
+    field_values_by_doc: Dict[str, Dict[int, DiscriminatorValue]] = defaultdict(dict)
     
     for doc in documents:
         for field_name, value in doc.field_values.items():
@@ -200,7 +282,7 @@ def _detect_discriminators(
     num_clusters = len(clusters)
     
     for field_name, presence_count in field_presence.items():
-        if presence_count < total_docs * 0.8:
+        if presence_count != total_docs:
             continue
         
         values = set(field_values_by_doc[field_name].values())
@@ -214,24 +296,28 @@ def _detect_discriminators(
         if len(values) < 2:
             continue
         
-        # Discriminators must be identifier-like strings (type names, enum values, codes)
-        # Valid: "PlayerTracking", "ball_data", "goal-event", "1", "用户", "true"
-        # Invalid: "2024/2025", "2024-01-15T10:30:00Z", UUIDs
-        import re
-        def is_valid_discriminator(s: str) -> bool:
-            """Check if a string looks like a type name, identifier, or short code."""
-            if not s or not isinstance(s, str):
-                return False
-            # Accept word characters (Unicode letters, digits, underscore), hyphens, dots
-            # Reject slashes, colons, and other URI/date characters
-            return bool(re.match(r'^[\w][\w\-\.]*$', s, re.UNICODE))
-        
-        if not all(is_valid_discriminator(v) for v in values):
+        if any(
+            re.fullmatch(r'\d{4}-\d{2}-\d{2}(?:T.*)?', str(value))
+            or re.fullmatch(r'[0-9a-fA-F]{8}(?:-[0-9a-fA-F]{4}){3}-[0-9a-fA-F]{12}', str(value))
+            for value in values
+        ):
+            continue
+
+        value_to_docs: Dict[DiscriminatorValue, List[DocumentInfo]] = defaultdict(list)
+        for doc in documents:
+            value_to_docs[doc.field_values[field_name]].append(doc)
+        field_cohesion = _field_shapes_discriminate(value_to_docs)
+        if field_cohesion:
+            candidates.append(DiscriminatorCandidate(
+                field_name=field_name, values=values,
+                correlation={value: i for i, value in enumerate(value_to_docs)},
+                correlation_score=1.0, structural_cohesion=field_cohesion,
+            ))
             continue
         
         # Single cluster with multiple values - check if values create distinct groups
         if len(clusters) == 1:
-            value_to_docs: Dict[str, List[DocumentInfo]] = defaultdict(list)
+            value_to_docs: Dict[DiscriminatorValue, List[DocumentInfo]] = defaultdict(list)
             for doc in documents:
                 if field_name in doc.field_values:
                     value_to_docs[doc.field_values[field_name]].append(doc)
@@ -239,7 +325,7 @@ def _detect_discriminators(
             if len(value_to_docs) >= 2:
                 # Check 1: Does each value map to a consistent signature?
                 # A perfect discriminator has each value producing identical signatures
-                value_to_sigs: Dict[str, Set[tuple]] = {}
+                value_to_sigs: Dict[DiscriminatorValue, Set[tuple]] = {}
                 for val, val_docs in value_to_docs.items():
                     sigs = set(tuple(sorted(d.field_signature)) for d in val_docs)
                     value_to_sigs[val] = sigs
@@ -249,7 +335,7 @@ def _detect_discriminators(
                 consistency_ratio = consistent_values / len(value_to_sigs)
                 
                 # Check 2: Are signatures distinct across values?
-                all_primary_sigs = [list(sigs)[0] for sigs in value_to_sigs.values() if sigs]
+                all_primary_sigs = [min(sigs) for sigs in value_to_sigs.values() if sigs]
                 distinct_sigs = set(all_primary_sigs)
                 distinctness_ratio = len(distinct_sigs) / len(all_primary_sigs) if all_primary_sigs else 0
                 
@@ -258,11 +344,12 @@ def _detect_discriminators(
                 inter_sims = []
                 for i, v1 in enumerate(all_values):
                     for v2 in all_values[i+1:]:
-                        docs1 = value_to_docs[v1]
-                        docs2 = value_to_docs[v2]
-                        if docs1 and docs2:
-                            sim = jaccard_similarity(docs1[0].field_signature, docs2[0].field_signature)
-                            inter_sims.append(sim)
+                        signatures1 = {doc.field_signature for doc in value_to_docs[v1]}
+                        signatures2 = {doc.field_signature for doc in value_to_docs[v2]}
+                        inter_sims.append(max(
+                            jaccard_similarity(sig1, sig2)
+                            for sig1 in signatures1 for sig2 in signatures2
+                        ))
                 
                 avg_inter_sim = sum(inter_sims) / len(inter_sims) if inter_sims else 1.0
                 
@@ -270,17 +357,18 @@ def _detect_discriminators(
                 # If discriminator value matches a unique payload field name, it's legitimate
                 # e.g., _subtype: "play" -> has field "play" that only appears for this value
                 discriminator_field_matches = 0
-                unique_fields_per_value: Dict[str, Set[str]] = {}
+                unique_fields_per_value: Dict[DiscriminatorValue, Set[str]] = {}
                 for disc_val, val_docs in value_to_docs.items():
                     if not val_docs:
                         continue
                     # Get fields unique to this discriminator value
-                    this_sig = val_docs[0].field_signature
-                    other_sigs = [d.field_signature for v, docs in value_to_docs.items() 
-                                  if v != disc_val for d in docs[:1]]
+                    this_sig = frozenset.intersection(*(doc.field_signature for doc in val_docs))
+                    other_sigs = [
+                        frozenset.union(*(doc.field_signature for doc in docs))
+                        for value, docs in value_to_docs.items() if value != disc_val
+                    ]
                     if other_sigs:
-                        common_with_others = this_sig.intersection(*other_sigs)
-                        unique_fields = this_sig - common_with_others - {field_name}
+                        unique_fields = this_sig - frozenset.union(*other_sigs) - {field_name}
                         unique_fields_per_value[disc_val] = unique_fields
                         # Check if discriminator value matches any unique field (case-insensitive)
                         disc_val_lower = disc_val.lower() if isinstance(disc_val, str) else str(disc_val).lower()
@@ -312,7 +400,7 @@ def _detect_discriminators(
                         # Check for subset pattern (inheritance-like polymorphism)
                         # If one variant's signature is a subset of another, it's likely real
                         is_subset_pattern = False
-                        all_sigs = [list(sigs)[0] for v, sigs in value_to_sigs.items() if sigs and len(sigs) == 1]
+                        all_sigs = [min(sigs) for sigs in value_to_sigs.values() if len(sigs) == 1]
                         if len(all_sigs) >= 2:
                             for i, sig1 in enumerate(all_sigs):
                                 for sig2 in all_sigs[i+1:]:
@@ -336,13 +424,14 @@ def _detect_discriminators(
                 
                 if should_reject_sparse:
                     continue
-                
+
+                has_nested_pattern = _nested_shapes_discriminate(value_to_docs)
                 # Accept if: (a) low similarity, OR (b) high consistency + distinct signatures, 
                 # OR (c) envelope pattern detected
                 is_discriminator = (
                     avg_inter_sim < 0.7 or 
                     (consistency_ratio > 0.9 and distinctness_ratio > 0.9) or
-                    has_envelope_pattern
+                    has_envelope_pattern or has_nested_pattern
                 )
                 
                 if is_discriminator:
@@ -351,6 +440,8 @@ def _detect_discriminators(
                     score = max(1.0 - avg_inter_sim, distinctness_ratio)
                     if has_envelope_pattern:
                         score = max(score, 0.95)
+                    if has_nested_pattern:
+                        score = 1.0
                     correlation = {v: i for i, v in enumerate(all_values)}
                     candidates.append(DiscriminatorCandidate(
                         field_name=field_name,
@@ -361,7 +452,7 @@ def _detect_discriminators(
             continue
         
         # Multiple clusters - check correlation
-        value_to_clusters: Dict[str, Set[int]] = defaultdict(set)
+        value_to_clusters: Dict[DiscriminatorValue, Set[int]] = defaultdict(set)
         
         for doc_idx, value in field_values_by_doc[field_name].items():
             cluster_id = doc_to_cluster[doc_idx]
@@ -376,7 +467,7 @@ def _detect_discriminators(
         if correlation_score >= min_correlation:
             correlation = {}
             for value, cluster_ids in value_to_clusters.items():
-                correlation[value] = list(cluster_ids)[0]
+                correlation[value] = min(cluster_ids)
             
             candidates.append(DiscriminatorCandidate(
                 field_name=field_name,
@@ -385,7 +476,13 @@ def _detect_discriminators(
                 correlation_score=correlation_score
             ))
     
-    candidates.sort(key=lambda c: c.correlation_score, reverse=True)
+    candidates.sort(key=lambda candidate: (
+        -candidate.correlation_score,
+        -candidate.structural_cohesion,
+        not all(isinstance(doc.data[candidate.field_name], str) for doc in documents),
+        candidate.field_name.lstrip('_$@').lower() not in ('type', 'kind'),
+        candidate.field_name,
+    ))
     return candidates
 
 
@@ -394,11 +491,11 @@ def _recluster_by_discriminator(
     discriminator: DiscriminatorCandidate
 ) -> List[SchemaCluster]:
     """Re-cluster documents based on a detected discriminator field."""
-    clusters_by_value: Dict[str, SchemaCluster] = {}
+    clusters_by_value: Dict[DiscriminatorValue, SchemaCluster] = {}
     
     for doc in documents:
         value = doc.field_values.get(discriminator.field_name)
-        if value:
+        if value is not None:
             if value not in clusters_by_value:
                 clusters_by_value[value] = SchemaCluster(id=len(clusters_by_value))
             clusters_by_value[value].add_document(doc)
@@ -438,7 +535,7 @@ def _detect_nested_discriminator(
                         field_path=f"{field_name}.{best.field_name}",
                         discriminator_field=best.field_name,
                         values=best.values,
-                        nested_clusters=nested_clusters
+                        nested_clusters=_recluster_by_discriminator(nested_docs, best)
                     )
         
         if len(nested_clusters) == 1:
@@ -557,6 +654,7 @@ def infer_choice_type(
     # Multiple clusters with discriminator = discriminated union
     if discriminators:
         best = discriminators[0]
+        clusters = _recluster_by_discriminator(documents, best)
         return ChoiceInferenceResult(
             is_choice=True,
             discriminator_field=best.field_name,

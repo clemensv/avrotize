@@ -2,20 +2,26 @@
 
 These tests validate that json2s produces correct JSON Structure schemas
 that can validate the original input data using the json-structure SDK.
+JSONL fixtures contain at least 200 records, with repeated categories and
+varied payloads to exercise enum and choice inference at realistic sample sizes.
 """
 
+import copy
 import json
 import os
+import re
 import sys
 import tempfile
 import unittest
+from pathlib import Path
 
 current_script_path = os.path.abspath(__file__)
 project_root = os.path.dirname(os.path.dirname(current_script_path))
 sys.path.append(project_root)
 
 from avrotize.jsontoschema import convert_json_to_jstruct
-from avrotize.schema_inference import infer_jstruct_schema_from_json
+from avrotize.common import json_wire_name
+from avrotize.schema_inference import JsonStructureSchemaInferrer, infer_jstruct_schema_from_json
 
 # JSON Structure SDK for validation
 try:
@@ -70,7 +76,51 @@ def validate_schema(schema: dict) -> list:
             errors.append(f"{err.code}: {err.message} at {err.path}")
         else:
             errors.append(str(err))
-    
+
+    compounds = {'object', 'array', 'map', 'set', 'tuple', 'choice'}
+
+    def check_core(node: object) -> None:
+        if isinstance(node, dict):
+            node_type = node.get('type')
+            if 'enum' in node and (not isinstance(node_type, str) or node_type in compounds):
+                errors.append('enum must constrain a primitive type, not a union or compound')
+            if isinstance(node_type, list):
+                if any(isinstance(member, str) and member in compounds for member in node_type):
+                    errors.append('compound union members must be references')
+            if node_type == 'choice':
+                base_ref = node.get('$extends', '')
+                base_name = base_ref.rsplit('/', 1)[-1]
+                base = schema.get('definitions', {}).get(base_name, {})
+                selector = base.get('properties', {}).get(node.get('selector'), {})
+                if selector.get('type') != 'string':
+                    errors.append('inline choices must select a string property of an abstract base')
+            for reference_key in ('$ref', '$root', '$extends'):
+                reference = node.get(reference_key)
+                if isinstance(reference, str) and reference.startswith('#/'):
+                    target = schema
+                    for part in reference[2:].split('/'):
+                        if not isinstance(target, dict) or part not in target:
+                            errors.append(f'Unresolved {reference_key}: {reference}')
+                            break
+                        target = target[part]
+            for name in node.get('properties', {}):
+                if not re.fullmatch(r'[A-Za-z_][A-Za-z0-9_]*', name):
+                    errors.append(f'Invalid property identifier: {name}')
+            for key in ('properties', 'definitions', 'choices'):
+                for child in node.get(key, {}).values():
+                    check_core(child)
+            for key in ('items', 'values'):
+                if isinstance(node.get(key), dict):
+                    check_core(node[key])
+            if isinstance(node_type, (dict, list)):
+                check_core(node_type)
+        elif isinstance(node, list):
+            for child in node:
+                check_core(child)
+
+    check_core(schema)
+    if isinstance(schema.get('type'), list):
+        errors.append('Root unions must use $root')
     return errors
 
 
@@ -82,8 +132,20 @@ def validate_instances(schema: dict, instances: list) -> list:
     if not HAS_JSTRUCT_SDK:
         return []
     
+    class ConstraintPreservingValidator(InstanceValidator):
+        def validate_instance(self, instance, schema=None, path="#", meta=None):
+            if isinstance(schema, dict) and isinstance(schema.get('type'), dict):
+                reference = schema['type'].get('$ref')
+                resolved = self._resolve_ref(reference) if reference else None
+                if resolved is not None:
+                    # The SDK otherwise drops enum, items and values from type references.
+                    expanded = dict(resolved)
+                    expanded.update({key: value for key, value in schema.items() if key != 'type'})
+                    return self.validate_instance(instance, expanded, path, meta)
+            return super().validate_instance(instance, schema, path, meta)
+
     errors = []
-    instance_validator = InstanceValidator(schema, extended=True)
+    instance_validator = ConstraintPreservingValidator(schema_for_json_wire(schema), extended=True)
     
     for i, instance in enumerate(instances):
         validation_errors = instance_validator.validate(instance)
@@ -94,6 +156,46 @@ def validate_instances(schema: dict, instances: list) -> list:
                 errors.append(f"Instance {i}: {err}")
     
     return errors
+
+
+def schema_for_json_wire(schema: dict) -> dict:
+    """Project property aliases for the SDK, which validates canonical names."""
+    projected = copy.deepcopy(schema)
+
+    def property_names(node: dict) -> dict:
+        names = {}
+        parent = node.get('$extends')
+        if isinstance(parent, str):
+            target = schema
+            for segment in parent.removeprefix('#/').split('/'):
+                target = target[segment]
+            names.update(property_names(target))
+        names.update({
+            name: json_wire_name(name, prop)
+            for name, prop in node.get('properties', {}).items()
+        })
+        return names
+
+    def visit(node: dict) -> None:
+        if node.get('type') in ('object', 'choice'):
+            names = property_names(node)
+            if 'selector' in node:
+                node['selector'] = names.get(node['selector'], node['selector'])
+            if 'properties' in node:
+                node['properties'] = {
+                    names[name]: prop for name, prop in node['properties'].items()
+                }
+            if 'required' in node:
+                node['required'] = [names[name] for name in node['required']]
+        for key in ('properties', 'definitions', 'choices'):
+            for child in node.get(key, {}).values():
+                visit(child)
+        for key in ('items', 'values'):
+            if isinstance(node.get(key), dict):
+                visit(node[key])
+
+    visit(projected)
+    return projected
 
 
 def validate_schema_and_instances(schema: dict, instances: list) -> list:
@@ -113,9 +215,265 @@ def validate_schema_and_instances(schema: dict, instances: list) -> list:
     return validate_instances(schema, instances)
 
 
+class TestJson2sFixtures(unittest.TestCase):
+    """Guard JSONL sample sizes and compare inferred schemas with references."""
+
+    def _jsonl_fixtures(self) -> list[Path]:
+        test_dir = Path(__file__).parent
+        fixtures = sorted(
+            fixture
+            for directory in ('json', 'jsons')
+            for fixture in (test_dir / directory).rglob('*.jsonl')
+        )
+        self.assertTrue(fixtures, "No JSONL inference fixtures found")
+        return fixtures
+
+    def test_jsonl_fixture_sample_sizes(self):
+        for fixture in self._jsonl_fixtures():
+            with self.subTest(fixture=fixture.name):
+                lines = fixture.read_text(encoding='utf-8').splitlines()
+                self.assertGreaterEqual(len(lines), 200)
+                for line_number, line in enumerate(lines, start=1):
+                    self.assertTrue(line.strip(), f"Blank record at line {line_number}")
+                    json.loads(line)
+
+    def test_jsonl_schema_references(self):
+        """Lock full schemas for all combinations of enum and choice inference."""
+        self.maxDiff = None
+        with tempfile.TemporaryDirectory() as temp_dir:
+            output_path = Path(temp_dir) / 'schema.struct.json'
+            for fixture in self._jsonl_fixtures():
+                for infer_choices in (False, True):
+                    for infer_enums in (False, True):
+                        with self.subTest(
+                            fixture=fixture.name,
+                            infer_choices=infer_choices,
+                            infer_enums=infer_enums,
+                        ):
+                            suffix = '-ref'
+                            if infer_choices:
+                                suffix += '-choices'
+                            if infer_enums:
+                                suffix += '-enums'
+                            reference_path = fixture.with_name(
+                                f'{fixture.stem}{suffix}.struct.json',
+                            )
+                            self.assertTrue(
+                                reference_path.is_file(),
+                                f'Missing schema reference: {reference_path}',
+                            )
+                            convert_json_to_jstruct(
+                                input_files=[str(fixture)],
+                                jstruct_schema_file=str(output_path),
+                                infer_choices=infer_choices,
+                                infer_enums=infer_enums,
+                            )
+                            actual = json.loads(output_path.read_text(encoding='utf-8'))
+                            expected = json.loads(reference_path.read_text(encoding='utf-8'))
+                            self.assertEqual(
+                                actual, expected,
+                                f'Generated schema differs from {reference_path}',
+                            )
+
+    @unittest.skipUnless(HAS_JSTRUCT_SDK, "json-structure SDK not available")
+    def test_jsonl_schema_and_instance_validation(self):
+        for fixture in self._jsonl_fixtures():
+            values = load_json_values(str(fixture))
+            for infer_choices in (False, True):
+                for infer_enums in (False, True):
+                    with self.subTest(
+                        fixture=fixture.name,
+                        infer_choices=infer_choices,
+                        infer_enums=infer_enums,
+                    ):
+                        schema = JsonStructureSchemaInferrer(
+                            infer_choices=infer_choices, infer_enums=infer_enums,
+                        ).infer_from_json_values('Document', values)
+                        self.assertEqual(validate_schema_and_instances(schema, values), [])
+                        reversed_schema = JsonStructureSchemaInferrer(
+                            infer_choices=infer_choices, infer_enums=infer_enums,
+                        ).infer_from_json_values('Document', list(reversed(values)))
+                        self.assertEqual(schema, reversed_schema)
+
+
 @unittest.skipUnless(HAS_JSTRUCT_SDK, "json-structure SDK not available")
 class TestJson2sInference(unittest.TestCase):
     """Test json2s inference produces valid JSON Structure schemas."""
+
+    def test_mixed_types_and_nullable_presence(self):
+        values = [
+            {'value': value, 'always': None, 'items': [1, 'one', False, {'id': 1}, None]}
+            for value in (1, 1.5, 'one', False, {'id': 1}, [1], None)
+        ]
+        schema = JsonStructureSchemaInferrer().infer_from_json_values('Mixed', values)
+        self.assertEqual(validate_schema_and_instances(schema, values), [])
+        self.assertIn('value', schema['required'])
+        for invalid in (
+            {'items': [], 'always': None},
+            {'value': 1, 'items': []},
+            {'value': 1, 'always': None, 'items': [{}]},
+        ):
+            self.assertTrue(validate_instances(schema, [invalid]))
+
+        root_values = [1, 'one', False, {'id': 1}, [1], None]
+        schema = JsonStructureSchemaInferrer().infer_from_json_values('Root', root_values)
+        self.assertIn('$root', schema)
+        self.assertEqual(validate_schema_and_instances(schema, root_values), [])
+        self.assertTrue(validate_instances(schema, [{}]))
+
+    def test_empty_arrays_have_no_element_evidence(self):
+        inferrer = JsonStructureSchemaInferrer()
+        schema = inferrer.infer_from_json_values('Empty', [{'items': []}])
+        self.assertEqual(validate_schema_and_instances(
+            schema, [{'items': [{'name': 'nginx'}]}, {'items': [1, False]}],
+        ), [])
+        schema = inferrer.infer_from_json_values(
+            'Observed', [{'items': []}, {'items': [{'name': 'nginx'}]}],
+        )
+        self.assertTrue(validate_instances(schema, [{'items': [1]}]))
+        self.assertEqual(validate_schema_and_instances(
+            schema, [{'items': [{'name': 'redis'}]}],
+        ), [])
+
+    def test_temporal_and_nullable_enum_inference(self):
+        values = [
+            {
+                'day': ('2024-01-01', '2024-01-02')[i % 2],
+                'state': None if i % 3 == 0 else ('on', 'off')[i % 2],
+            }
+            for i in range(60)
+        ]
+        schema = JsonStructureSchemaInferrer(infer_enums=True).infer_from_json_values(
+            'Temporal', values,
+        )
+        self.assertEqual(schema['properties']['day']['type'], 'date')
+        self.assertEqual(set(schema['required']), {'day', 'state'})
+        self.assertEqual(validate_schema_and_instances(
+            schema, values + [{'day': '2025-02-01', 'state': None}],
+        ), [])
+        self.assertTrue(validate_instances(schema, [{'day': '2025-02-01', 'state': 'other'}]))
+
+        def check_enum(node):
+            if isinstance(node, dict):
+                if 'enum' in node:
+                    self.assertIsInstance(node['type'], str)
+                for child in node.values():
+                    check_enum(child)
+            elif isinstance(node, list):
+                for child in node:
+                    check_enum(child)
+
+        check_enum(schema)
+        mixed = [{'day': '2024-01-01'}] * 9 + [{'day': 'not a date'}]
+        schema = JsonStructureSchemaInferrer(infer_enums=True).infer_from_json_values('Mixed', mixed)
+        self.assertEqual(validate_schema_and_instances(schema, mixed), [])
+
+    def test_native_and_literal_discriminators(self):
+        labels = ((1, 2), (True, False), (1, '1'), ('', 'application/json'),
+                  (' leading ', 'value with spaces'))
+        for left, right in labels:
+            with self.subTest(left=left, right=right):
+                values = [
+                    {'kind': label, field: i}
+                    for i in range(10)
+                    for label, field in ((left, 'left'), (right, 'right'))
+                ]
+                schema = JsonStructureSchemaInferrer(infer_choices=True).infer_from_json_values(
+                    'Native', values,
+                )
+                self.assertEqual(validate_schema_and_instances(schema, values), [])
+                self.assertTrue(validate_instances(schema, [{'kind': left, 'right': 1}]))
+                self.assertTrue(validate_instances(schema, [{'kind': right, 'left': 1}]))
+                self.assertTrue(validate_instances(schema, [{'kind': 'other', 'left': 1}]))
+
+    def test_unicode_and_identifier_collisions(self):
+        values = load_json_values(get_test_json_path(
+            os.path.join('choice_inference', 'test30_unicode_discriminators.jsonl'),
+        ))
+        inferrer = JsonStructureSchemaInferrer(infer_choices=True)
+        schema = inferrer.infer_from_json_values('Unicode', values)
+        self.assertEqual(validate_schema_and_instances(schema, values), [])
+        self.assertEqual(len(schema['choices']), 3)
+        self.assertEqual(len({
+            choice['type']['$ref'] for choice in schema['choices'].values()
+        }), 3)
+        values = [{'a-b': 1, 'a_b': 'text', '__': True}]
+        schema = inferrer.infer_from_json_values('Names', values)
+        self.assertEqual(len(schema['properties']), 3)
+        self.assertEqual(validate_schema_and_instances(schema, values), [])
+        self.assertNotIn('definitions', schema)
+
+    def test_choice_envelopes_preserve_payload_constraints(self):
+        values = load_json_values(get_test_json_path(
+            os.path.join('choice_inference', 'test26_cqrs_command_query.jsonl'),
+        ))
+        schema = JsonStructureSchemaInferrer(infer_choices=True).infer_from_json_values(
+            'Message', values,
+        )
+        self.assertEqual(schema['selector'], 'messageType')
+        self.assertEqual(validate_schema_and_instances(schema, values), [])
+        self.assertTrue(validate_instances(schema, [{'messageType': 'command'}]))
+
+    def test_nested_choice_samples_validate(self):
+        values = load_json_values(str(Path(__file__).parent / 'jsons' / 'nested-choices.jsonl'))
+        for depth in (1, 2):
+            with self.subTest(depth=depth):
+                schema = JsonStructureSchemaInferrer(
+                    infer_choices=True, choice_depth=depth,
+                ).infer_from_json_values('Event', values)
+                self.assertEqual(validate_schema_and_instances(schema, values), [])
+
+    def test_reviewed_corpus_payload_requirements(self):
+        cases = (
+            ('test37_kafka_envelope.jsonl', 'topic', 'metrics', ('key',)),
+            ('test39_ast_nodes.jsonl', 'nodeKind', 'ReturnStatement', ('argument',)),
+            ('test41_database_change_events.jsonl', None, None, ('before', 'after')),
+            ('test49_graphql_errors.jsonl', None, None, ('data', 'errors')),
+            ('test50_mixed_primitives.jsonl', None, None, ('value',)),
+            ('test34_high_overlap_subtle_diff.jsonl', 'type', 'international', ('customsValue', 'hsCode')),
+        )
+        for fixture, discriminator, label, fields in cases:
+            values = load_json_values(get_test_json_path(os.path.join('choice_inference', fixture)))
+            original = next(value for value in values if discriminator is None or value[discriminator] == label)
+            for infer_enums in (False, True):
+                schema = JsonStructureSchemaInferrer(
+                    infer_choices=True, infer_enums=infer_enums,
+                ).infer_from_json_values('Document', values)
+                for field in fields:
+                    with self.subTest(fixture=fixture, field=field, infer_enums=infer_enums):
+                        invalid = copy.deepcopy(original)
+                        del invalid[field]
+                        self.assertTrue(validate_instances(schema, [invalid]))
+
+        values = load_json_values(get_test_json_path(
+            os.path.join('choice_inference', 'test4_no_selector.jsonl'),
+        ))
+        schema = JsonStructureSchemaInferrer(infer_choices=True).infer_from_json_values('Document', values)
+        self.assertTrue(validate_instances(schema, [{}]))
+
+    def test_reviewed_corpus_unobserved_dates_and_container_items(self):
+        for fixture, field in (
+            ('test4_no_selector.jsonl', 'birthDate'),
+            ('test18_boolean_discriminator.jsonl', 'lastSold'),
+            ('test27_state_machine.jsonl', 'createdAt'),
+        ):
+            values = load_json_values(get_test_json_path(os.path.join('choice_inference', fixture)))
+            updated = copy.deepcopy(next(value for value in values if field in value))
+            updated[field] = '2025-02-01'
+            for infer_choices in (False, True):
+                with self.subTest(fixture=fixture, infer_choices=infer_choices):
+                    schema = JsonStructureSchemaInferrer(
+                        infer_choices=infer_choices, infer_enums=True,
+                    ).infer_from_json_values('Document', values)
+                    self.assertEqual(validate_schema_and_instances(schema, [updated]), [])
+
+        values = load_json_values(get_test_json_path(
+            os.path.join('choice_inference', 'test48_kubernetes_resources.jsonl'),
+        ))
+        deployment = copy.deepcopy(next(value for value in values if value['kind'] == 'Deployment'))
+        deployment['spec']['template']['spec']['containers'].append({'name': 'nginx', 'image': 'nginx:latest'})
+        schema = JsonStructureSchemaInferrer(infer_choices=True).infer_from_json_values('Resource', values)
+        self.assertEqual(validate_schema_and_instances(schema, [deployment]), [])
 
     def test_primitives(self):
         """Test primitive type inference: string, integer, double, boolean, null."""
@@ -380,7 +738,7 @@ class TestJson2sInference(unittest.TestCase):
         path = get_test_json_path('jsonl_records.jsonl')
         values = load_json_values(path)
         
-        self.assertEqual(len(values), 3)  # 3 JSONL records
+        self.assertGreaterEqual(len(values), 200)
         
         schema = infer_jstruct_schema_from_json(values, type_name='JsonlRecord')
         
@@ -392,6 +750,148 @@ class TestJson2sInference(unittest.TestCase):
         # Validate with SDK
         errors = validate_schema_and_instances(schema, values)
         self.assertEqual(errors, [], f"Validation errors: {errors}")
+
+    def test_jsonl_enum_inference(self):
+        """Infer repeated categories, but not high-cardinality product identifiers."""
+        input_path = get_test_json_path(
+            os.path.join('choice_inference', 'test14_two_potential_discriminators.jsonl')
+        )
+        values = load_json_values(input_path)
+        expected_enums = {
+            'region': ['asia', 'eu', 'us'],
+            'type': ['premium', 'standard', 'trial'],
+            'currency': ['EUR', 'JPY', 'USD'],
+        }
+        self.assertGreater(len({value['sku'] for value in values}), 100)
+
+        with tempfile.TemporaryDirectory() as temp_dir:
+            output_path = os.path.join(temp_dir, 'product.jstruct.json')
+            for infer_enums in (False, True):
+                with self.subTest(infer_enums=infer_enums):
+                    convert_json_to_jstruct(
+                        input_files=[input_path],
+                        jstruct_schema_file=output_path,
+                        type_name='Product',
+                        infer_enums=infer_enums,
+                    )
+                    with open(output_path, encoding='utf-8') as file:
+                        schema = json.load(file)
+
+                    self.assertEqual(schema['type'], 'object')
+                    for field, expected_values in expected_enums.items():
+                        if infer_enums:
+                            self.assertEqual(schema['properties'][field]['enum'], expected_values)
+                        else:
+                            self.assertNotIn('enum', schema['properties'][field])
+                    self.assertNotIn('enum', schema['properties']['sku'])
+                    errors = validate_schema_and_instances(schema, values)
+                    self.assertEqual(errors, [], f"Validation errors: {errors}")
+
+    def test_jsonl_choice_and_enum_inference(self):
+        """Infer enums within choice variants without treating unique names as enums."""
+        input_path = get_test_json_path(
+            os.path.join('choice_inference', 'test1_clear_discriminator.jsonl')
+        )
+        values = load_json_values(input_path)
+        with tempfile.TemporaryDirectory() as temp_dir:
+            output_path = os.path.join(temp_dir, 'event.jstruct.json')
+            convert_json_to_jstruct(
+                input_files=[input_path],
+                jstruct_schema_file=output_path,
+                type_name='Event',
+                infer_choices=True,
+                infer_enums=True,
+            )
+            with open(output_path, encoding='utf-8') as file:
+                schema = json.load(file)
+
+        self.assertEqual(schema['type'], 'choice')
+        self.assertEqual(schema['selector'], 'event_type')
+        self.assertEqual(set(schema['choices']), {'user_signup', 'order_placed', 'metric'})
+        metric_ref = schema['choices']['metric']['type']['$ref'].split('/')[-1]
+        metric_properties = schema['definitions'][metric_ref]['properties']
+        self.assertEqual(metric_properties['unit']['enum'], ['MB', 'percent'])
+        self.assertNotIn('enum', metric_properties['name'])
+        errors = validate_schema_and_instances(schema, values)
+        self.assertEqual(errors, [], f"Validation errors: {errors}")
+
+    def test_cloudevents_choice_payloads(self):
+        """Preserve each event's required payload and reject mismatched payloads."""
+        input_path = get_test_json_path(
+            os.path.join('choice_inference', 'test38_cloudevents.jsonl')
+        )
+        values = load_json_values(input_path)
+        expected_payloads = {
+            'com.example.user.created': {'userId', 'name'},
+            'com.example.user.deleted': {'userId'},
+            'com.example.order.placed': {'orderId', 'total'},
+            'com.example.order.shipped': {'orderId', 'trackingNumber'},
+            'com.example.inventory.updated': {'sku', 'quantity'},
+        }
+        for infer_enums in (False, True):
+            for reverse in (False, True):
+                with self.subTest(infer_enums=infer_enums, reverse=reverse):
+                    samples = list(reversed(values)) if reverse else values
+                    schema = JsonStructureSchemaInferrer(
+                        infer_choices=True, infer_enums=infer_enums,
+                    ).infer_from_json_values('CloudEvent', samples)
+                    self.assertEqual(schema['type'], 'choice')
+                    self.assertEqual(schema['selector'], 'type')
+                    self.assertEqual(set(schema['choices']), set(expected_payloads))
+                    self.assertEqual(validate_schema_and_instances(schema, values), [])
+                    for event_type, required in expected_payloads.items():
+                        ref = schema['choices'][event_type]['type']['$ref'].split('/')[-1]
+                        payload = schema['definitions'][ref]['properties']['data']
+                        self.assertEqual(set(payload['required']), required)
+                        self.assertTrue(validate_instances(
+                            schema, [dict(values[0], type=event_type, data={})],
+                        ))
+                    mismatched = dict(
+                        values[0], data={'orderId': 100, 'total': 50.0},
+                    )
+                    self.assertTrue(validate_instances(schema, [mismatched]))
+
+    def test_choice_payload_optional_fields(self):
+        """Infer nested optional fields from all samples within each variant."""
+        values = [
+            {'type': 'user', 'data': {
+                'userId': 1, 'name': 'Alice', 'nickname': 'Al', 'profile': {'locale': 'en'},
+                'history': [1, 2],
+            }},
+            {'type': 'user', 'data': {
+                'userId': 2, 'name': 'Bob', 'profile': None, 'history': None,
+            }},
+            {'type': 'order', 'data': {'orderId': 10, 'items': [{'sku': 'A', 'qty': 2}]}},
+            {'type': 'order', 'data': {'orderId': 11, 'items': [{'sku': 'B'}]}},
+        ]
+        schema = JsonStructureSchemaInferrer(infer_choices=True).infer_from_json_values(
+            'Event', values,
+        )
+        self.assertEqual(schema['type'], 'choice')
+        self.assertEqual(validate_schema_and_instances(schema, values), [])
+        ref = schema['choices']['user']['type']['$ref'].split('/')[-1]
+        payload = schema['definitions'][ref]['properties']['data']
+        self.assertNotIn('nickname', payload.get('required', []))
+
+    def test_nested_shape_choice_corpus_roundtrip(self):
+        """Validate newly detected envelopes and inherited requiredness."""
+        fixtures = (
+            'test12_many_variants_few_samples.jsonl',
+            'test29_tree_nodes.jsonl',
+            'test37_kafka_envelope.jsonl',
+            'test48_kubernetes_resources.jsonl',
+        )
+        for filename in fixtures:
+            values = load_json_values(get_test_json_path(
+                os.path.join('choice_inference', filename),
+            ))
+            for infer_enums in (False, True):
+                with self.subTest(fixture=filename, infer_enums=infer_enums):
+                    schema = JsonStructureSchemaInferrer(
+                        infer_choices=True, infer_enums=infer_enums,
+                    ).infer_from_json_values('Event', values)
+                    self.assertEqual(schema['type'], 'choice')
+                    self.assertEqual(validate_schema_and_instances(schema, values), [])
 
     def test_single_object(self):
         """Test single object (not array) JSON input."""

@@ -945,13 +945,31 @@ Parameters:
 - `--type-name`: (optional) Name for the root type (default: "Document").
 - `--base-id`: (optional) Base URI for $id generation (default: "https://example.com/").
 - `--sample-size`: (optional) Maximum number of records to sample (0 = all, default: 0).
-- `--infer-choices`: (optional) Detect discriminated unions and emit as `choice` types with discriminator field defaults.
-- `--choice-depth`: (optional) Maximum nesting depth for choice inference (1 = root only, 2+ = nested objects, default: 1).
+- `--infer-choices`: (optional) Detect discriminated unions while preserving the original JSON layout and native discriminator values.
+- `--choice-depth`: (optional) Maximum number of nested choice levels (default: 1). The first choice can be inside an envelope; 2+ also allows choices inside its variants.
 - `--infer-enums`: (optional) Detect enum types from repeated string values with low cardinality.
 
 The inferrer also automatically detects:
-- **Datetime patterns**: ISO 8601 timestamps, dates, and times are typed as `datetime`, `date`, or `time`.
-- **Required vs optional fields**: Fields present in all records are marked required; sparse fields are optional.
+- **Datetime patterns**: Consistent ISO 8601 timestamps, dates, and times are typed as `datetime`, `date`, or `time` before enum detection. Mixed temporal and plain strings remain strings.
+- **Required vs optional fields**: Fields present in all records are required, even when some or all values are null. Missing fields are optional; observed nulls make a type nullable independently.
+- **Mixed types**: All samples contribute to property and array-element types. Incompatible types form untagged unions, with compound members in definitions and root unions selected by `$root`.
+- **Empty arrays**: Empty arrays provide no element-type evidence. If no elements are observed across any sample, the element type is `any`, not an invented string type.
+- **Wire names**: Sanitized property and definition names are collision-free. Property aliases preserve original JSON names; choice labels retain their literal spelling.
+
+With `--infer-choices`, an outer discriminator can select variants whose differences
+are inside a nested payload. For example, CloudEvents with a common envelope and
+distinct `data` shapes produce a choice selected by `type`. Payload schemas are
+inferred from all samples within each variant; only properties with matching
+schemas and requiredness are shared in the base type. This does not require
+increasing `--choice-depth`, which controls inference of additional nested choices.
+The same builder handles root and nested choices without adding wrapper keys.
+String discriminators use inline choices; numeric and boolean discriminators use
+untagged unions whose branches constrain the native discriminator with singleton
+enums. These discriminator constraints apply even without `--infer-enums`.
+MIME types, URLs, whitespace, and empty strings can be string choice labels.
+
+See [JSON Structure inference heuristics](specs/json2s-inference-heuristics.md)
+for the decision rules, thresholds, examples, and limitations.
 
 Example:
 

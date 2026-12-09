@@ -1,0 +1,84 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "address": {
+      "type": "choice",
+      "name": "Document_address",
+      "$extends": "#/definitions/Document_addressBase",
+      "selector": "city",
+      "choices": {
+        "LA": {
+          "type": {
+            "$ref": "#/definitions/LA"
+          }
+        },
+        "NYC": {
+          "type": {
+            "$ref": "#/definitions/NYC"
+          }
+        }
+      }
+    },
+    "age": {
+      "type": "integer"
+    },
+    "email": {
+      "type": "string"
+    },
+    "id": {
+      "type": "integer"
+    },
+    "name": {
+      "type": "string"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "verified": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "email",
+    "id",
+    "name"
+  ],
+  "definitions": {
+    "Document_addressBase": {
+      "abstract": true,
+      "type": "object",
+      "name": "Document_addressBase",
+      "properties": {
+        "city": {
+          "type": "string",
+          "enum": [
+            "LA",
+            "NYC"
+          ]
+        }
+      }
+    },
+    "LA": {
+      "type": "object",
+      "name": "LA",
+      "properties": {},
+      "$extends": "#/definitions/Document_addressBase"
+    },
+    "NYC": {
+      "type": "object",
+      "name": "NYC",
+      "properties": {
+        "zip": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/Document_addressBase",
+      "required": [
+        "zip"
+      ]
+    }
+  }
+}

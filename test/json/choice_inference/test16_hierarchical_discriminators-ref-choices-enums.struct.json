@@ -1,0 +1,196 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "choice",
+  "$extends": "#/definitions/DocumentBase",
+  "selector": "type",
+  "choices": {
+    "create": {
+      "type": {
+        "$ref": "#/definitions/create"
+      }
+    },
+    "delete": {
+      "type": {
+        "$ref": "#/definitions/delete"
+      }
+    },
+    "update": {
+      "type": {
+        "$ref": "#/definitions/update"
+      }
+    }
+  },
+  "definitions": {
+    "DocumentBase": {
+      "abstract": true,
+      "type": "object",
+      "name": "DocumentBase",
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "create",
+            "delete",
+            "update"
+          ]
+        }
+      }
+    },
+    "create": {
+      "type": "object",
+      "name": "create",
+      "properties": {
+        "data": {
+          "type": "object",
+          "name": "create_data",
+          "properties": {
+            "count": {
+              "type": "integer"
+            },
+            "email": {
+              "type": "string"
+            },
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "name": "create_data_items",
+                "properties": {
+                  "qty": {
+                    "type": "integer"
+                  },
+                  "sku": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "qty",
+                  "sku"
+                ]
+              }
+            },
+            "name": {
+              "type": "string"
+            },
+            "product": {
+              "type": "string"
+            }
+          }
+        },
+        "entity": {
+          "type": "string",
+          "enum": [
+            "order",
+            "user"
+          ]
+        },
+        "metadata": {
+          "type": "object",
+          "name": "create_metadata",
+          "properties": {
+            "source": {
+              "type": "string",
+              "enum": [
+                "api",
+                "web"
+              ]
+            }
+          },
+          "required": [
+            "source"
+          ]
+        },
+        "schema": {
+          "type": "string",
+          "enum": [
+            "v1",
+            "v2"
+          ]
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "data",
+        "entity",
+        "schema"
+      ]
+    },
+    "delete": {
+      "type": "object",
+      "name": "delete",
+      "properties": {
+        "entity": {
+          "type": "string"
+        },
+        "id": {
+          "type": "integer"
+        },
+        "schema": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "entity",
+        "id",
+        "schema"
+      ]
+    },
+    "update": {
+      "type": "object",
+      "name": "update",
+      "properties": {
+        "data": {
+          "type": "object",
+          "name": "update_data",
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "status": {
+              "type": "string"
+            }
+          }
+        },
+        "entity": {
+          "type": "string",
+          "enum": [
+            "order",
+            "user"
+          ]
+        },
+        "id": {
+          "type": "integer"
+        },
+        "metadata": {
+          "type": "object",
+          "name": "update_metadata",
+          "properties": {
+            "source": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "source"
+          ]
+        },
+        "schema": {
+          "type": "string",
+          "enum": [
+            "v1",
+            "v2"
+          ]
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "data",
+        "entity",
+        "id",
+        "schema"
+      ]
+    }
+  }
+}

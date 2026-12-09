@@ -1,0 +1,135 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "after": {
+      "type": [
+        {
+          "$ref": "#/definitions/Document_afterVariant1"
+        },
+        {
+          "$ref": "#/definitions/Document_afterVariant2"
+        },
+        "null"
+      ]
+    },
+    "before": {
+      "type": [
+        {
+          "$ref": "#/definitions/Document_beforeVariant1"
+        },
+        {
+          "$ref": "#/definitions/Document_beforeVariant2"
+        },
+        "null"
+      ]
+    },
+    "op": {
+      "type": "string",
+      "enum": [
+        "c",
+        "d",
+        "r",
+        "t",
+        "u"
+      ]
+    },
+    "source": {
+      "type": "object",
+      "name": "Document_source",
+      "properties": {
+        "connector": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "connector"
+      ]
+    },
+    "table": {
+      "type": "string",
+      "enum": [
+        "orders",
+        "users"
+      ]
+    },
+    "ts_ms": {
+      "type": "double"
+    }
+  },
+  "required": [
+    "after",
+    "before",
+    "op",
+    "table",
+    "ts_ms"
+  ],
+  "definitions": {
+    "Document_afterVariant1": {
+      "type": "object",
+      "name": "Document_afterVariant1",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "name": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "name"
+      ]
+    },
+    "Document_afterVariant2": {
+      "type": "object",
+      "name": "Document_afterVariant2",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "status": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "status"
+      ]
+    },
+    "Document_beforeVariant1": {
+      "type": "object",
+      "name": "Document_beforeVariant1",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "name": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "name"
+      ]
+    },
+    "Document_beforeVariant2": {
+      "type": "object",
+      "name": "Document_beforeVariant2",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "status": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "status"
+      ]
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "checksum": {
+      "type": "string"
+    },
+    "contentType": {
+      "type": "string"
+    },
+    "data": {
+      "type": "object",
+      "name": "Document_data",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          }
+        },
+        "key": {
+          "type": "string"
+        }
+      }
+    },
+    "duration": {
+      "type": "integer"
+    },
+    "encoding": {
+      "type": "string"
+    },
+    "exif": {
+      "type": "object",
+      "name": "Document_exif",
+      "properties": {
+        "camera": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "camera"
+      ]
+    },
+    "filename": {
+      "type": "string"
+    },
+    "height": {
+      "type": "integer"
+    },
+    "language": {
+      "type": "string"
+    },
+    "length": {
+      "type": "integer"
+    },
+    "schema": {
+      "type": "string"
+    },
+    "size": {
+      "type": "integer"
+    },
+    "text": {
+      "type": "string"
+    },
+    "url": {
+      "type": "string"
+    },
+    "width": {
+      "type": "integer"
+    }
+  },
+  "required": [
+    "contentType"
+  ]
+}

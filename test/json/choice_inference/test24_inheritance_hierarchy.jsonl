@@ -5,3 +5,196 @@
 {"entityType": "truck", "id": 5, "make": "Chevy", "model": "Silverado", "year": 2020, "bedLength": 5.8, "towingCapacity": 12000, "crewCab": true}
 {"entityType": "motorcycle", "id": 6, "make": "Harley", "model": "Sportster", "year": 2019, "engineCC": 1200, "type": "cruiser"}
 {"entityType": "motorcycle", "id": 7, "make": "Kawasaki", "model": "Ninja", "year": 2023, "engineCC": 650, "type": "sport"}
+{"entityType": "vehicle", "id": 81, "make": "Toyota", "model": "Camry", "year": 1998}
+{"entityType": "car", "id": 92, "make": "Honda", "model": "Civic", "year": 1999, "doors": 4, "bodyType": "sedan"}
+{"entityType": "car", "id": 103, "make": "Ford", "model": "Mustang", "year": 2000, "doors": 2, "bodyType": "coupe"}
+{"entityType": "truck", "id": 114, "make": "Ford", "model": "F-150", "year": 2001, "bedLength": 7.875, "towingCapacity": 13110}
+{"entityType": "truck", "id": 125, "make": "Chevy", "model": "Silverado", "year": 2002, "bedLength": 7.3, "towingCapacity": 12120, "crewCab": true}
+{"entityType": "motorcycle", "id": 136, "make": "Harley", "model": "Sportster", "year": 2003, "engineCC": 1330, "type": "cruiser"}
+{"entityType": "motorcycle", "id": 147, "make": "Kawasaki", "model": "Ninja", "year": 2004, "engineCC": 790, "type": "sport"}
+{"entityType": "vehicle", "id": 151, "make": "Toyota", "model": "Camry", "year": 2005}
+{"entityType": "car", "id": 162, "make": "Honda", "model": "Civic", "year": 2006, "doors": 4, "bodyType": "sedan"}
+{"entityType": "car", "id": 173, "make": "Ford", "model": "Mustang", "year": 2007, "doors": 2, "bodyType": "coupe"}
+{"entityType": "truck", "id": 184, "make": "Ford", "model": "F-150", "year": 2008, "bedLength": 8.75, "towingCapacity": 13180}
+{"entityType": "truck", "id": 195, "make": "Chevy", "model": "Silverado", "year": 2009, "bedLength": 8.175, "towingCapacity": 12190, "crewCab": true}
+{"entityType": "motorcycle", "id": 206, "make": "Harley", "model": "Sportster", "year": 2010, "engineCC": 1400, "type": "cruiser"}
+{"entityType": "motorcycle", "id": 217, "make": "Kawasaki", "model": "Ninja", "year": 2011, "engineCC": 860, "type": "sport"}
+{"entityType": "vehicle", "id": 221, "make": "Toyota", "model": "Camry", "year": 2012}
+{"entityType": "car", "id": 232, "make": "Honda", "model": "Civic", "year": 2013, "doors": 4, "bodyType": "sedan"}
+{"entityType": "car", "id": 243, "make": "Ford", "model": "Mustang", "year": 2014, "doors": 2, "bodyType": "coupe"}
+{"entityType": "truck", "id": 254, "make": "Ford", "model": "F-150", "year": 2015, "bedLength": 9.625, "towingCapacity": 13250}
+{"entityType": "truck", "id": 265, "make": "Chevy", "model": "Silverado", "year": 2016, "bedLength": 9.05, "towingCapacity": 12260, "crewCab": true}
+{"entityType": "motorcycle", "id": 276, "make": "Harley", "model": "Sportster", "year": 2017, "engineCC": 1470, "type": "cruiser"}
+{"entityType": "motorcycle", "id": 287, "make": "Kawasaki", "model": "Ninja", "year": 2018, "engineCC": 930, "type": "sport"}
+{"entityType": "vehicle", "id": 291, "make": "Toyota", "model": "Camry", "year": 2019}
+{"entityType": "car", "id": 302, "make": "Honda", "model": "Civic", "year": 2020, "doors": 4, "bodyType": "sedan"}
+{"entityType": "car", "id": 313, "make": "Ford", "model": "Mustang", "year": 2021, "doors": 2, "bodyType": "coupe"}
+{"entityType": "truck", "id": 324, "make": "Ford", "model": "F-150", "year": 2022, "bedLength": 10.5, "towingCapacity": 13320}
+{"entityType": "truck", "id": 335, "make": "Chevy", "model": "Silverado", "year": 2023, "bedLength": 9.925, "towingCapacity": 12330, "crewCab": true}
+{"entityType": "motorcycle", "id": 346, "make": "Harley", "model": "Sportster", "year": 2024, "engineCC": 1540, "type": "cruiser"}
+{"entityType": "motorcycle", "id": 357, "make": "Kawasaki", "model": "Ninja", "year": 2025, "engineCC": 1000, "type": "sport"}
+{"entityType": "vehicle", "id": 361, "make": "Toyota", "model": "Camry", "year": 1990}
+{"entityType": "car", "id": 372, "make": "Honda", "model": "Civic", "year": 1991, "doors": 4, "bodyType": "sedan"}
+{"entityType": "car", "id": 383, "make": "Ford", "model": "Mustang", "year": 1992, "doors": 2, "bodyType": "coupe"}
+{"entityType": "truck", "id": 394, "make": "Ford", "model": "F-150", "year": 1993, "bedLength": 11.375, "towingCapacity": 13390}
+{"entityType": "truck", "id": 405, "make": "Chevy", "model": "Silverado", "year": 1994, "bedLength": 10.8, "towingCapacity": 12400, "crewCab": true}
+{"entityType": "motorcycle", "id": 416, "make": "Harley", "model": "Sportster", "year": 1995, "engineCC": 1610, "type": "cruiser"}
+{"entityType": "motorcycle", "id": 427, "make": "Kawasaki", "model": "Ninja", "year": 1996, "engineCC": 1070, "type": "sport"}
+{"entityType": "vehicle", "id": 431, "make": "Toyota", "model": "Camry", "year": 1997}
+{"entityType": "car", "id": 442, "make": "Honda", "model": "Civic", "year": 1998, "doors": 4, "bodyType": "sedan"}
+{"entityType": "car", "id": 453, "make": "Ford", "model": "Mustang", "year": 1999, "doors": 2, "bodyType": "coupe"}
+{"entityType": "truck", "id": 464, "make": "Ford", "model": "F-150", "year": 2000, "bedLength": 12.25, "towingCapacity": 13460}
+{"entityType": "truck", "id": 475, "make": "Chevy", "model": "Silverado", "year": 2001, "bedLength": 11.675, "towingCapacity": 12470, "crewCab": true}
+{"entityType": "motorcycle", "id": 486, "make": "Harley", "model": "Sportster", "year": 2002, "engineCC": 1680, "type": "cruiser"}
+{"entityType": "motorcycle", "id": 497, "make": "Kawasaki", "model": "Ninja", "year": 2003, "engineCC": 1140, "type": "sport"}
+{"entityType": "vehicle", "id": 501, "make": "Toyota", "model": "Camry", "year": 2004}
+{"entityType": "car", "id": 512, "make": "Honda", "model": "Civic", "year": 2005, "doors": 4, "bodyType": "sedan"}
+{"entityType": "car", "id": 523, "make": "Ford", "model": "Mustang", "year": 2006, "doors": 2, "bodyType": "coupe"}
+{"entityType": "truck", "id": 534, "make": "Ford", "model": "F-150", "year": 2007, "bedLength": 13.125, "towingCapacity": 13530}
+{"entityType": "truck", "id": 545, "make": "Chevy", "model": "Silverado", "year": 2008, "bedLength": 12.55, "towingCapacity": 12540, "crewCab": true}
+{"entityType": "motorcycle", "id": 556, "make": "Harley", "model": "Sportster", "year": 2009, "engineCC": 1750, "type": "cruiser"}
+{"entityType": "motorcycle", "id": 567, "make": "Kawasaki", "model": "Ninja", "year": 2010, "engineCC": 1210, "type": "sport"}
+{"entityType": "vehicle", "id": 571, "make": "Toyota", "model": "Camry", "year": 2011}
+{"entityType": "car", "id": 582, "make": "Honda", "model": "Civic", "year": 2012, "doors": 4, "bodyType": "sedan"}
+{"entityType": "car", "id": 593, "make": "Ford", "model": "Mustang", "year": 2013, "doors": 2, "bodyType": "coupe"}
+{"entityType": "truck", "id": 604, "make": "Ford", "model": "F-150", "year": 2014, "bedLength": 14.0, "towingCapacity": 13600}
+{"entityType": "truck", "id": 615, "make": "Chevy", "model": "Silverado", "year": 2015, "bedLength": 13.425, "towingCapacity": 12610, "crewCab": true}
+{"entityType": "motorcycle", "id": 626, "make": "Harley", "model": "Sportster", "year": 2016, "engineCC": 1820, "type": "cruiser"}
+{"entityType": "motorcycle", "id": 637, "make": "Kawasaki", "model": "Ninja", "year": 2017, "engineCC": 1280, "type": "sport"}
+{"entityType": "vehicle", "id": 641, "make": "Toyota", "model": "Camry", "year": 2018}
+{"entityType": "car", "id": 652, "make": "Honda", "model": "Civic", "year": 2019, "doors": 4, "bodyType": "sedan"}
+{"entityType": "car", "id": 663, "make": "Ford", "model": "Mustang", "year": 2020, "doors": 2, "bodyType": "coupe"}
+{"entityType": "truck", "id": 674, "make": "Ford", "model": "F-150", "year": 2021, "bedLength": 14.875, "towingCapacity": 13670}
+{"entityType": "truck", "id": 685, "make": "Chevy", "model": "Silverado", "year": 2022, "bedLength": 14.3, "towingCapacity": 12680, "crewCab": true}
+{"entityType": "motorcycle", "id": 696, "make": "Harley", "model": "Sportster", "year": 2023, "engineCC": 1890, "type": "cruiser"}
+{"entityType": "motorcycle", "id": 707, "make": "Kawasaki", "model": "Ninja", "year": 2024, "engineCC": 1350, "type": "sport"}
+{"entityType": "vehicle", "id": 711, "make": "Toyota", "model": "Camry", "year": 2025}
+{"entityType": "car", "id": 722, "make": "Honda", "model": "Civic", "year": 1990, "doors": 4, "bodyType": "sedan"}
+{"entityType": "car", "id": 733, "make": "Ford", "model": "Mustang", "year": 1991, "doors": 2, "bodyType": "coupe"}
+{"entityType": "truck", "id": 744, "make": "Ford", "model": "F-150", "year": 1992, "bedLength": 15.75, "towingCapacity": 13740}
+{"entityType": "truck", "id": 755, "make": "Chevy", "model": "Silverado", "year": 1993, "bedLength": 15.175, "towingCapacity": 12750, "crewCab": true}
+{"entityType": "motorcycle", "id": 766, "make": "Harley", "model": "Sportster", "year": 1994, "engineCC": 1960, "type": "cruiser"}
+{"entityType": "motorcycle", "id": 777, "make": "Kawasaki", "model": "Ninja", "year": 1995, "engineCC": 1420, "type": "sport"}
+{"entityType": "vehicle", "id": 781, "make": "Toyota", "model": "Camry", "year": 1996}
+{"entityType": "car", "id": 792, "make": "Honda", "model": "Civic", "year": 1997, "doors": 4, "bodyType": "sedan"}
+{"entityType": "car", "id": 803, "make": "Ford", "model": "Mustang", "year": 1998, "doors": 2, "bodyType": "coupe"}
+{"entityType": "truck", "id": 814, "make": "Ford", "model": "F-150", "year": 1999, "bedLength": 16.625, "towingCapacity": 13810}
+{"entityType": "truck", "id": 825, "make": "Chevy", "model": "Silverado", "year": 2000, "bedLength": 16.05, "towingCapacity": 12820, "crewCab": true}
+{"entityType": "motorcycle", "id": 836, "make": "Harley", "model": "Sportster", "year": 2001, "engineCC": 2030, "type": "cruiser"}
+{"entityType": "motorcycle", "id": 847, "make": "Kawasaki", "model": "Ninja", "year": 2002, "engineCC": 1490, "type": "sport"}
+{"entityType": "vehicle", "id": 851, "make": "Toyota", "model": "Camry", "year": 2003}
+{"entityType": "car", "id": 862, "make": "Honda", "model": "Civic", "year": 2004, "doors": 4, "bodyType": "sedan"}
+{"entityType": "car", "id": 873, "make": "Ford", "model": "Mustang", "year": 2005, "doors": 2, "bodyType": "coupe"}
+{"entityType": "truck", "id": 884, "make": "Ford", "model": "F-150", "year": 2006, "bedLength": 17.5, "towingCapacity": 13880}
+{"entityType": "truck", "id": 895, "make": "Chevy", "model": "Silverado", "year": 2007, "bedLength": 16.925, "towingCapacity": 12890, "crewCab": true}
+{"entityType": "motorcycle", "id": 906, "make": "Harley", "model": "Sportster", "year": 2008, "engineCC": 2100, "type": "cruiser"}
+{"entityType": "motorcycle", "id": 917, "make": "Kawasaki", "model": "Ninja", "year": 2009, "engineCC": 1560, "type": "sport"}
+{"entityType": "vehicle", "id": 921, "make": "Toyota", "model": "Camry", "year": 2010}
+{"entityType": "car", "id": 932, "make": "Honda", "model": "Civic", "year": 2011, "doors": 4, "bodyType": "sedan"}
+{"entityType": "car", "id": 943, "make": "Ford", "model": "Mustang", "year": 2012, "doors": 2, "bodyType": "coupe"}
+{"entityType": "truck", "id": 954, "make": "Ford", "model": "F-150", "year": 2013, "bedLength": 18.375, "towingCapacity": 13950}
+{"entityType": "truck", "id": 965, "make": "Chevy", "model": "Silverado", "year": 2014, "bedLength": 17.8, "towingCapacity": 12960, "crewCab": true}
+{"entityType": "motorcycle", "id": 976, "make": "Harley", "model": "Sportster", "year": 2015, "engineCC": 2170, "type": "cruiser"}
+{"entityType": "motorcycle", "id": 987, "make": "Kawasaki", "model": "Ninja", "year": 2016, "engineCC": 1630, "type": "sport"}
+{"entityType": "vehicle", "id": 991, "make": "Toyota", "model": "Camry", "year": 2017}
+{"entityType": "car", "id": 1002, "make": "Honda", "model": "Civic", "year": 2018, "doors": 4, "bodyType": "sedan"}
+{"entityType": "car", "id": 1013, "make": "Ford", "model": "Mustang", "year": 2019, "doors": 2, "bodyType": "coupe"}
+{"entityType": "truck", "id": 1024, "make": "Ford", "model": "F-150", "year": 2020, "bedLength": 19.25, "towingCapacity": 14020}
+{"entityType": "truck", "id": 1035, "make": "Chevy", "model": "Silverado", "year": 2021, "bedLength": 18.675, "towingCapacity": 13030, "crewCab": true}
+{"entityType": "motorcycle", "id": 1046, "make": "Harley", "model": "Sportster", "year": 2022, "engineCC": 2240, "type": "cruiser"}
+{"entityType": "motorcycle", "id": 1057, "make": "Kawasaki", "model": "Ninja", "year": 2023, "engineCC": 1700, "type": "sport"}
+{"entityType": "vehicle", "id": 1061, "make": "Toyota", "model": "Camry", "year": 2024}
+{"entityType": "car", "id": 1072, "make": "Honda", "model": "Civic", "year": 2025, "doors": 4, "bodyType": "sedan"}
+{"entityType": "car", "id": 1083, "make": "Ford", "model": "Mustang", "year": 1990, "doors": 2, "bodyType": "coupe"}
+{"entityType": "truck", "id": 1094, "make": "Ford", "model": "F-150", "year": 1991, "bedLength": 20.125, "towingCapacity": 14090}
+{"entityType": "truck", "id": 1105, "make": "Chevy", "model": "Silverado", "year": 1992, "bedLength": 19.55, "towingCapacity": 13100, "crewCab": true}
+{"entityType": "motorcycle", "id": 1116, "make": "Harley", "model": "Sportster", "year": 1993, "engineCC": 2310, "type": "cruiser"}
+{"entityType": "motorcycle", "id": 1127, "make": "Kawasaki", "model": "Ninja", "year": 1994, "engineCC": 1770, "type": "sport"}
+{"entityType": "vehicle", "id": 1131, "make": "Toyota", "model": "Camry", "year": 1995}
+{"entityType": "car", "id": 1142, "make": "Honda", "model": "Civic", "year": 1996, "doors": 4, "bodyType": "sedan"}
+{"entityType": "car", "id": 1153, "make": "Ford", "model": "Mustang", "year": 1997, "doors": 2, "bodyType": "coupe"}
+{"entityType": "truck", "id": 1164, "make": "Ford", "model": "F-150", "year": 1998, "bedLength": 21.0, "towingCapacity": 14160}
+{"entityType": "truck", "id": 1175, "make": "Chevy", "model": "Silverado", "year": 1999, "bedLength": 20.425, "towingCapacity": 13170, "crewCab": true}
+{"entityType": "motorcycle", "id": 1186, "make": "Harley", "model": "Sportster", "year": 2000, "engineCC": 2380, "type": "cruiser"}
+{"entityType": "motorcycle", "id": 1197, "make": "Kawasaki", "model": "Ninja", "year": 2001, "engineCC": 1840, "type": "sport"}
+{"entityType": "vehicle", "id": 1201, "make": "Toyota", "model": "Camry", "year": 2002}
+{"entityType": "car", "id": 1212, "make": "Honda", "model": "Civic", "year": 2003, "doors": 4, "bodyType": "sedan"}
+{"entityType": "car", "id": 1223, "make": "Ford", "model": "Mustang", "year": 2004, "doors": 2, "bodyType": "coupe"}
+{"entityType": "truck", "id": 1234, "make": "Ford", "model": "F-150", "year": 2005, "bedLength": 21.875, "towingCapacity": 14230}
+{"entityType": "truck", "id": 1245, "make": "Chevy", "model": "Silverado", "year": 2006, "bedLength": 21.3, "towingCapacity": 13240, "crewCab": true}
+{"entityType": "motorcycle", "id": 1256, "make": "Harley", "model": "Sportster", "year": 2007, "engineCC": 2450, "type": "cruiser"}
+{"entityType": "motorcycle", "id": 1267, "make": "Kawasaki", "model": "Ninja", "year": 2008, "engineCC": 1910, "type": "sport"}
+{"entityType": "vehicle", "id": 1271, "make": "Toyota", "model": "Camry", "year": 2009}
+{"entityType": "car", "id": 1282, "make": "Honda", "model": "Civic", "year": 2010, "doors": 4, "bodyType": "sedan"}
+{"entityType": "car", "id": 1293, "make": "Ford", "model": "Mustang", "year": 2011, "doors": 2, "bodyType": "coupe"}
+{"entityType": "truck", "id": 1304, "make": "Ford", "model": "F-150", "year": 2012, "bedLength": 22.75, "towingCapacity": 14300}
+{"entityType": "truck", "id": 1315, "make": "Chevy", "model": "Silverado", "year": 2013, "bedLength": 22.175, "towingCapacity": 13310, "crewCab": true}
+{"entityType": "motorcycle", "id": 1326, "make": "Harley", "model": "Sportster", "year": 2014, "engineCC": 2520, "type": "cruiser"}
+{"entityType": "motorcycle", "id": 1337, "make": "Kawasaki", "model": "Ninja", "year": 2015, "engineCC": 1980, "type": "sport"}
+{"entityType": "vehicle", "id": 1341, "make": "Toyota", "model": "Camry", "year": 2016}
+{"entityType": "car", "id": 1352, "make": "Honda", "model": "Civic", "year": 2017, "doors": 4, "bodyType": "sedan"}
+{"entityType": "car", "id": 1363, "make": "Ford", "model": "Mustang", "year": 2018, "doors": 2, "bodyType": "coupe"}
+{"entityType": "truck", "id": 1374, "make": "Ford", "model": "F-150", "year": 2019, "bedLength": 23.625, "towingCapacity": 14370}
+{"entityType": "truck", "id": 1385, "make": "Chevy", "model": "Silverado", "year": 2020, "bedLength": 23.05, "towingCapacity": 13380, "crewCab": true}
+{"entityType": "motorcycle", "id": 1396, "make": "Harley", "model": "Sportster", "year": 2021, "engineCC": 2590, "type": "cruiser"}
+{"entityType": "motorcycle", "id": 1407, "make": "Kawasaki", "model": "Ninja", "year": 2022, "engineCC": 2050, "type": "sport"}
+{"entityType": "vehicle", "id": 1411, "make": "Toyota", "model": "Camry", "year": 2023}
+{"entityType": "car", "id": 1422, "make": "Honda", "model": "Civic", "year": 2024, "doors": 4, "bodyType": "sedan"}
+{"entityType": "car", "id": 1433, "make": "Ford", "model": "Mustang", "year": 2025, "doors": 2, "bodyType": "coupe"}
+{"entityType": "truck", "id": 1444, "make": "Ford", "model": "F-150", "year": 1990, "bedLength": 24.5, "towingCapacity": 14440}
+{"entityType": "truck", "id": 1455, "make": "Chevy", "model": "Silverado", "year": 1991, "bedLength": 23.925, "towingCapacity": 13450, "crewCab": true}
+{"entityType": "motorcycle", "id": 1466, "make": "Harley", "model": "Sportster", "year": 1992, "engineCC": 2660, "type": "cruiser"}
+{"entityType": "motorcycle", "id": 1477, "make": "Kawasaki", "model": "Ninja", "year": 1993, "engineCC": 2120, "type": "sport"}
+{"entityType": "vehicle", "id": 1481, "make": "Toyota", "model": "Camry", "year": 1994}
+{"entityType": "car", "id": 1492, "make": "Honda", "model": "Civic", "year": 1995, "doors": 4, "bodyType": "sedan"}
+{"entityType": "car", "id": 1503, "make": "Ford", "model": "Mustang", "year": 1996, "doors": 2, "bodyType": "coupe"}
+{"entityType": "truck", "id": 1514, "make": "Ford", "model": "F-150", "year": 1997, "bedLength": 25.375, "towingCapacity": 14510}
+{"entityType": "truck", "id": 1525, "make": "Chevy", "model": "Silverado", "year": 1998, "bedLength": 24.8, "towingCapacity": 13520, "crewCab": true}
+{"entityType": "motorcycle", "id": 1536, "make": "Harley", "model": "Sportster", "year": 1999, "engineCC": 2730, "type": "cruiser"}
+{"entityType": "motorcycle", "id": 1547, "make": "Kawasaki", "model": "Ninja", "year": 2000, "engineCC": 2190, "type": "sport"}
+{"entityType": "vehicle", "id": 1551, "make": "Toyota", "model": "Camry", "year": 2001}
+{"entityType": "car", "id": 1562, "make": "Honda", "model": "Civic", "year": 2002, "doors": 4, "bodyType": "sedan"}
+{"entityType": "car", "id": 1573, "make": "Ford", "model": "Mustang", "year": 2003, "doors": 2, "bodyType": "coupe"}
+{"entityType": "truck", "id": 1584, "make": "Ford", "model": "F-150", "year": 2004, "bedLength": 26.25, "towingCapacity": 14580}
+{"entityType": "truck", "id": 1595, "make": "Chevy", "model": "Silverado", "year": 2005, "bedLength": 25.675, "towingCapacity": 13590, "crewCab": true}
+{"entityType": "motorcycle", "id": 1606, "make": "Harley", "model": "Sportster", "year": 2006, "engineCC": 2800, "type": "cruiser"}
+{"entityType": "motorcycle", "id": 1617, "make": "Kawasaki", "model": "Ninja", "year": 2007, "engineCC": 2260, "type": "sport"}
+{"entityType": "vehicle", "id": 1621, "make": "Toyota", "model": "Camry", "year": 2008}
+{"entityType": "car", "id": 1632, "make": "Honda", "model": "Civic", "year": 2009, "doors": 4, "bodyType": "sedan"}
+{"entityType": "car", "id": 1643, "make": "Ford", "model": "Mustang", "year": 2010, "doors": 2, "bodyType": "coupe"}
+{"entityType": "truck", "id": 1654, "make": "Ford", "model": "F-150", "year": 2011, "bedLength": 27.125, "towingCapacity": 14650}
+{"entityType": "truck", "id": 1665, "make": "Chevy", "model": "Silverado", "year": 2012, "bedLength": 26.55, "towingCapacity": 13660, "crewCab": true}
+{"entityType": "motorcycle", "id": 1676, "make": "Harley", "model": "Sportster", "year": 2013, "engineCC": 2870, "type": "cruiser"}
+{"entityType": "motorcycle", "id": 1687, "make": "Kawasaki", "model": "Ninja", "year": 2014, "engineCC": 2330, "type": "sport"}
+{"entityType": "vehicle", "id": 1691, "make": "Toyota", "model": "Camry", "year": 2015}
+{"entityType": "car", "id": 1702, "make": "Honda", "model": "Civic", "year": 2016, "doors": 4, "bodyType": "sedan"}
+{"entityType": "car", "id": 1713, "make": "Ford", "model": "Mustang", "year": 2017, "doors": 2, "bodyType": "coupe"}
+{"entityType": "truck", "id": 1724, "make": "Ford", "model": "F-150", "year": 2018, "bedLength": 28.0, "towingCapacity": 14720}
+{"entityType": "truck", "id": 1735, "make": "Chevy", "model": "Silverado", "year": 2019, "bedLength": 27.425, "towingCapacity": 13730, "crewCab": true}
+{"entityType": "motorcycle", "id": 1746, "make": "Harley", "model": "Sportster", "year": 2020, "engineCC": 2940, "type": "cruiser"}
+{"entityType": "motorcycle", "id": 1757, "make": "Kawasaki", "model": "Ninja", "year": 2021, "engineCC": 2400, "type": "sport"}
+{"entityType": "vehicle", "id": 1761, "make": "Toyota", "model": "Camry", "year": 2022}
+{"entityType": "car", "id": 1772, "make": "Honda", "model": "Civic", "year": 2023, "doors": 4, "bodyType": "sedan"}
+{"entityType": "car", "id": 1783, "make": "Ford", "model": "Mustang", "year": 2024, "doors": 2, "bodyType": "coupe"}
+{"entityType": "truck", "id": 1794, "make": "Ford", "model": "F-150", "year": 2025, "bedLength": 28.875, "towingCapacity": 14790}
+{"entityType": "truck", "id": 1805, "make": "Chevy", "model": "Silverado", "year": 1990, "bedLength": 28.3, "towingCapacity": 13800, "crewCab": true}
+{"entityType": "motorcycle", "id": 1816, "make": "Harley", "model": "Sportster", "year": 1991, "engineCC": 3010, "type": "cruiser"}
+{"entityType": "motorcycle", "id": 1827, "make": "Kawasaki", "model": "Ninja", "year": 1992, "engineCC": 2470, "type": "sport"}
+{"entityType": "vehicle", "id": 1831, "make": "Toyota", "model": "Camry", "year": 1993}
+{"entityType": "car", "id": 1842, "make": "Honda", "model": "Civic", "year": 1994, "doors": 4, "bodyType": "sedan"}
+{"entityType": "car", "id": 1853, "make": "Ford", "model": "Mustang", "year": 1995, "doors": 2, "bodyType": "coupe"}
+{"entityType": "truck", "id": 1864, "make": "Ford", "model": "F-150", "year": 1996, "bedLength": 29.75, "towingCapacity": 14860}
+{"entityType": "truck", "id": 1875, "make": "Chevy", "model": "Silverado", "year": 1997, "bedLength": 29.175, "towingCapacity": 13870, "crewCab": true}
+{"entityType": "motorcycle", "id": 1886, "make": "Harley", "model": "Sportster", "year": 1998, "engineCC": 3080, "type": "cruiser"}
+{"entityType": "motorcycle", "id": 1897, "make": "Kawasaki", "model": "Ninja", "year": 1999, "engineCC": 2540, "type": "sport"}
+{"entityType": "vehicle", "id": 1901, "make": "Toyota", "model": "Camry", "year": 2000}
+{"entityType": "car", "id": 1912, "make": "Honda", "model": "Civic", "year": 2001, "doors": 4, "bodyType": "sedan"}
+{"entityType": "car", "id": 1923, "make": "Ford", "model": "Mustang", "year": 2002, "doors": 2, "bodyType": "coupe"}
+{"entityType": "truck", "id": 1934, "make": "Ford", "model": "F-150", "year": 2003, "bedLength": 30.625, "towingCapacity": 14930}
+{"entityType": "truck", "id": 1945, "make": "Chevy", "model": "Silverado", "year": 2004, "bedLength": 30.05, "towingCapacity": 13940, "crewCab": true}
+{"entityType": "motorcycle", "id": 1956, "make": "Harley", "model": "Sportster", "year": 2005, "engineCC": 3150, "type": "cruiser"}
+{"entityType": "motorcycle", "id": 1967, "make": "Kawasaki", "model": "Ninja", "year": 2006, "engineCC": 2610, "type": "sport"}
+{"entityType": "vehicle", "id": 1971, "make": "Toyota", "model": "Camry", "year": 2007}
+{"entityType": "car", "id": 1982, "make": "Honda", "model": "Civic", "year": 2008, "doors": 4, "bodyType": "sedan"}
+{"entityType": "car", "id": 1993, "make": "Ford", "model": "Mustang", "year": 2009, "doors": 2, "bodyType": "coupe"}
+{"entityType": "truck", "id": 2004, "make": "Ford", "model": "F-150", "year": 2010, "bedLength": 31.5, "towingCapacity": 15000}

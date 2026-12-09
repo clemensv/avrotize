@@ -1,0 +1,148 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "$root": "#/definitions/DocumentValue",
+  "definitions": {
+    "DocumentVariant1_result": {
+      "type": "object",
+      "name": "DocumentVariant1_result",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "name": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "name"
+      ]
+    },
+    "DocumentVariant1_result_array": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "name": "DocumentVariant1_result",
+        "properties": {
+          "id": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "id"
+        ]
+      },
+      "name": "DocumentVariant1_result_array"
+    },
+    "DocumentVariant1": {
+      "type": "object",
+      "name": "DocumentVariant1",
+      "properties": {
+        "error": {
+          "type": "object",
+          "name": "DocumentVariant1_error",
+          "properties": {
+            "code": {
+              "type": "integer"
+            },
+            "data": {
+              "type": "object",
+              "name": "DocumentVariant1_error_data",
+              "properties": {
+                "method": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "method"
+              ]
+            },
+            "message": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "code",
+            "message"
+          ]
+        },
+        "id": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "jsonrpc": {
+          "type": "string"
+        },
+        "result": {
+          "type": [
+            {
+              "$ref": "#/definitions/DocumentVariant1_result"
+            },
+            {
+              "$ref": "#/definitions/DocumentVariant1_result_array"
+            }
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "jsonrpc"
+      ]
+    },
+    "DocumentVariant2": {
+      "type": "object",
+      "name": "DocumentVariant2",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "jsonrpc": {
+          "type": "string"
+        },
+        "method": {
+          "type": "string"
+        },
+        "params": {
+          "type": "object",
+          "name": "DocumentVariant2_params",
+          "properties": {
+            "email": {
+              "type": "string"
+            },
+            "event": {
+              "type": "string"
+            },
+            "id": {
+              "type": "integer"
+            },
+            "limit": {
+              "type": "integer"
+            },
+            "name": {
+              "type": "string"
+            }
+          }
+        }
+      },
+      "required": [
+        "jsonrpc",
+        "method",
+        "params"
+      ]
+    },
+    "DocumentValue": {
+      "type": [
+        {
+          "$ref": "#/definitions/DocumentVariant1"
+        },
+        {
+          "$ref": "#/definitions/DocumentVariant2"
+        }
+      ]
+    }
+  }
+}

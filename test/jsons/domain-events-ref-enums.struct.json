@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "amount": {
+      "type": "double"
+    },
+    "created_at": {
+      "type": "datetime"
+    },
+    "email": {
+      "type": "string"
+    },
+    "event_type": {
+      "type": "string",
+      "enum": [
+        "order_placed",
+        "payment_received",
+        "user_created"
+      ]
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "name": "Document_items",
+        "properties": {
+          "qty": {
+            "type": "integer"
+          },
+          "sku": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "qty",
+          "sku"
+        ]
+      }
+    },
+    "method": {
+      "type": "string",
+      "enum": [
+        "card",
+        "paypal"
+      ]
+    },
+    "order_id": {
+      "type": "string"
+    },
+    "payment_id": {
+      "type": "string"
+    },
+    "total": {
+      "type": "double"
+    },
+    "user_id": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "event_type"
+  ]
+}

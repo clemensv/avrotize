@@ -4,3 +4,197 @@
 {"topic": "orders", "key": "order-2", "value": {"orderId": 101, "items": 1, "total": 25.0}, "headers": {"contentType": "application/json"}, "partition": 1, "offset": 501}
 {"topic": "metrics", "key": null, "value": {"name": "cpu", "value": 75.5}, "headers": {}, "partition": 2, "offset": 2000, "timestamp": 1704067200}
 {"topic": "metrics", "key": null, "value": {"name": "memory", "value": 60.0}, "headers": {}, "partition": 2, "offset": 2001, "timestamp": 1704067201}
+{"topic": "users", "key": "user-1-0007", "value": {"id": 71, "name": "Alice-0007"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 1070}
+{"topic": "users", "key": "user-2-0008", "value": {"id": 82, "name": "Bob-0008"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 1081}
+{"topic": "orders", "key": "order-1-0009", "value": {"orderId": 190, "items": 93, "total": 51.125}, "headers": {"contentType": "application/json", "traceId": "abc-0009"}, "partition": 1, "offset": 590}
+{"topic": "orders", "key": "order-2-0010", "value": {"orderId": 201, "items": 101, "total": 26.25}, "headers": {"contentType": "application/json"}, "partition": 1, "offset": 601}
+{"topic": "metrics", "key": null, "value": {"name": "cpu-0011", "value": 76.875}, "headers": {}, "partition": 2, "offset": 2110, "timestamp": 1704067310}
+{"topic": "metrics", "key": null, "value": {"name": "memory-0012", "value": 61.5}, "headers": {}, "partition": 2, "offset": 2121, "timestamp": 1704067321}
+{"topic": "users", "key": "user-1-0013", "value": {"id": 131, "name": "Alice-0013"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 1130}
+{"topic": "users", "key": "user-2-0014", "value": {"id": 142, "name": "Bob-0014"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 1141}
+{"topic": "orders", "key": "order-1-0015", "value": {"orderId": 250, "items": 153, "total": 51.875}, "headers": {"contentType": "application/json", "traceId": "abc-0015"}, "partition": 1, "offset": 650}
+{"topic": "orders", "key": "order-2-0016", "value": {"orderId": 261, "items": 161, "total": 27.0}, "headers": {"contentType": "application/json"}, "partition": 1, "offset": 661}
+{"topic": "metrics", "key": null, "value": {"name": "cpu-0017", "value": 77.625}, "headers": {}, "partition": 2, "offset": 2170, "timestamp": 1704067370}
+{"topic": "metrics", "key": null, "value": {"name": "memory-0018", "value": 62.25}, "headers": {}, "partition": 2, "offset": 2181, "timestamp": 1704067381}
+{"topic": "users", "key": "user-1-0019", "value": {"id": 191, "name": "Alice-0019"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 1190}
+{"topic": "users", "key": "user-2-0020", "value": {"id": 202, "name": "Bob-0020"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 1201}
+{"topic": "orders", "key": "order-1-0021", "value": {"orderId": 310, "items": 213, "total": 52.625}, "headers": {"contentType": "application/json", "traceId": "abc-0021"}, "partition": 1, "offset": 710}
+{"topic": "orders", "key": "order-2-0022", "value": {"orderId": 321, "items": 221, "total": 27.75}, "headers": {"contentType": "application/json"}, "partition": 1, "offset": 721}
+{"topic": "metrics", "key": null, "value": {"name": "cpu-0023", "value": 78.375}, "headers": {}, "partition": 2, "offset": 2230, "timestamp": 1704067430}
+{"topic": "metrics", "key": null, "value": {"name": "memory-0024", "value": 63.0}, "headers": {}, "partition": 2, "offset": 2241, "timestamp": 1704067441}
+{"topic": "users", "key": "user-1-0025", "value": {"id": 251, "name": "Alice-0025"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 1250}
+{"topic": "users", "key": "user-2-0026", "value": {"id": 262, "name": "Bob-0026"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 1261}
+{"topic": "orders", "key": "order-1-0027", "value": {"orderId": 370, "items": 273, "total": 53.375}, "headers": {"contentType": "application/json", "traceId": "abc-0027"}, "partition": 1, "offset": 770}
+{"topic": "orders", "key": "order-2-0028", "value": {"orderId": 381, "items": 281, "total": 28.5}, "headers": {"contentType": "application/json"}, "partition": 1, "offset": 781}
+{"topic": "metrics", "key": null, "value": {"name": "cpu-0029", "value": 79.125}, "headers": {}, "partition": 2, "offset": 2290, "timestamp": 1704067490}
+{"topic": "metrics", "key": null, "value": {"name": "memory-0030", "value": 63.75}, "headers": {}, "partition": 2, "offset": 2301, "timestamp": 1704067501}
+{"topic": "users", "key": "user-1-0031", "value": {"id": 311, "name": "Alice-0031"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 1310}
+{"topic": "users", "key": "user-2-0032", "value": {"id": 322, "name": "Bob-0032"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 1321}
+{"topic": "orders", "key": "order-1-0033", "value": {"orderId": 430, "items": 333, "total": 54.125}, "headers": {"contentType": "application/json", "traceId": "abc-0033"}, "partition": 1, "offset": 830}
+{"topic": "orders", "key": "order-2-0034", "value": {"orderId": 441, "items": 341, "total": 29.25}, "headers": {"contentType": "application/json"}, "partition": 1, "offset": 841}
+{"topic": "metrics", "key": null, "value": {"name": "cpu-0035", "value": 79.875}, "headers": {}, "partition": 2, "offset": 2350, "timestamp": 1704067550}
+{"topic": "metrics", "key": null, "value": {"name": "memory-0036", "value": 64.5}, "headers": {}, "partition": 2, "offset": 2361, "timestamp": 1704067561}
+{"topic": "users", "key": "user-1-0037", "value": {"id": 371, "name": "Alice-0037"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 1370}
+{"topic": "users", "key": "user-2-0038", "value": {"id": 382, "name": "Bob-0038"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 1381}
+{"topic": "orders", "key": "order-1-0039", "value": {"orderId": 490, "items": 393, "total": 54.875}, "headers": {"contentType": "application/json", "traceId": "abc-0039"}, "partition": 1, "offset": 890}
+{"topic": "orders", "key": "order-2-0040", "value": {"orderId": 501, "items": 401, "total": 30.0}, "headers": {"contentType": "application/json"}, "partition": 1, "offset": 901}
+{"topic": "metrics", "key": null, "value": {"name": "cpu-0041", "value": 80.625}, "headers": {}, "partition": 2, "offset": 2410, "timestamp": 1704067610}
+{"topic": "metrics", "key": null, "value": {"name": "memory-0042", "value": 65.25}, "headers": {}, "partition": 2, "offset": 2421, "timestamp": 1704067621}
+{"topic": "users", "key": "user-1-0043", "value": {"id": 431, "name": "Alice-0043"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 1430}
+{"topic": "users", "key": "user-2-0044", "value": {"id": 442, "name": "Bob-0044"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 1441}
+{"topic": "orders", "key": "order-1-0045", "value": {"orderId": 550, "items": 453, "total": 55.625}, "headers": {"contentType": "application/json", "traceId": "abc-0045"}, "partition": 1, "offset": 950}
+{"topic": "orders", "key": "order-2-0046", "value": {"orderId": 561, "items": 461, "total": 30.75}, "headers": {"contentType": "application/json"}, "partition": 1, "offset": 961}
+{"topic": "metrics", "key": null, "value": {"name": "cpu-0047", "value": 81.375}, "headers": {}, "partition": 2, "offset": 2470, "timestamp": 1704067670}
+{"topic": "metrics", "key": null, "value": {"name": "memory-0048", "value": 66.0}, "headers": {}, "partition": 2, "offset": 2481, "timestamp": 1704067681}
+{"topic": "users", "key": "user-1-0049", "value": {"id": 491, "name": "Alice-0049"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 1490}
+{"topic": "users", "key": "user-2-0050", "value": {"id": 502, "name": "Bob-0050"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 1501}
+{"topic": "orders", "key": "order-1-0051", "value": {"orderId": 610, "items": 513, "total": 56.375}, "headers": {"contentType": "application/json", "traceId": "abc-0051"}, "partition": 1, "offset": 1010}
+{"topic": "orders", "key": "order-2-0052", "value": {"orderId": 621, "items": 521, "total": 31.5}, "headers": {"contentType": "application/json"}, "partition": 1, "offset": 1021}
+{"topic": "metrics", "key": null, "value": {"name": "cpu-0053", "value": 82.125}, "headers": {}, "partition": 2, "offset": 2530, "timestamp": 1704067730}
+{"topic": "metrics", "key": null, "value": {"name": "memory-0054", "value": 66.75}, "headers": {}, "partition": 2, "offset": 2541, "timestamp": 1704067741}
+{"topic": "users", "key": "user-1-0055", "value": {"id": 551, "name": "Alice-0055"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 1550}
+{"topic": "users", "key": "user-2-0056", "value": {"id": 562, "name": "Bob-0056"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 1561}
+{"topic": "orders", "key": "order-1-0057", "value": {"orderId": 670, "items": 573, "total": 57.125}, "headers": {"contentType": "application/json", "traceId": "abc-0057"}, "partition": 1, "offset": 1070}
+{"topic": "orders", "key": "order-2-0058", "value": {"orderId": 681, "items": 581, "total": 32.25}, "headers": {"contentType": "application/json"}, "partition": 1, "offset": 1081}
+{"topic": "metrics", "key": null, "value": {"name": "cpu-0059", "value": 82.875}, "headers": {}, "partition": 2, "offset": 2590, "timestamp": 1704067790}
+{"topic": "metrics", "key": null, "value": {"name": "memory-0060", "value": 67.5}, "headers": {}, "partition": 2, "offset": 2601, "timestamp": 1704067801}
+{"topic": "users", "key": "user-1-0061", "value": {"id": 611, "name": "Alice-0061"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 1610}
+{"topic": "users", "key": "user-2-0062", "value": {"id": 622, "name": "Bob-0062"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 1621}
+{"topic": "orders", "key": "order-1-0063", "value": {"orderId": 730, "items": 633, "total": 57.875}, "headers": {"contentType": "application/json", "traceId": "abc-0063"}, "partition": 1, "offset": 1130}
+{"topic": "orders", "key": "order-2-0064", "value": {"orderId": 741, "items": 641, "total": 33.0}, "headers": {"contentType": "application/json"}, "partition": 1, "offset": 1141}
+{"topic": "metrics", "key": null, "value": {"name": "cpu-0065", "value": 83.625}, "headers": {}, "partition": 2, "offset": 2650, "timestamp": 1704067850}
+{"topic": "metrics", "key": null, "value": {"name": "memory-0066", "value": 68.25}, "headers": {}, "partition": 2, "offset": 2661, "timestamp": 1704067861}
+{"topic": "users", "key": "user-1-0067", "value": {"id": 671, "name": "Alice-0067"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 1670}
+{"topic": "users", "key": "user-2-0068", "value": {"id": 682, "name": "Bob-0068"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 1681}
+{"topic": "orders", "key": "order-1-0069", "value": {"orderId": 790, "items": 693, "total": 58.625}, "headers": {"contentType": "application/json", "traceId": "abc-0069"}, "partition": 1, "offset": 1190}
+{"topic": "orders", "key": "order-2-0070", "value": {"orderId": 801, "items": 701, "total": 33.75}, "headers": {"contentType": "application/json"}, "partition": 1, "offset": 1201}
+{"topic": "metrics", "key": null, "value": {"name": "cpu-0071", "value": 84.375}, "headers": {}, "partition": 2, "offset": 2710, "timestamp": 1704067910}
+{"topic": "metrics", "key": null, "value": {"name": "memory-0072", "value": 69.0}, "headers": {}, "partition": 2, "offset": 2721, "timestamp": 1704067921}
+{"topic": "users", "key": "user-1-0073", "value": {"id": 731, "name": "Alice-0073"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 1730}
+{"topic": "users", "key": "user-2-0074", "value": {"id": 742, "name": "Bob-0074"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 1741}
+{"topic": "orders", "key": "order-1-0075", "value": {"orderId": 850, "items": 753, "total": 59.375}, "headers": {"contentType": "application/json", "traceId": "abc-0075"}, "partition": 1, "offset": 1250}
+{"topic": "orders", "key": "order-2-0076", "value": {"orderId": 861, "items": 761, "total": 34.5}, "headers": {"contentType": "application/json"}, "partition": 1, "offset": 1261}
+{"topic": "metrics", "key": null, "value": {"name": "cpu-0077", "value": 85.125}, "headers": {}, "partition": 2, "offset": 2770, "timestamp": 1704067970}
+{"topic": "metrics", "key": null, "value": {"name": "memory-0078", "value": 69.75}, "headers": {}, "partition": 2, "offset": 2781, "timestamp": 1704067981}
+{"topic": "users", "key": "user-1-0079", "value": {"id": 791, "name": "Alice-0079"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 1790}
+{"topic": "users", "key": "user-2-0080", "value": {"id": 802, "name": "Bob-0080"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 1801}
+{"topic": "orders", "key": "order-1-0081", "value": {"orderId": 910, "items": 813, "total": 60.125}, "headers": {"contentType": "application/json", "traceId": "abc-0081"}, "partition": 1, "offset": 1310}
+{"topic": "orders", "key": "order-2-0082", "value": {"orderId": 921, "items": 821, "total": 35.25}, "headers": {"contentType": "application/json"}, "partition": 1, "offset": 1321}
+{"topic": "metrics", "key": null, "value": {"name": "cpu-0083", "value": 85.875}, "headers": {}, "partition": 2, "offset": 2830, "timestamp": 1704068030}
+{"topic": "metrics", "key": null, "value": {"name": "memory-0084", "value": 70.5}, "headers": {}, "partition": 2, "offset": 2841, "timestamp": 1704068041}
+{"topic": "users", "key": "user-1-0085", "value": {"id": 851, "name": "Alice-0085"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 1850}
+{"topic": "users", "key": "user-2-0086", "value": {"id": 862, "name": "Bob-0086"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 1861}
+{"topic": "orders", "key": "order-1-0087", "value": {"orderId": 970, "items": 873, "total": 60.875}, "headers": {"contentType": "application/json", "traceId": "abc-0087"}, "partition": 1, "offset": 1370}
+{"topic": "orders", "key": "order-2-0088", "value": {"orderId": 981, "items": 881, "total": 36.0}, "headers": {"contentType": "application/json"}, "partition": 1, "offset": 1381}
+{"topic": "metrics", "key": null, "value": {"name": "cpu-0089", "value": 86.625}, "headers": {}, "partition": 2, "offset": 2890, "timestamp": 1704068090}
+{"topic": "metrics", "key": null, "value": {"name": "memory-0090", "value": 71.25}, "headers": {}, "partition": 2, "offset": 2901, "timestamp": 1704068101}
+{"topic": "users", "key": "user-1-0091", "value": {"id": 911, "name": "Alice-0091"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 1910}
+{"topic": "users", "key": "user-2-0092", "value": {"id": 922, "name": "Bob-0092"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 1921}
+{"topic": "orders", "key": "order-1-0093", "value": {"orderId": 1030, "items": 933, "total": 61.625}, "headers": {"contentType": "application/json", "traceId": "abc-0093"}, "partition": 1, "offset": 1430}
+{"topic": "orders", "key": "order-2-0094", "value": {"orderId": 1041, "items": 941, "total": 36.75}, "headers": {"contentType": "application/json"}, "partition": 1, "offset": 1441}
+{"topic": "metrics", "key": null, "value": {"name": "cpu-0095", "value": 87.375}, "headers": {}, "partition": 2, "offset": 2950, "timestamp": 1704068150}
+{"topic": "metrics", "key": null, "value": {"name": "memory-0096", "value": 72.0}, "headers": {}, "partition": 2, "offset": 2961, "timestamp": 1704068161}
+{"topic": "users", "key": "user-1-0097", "value": {"id": 971, "name": "Alice-0097"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 1970}
+{"topic": "users", "key": "user-2-0098", "value": {"id": 982, "name": "Bob-0098"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 1981}
+{"topic": "orders", "key": "order-1-0099", "value": {"orderId": 1090, "items": 993, "total": 62.375}, "headers": {"contentType": "application/json", "traceId": "abc-0099"}, "partition": 1, "offset": 1490}
+{"topic": "orders", "key": "order-2-0100", "value": {"orderId": 1101, "items": 1001, "total": 37.5}, "headers": {"contentType": "application/json"}, "partition": 1, "offset": 1501}
+{"topic": "metrics", "key": null, "value": {"name": "cpu-0101", "value": 88.125}, "headers": {}, "partition": 2, "offset": 3010, "timestamp": 1704068210}
+{"topic": "metrics", "key": null, "value": {"name": "memory-0102", "value": 72.75}, "headers": {}, "partition": 2, "offset": 3021, "timestamp": 1704068221}
+{"topic": "users", "key": "user-1-0103", "value": {"id": 1031, "name": "Alice-0103"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 2030}
+{"topic": "users", "key": "user-2-0104", "value": {"id": 1042, "name": "Bob-0104"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 2041}
+{"topic": "orders", "key": "order-1-0105", "value": {"orderId": 1150, "items": 1053, "total": 63.125}, "headers": {"contentType": "application/json", "traceId": "abc-0105"}, "partition": 1, "offset": 1550}
+{"topic": "orders", "key": "order-2-0106", "value": {"orderId": 1161, "items": 1061, "total": 38.25}, "headers": {"contentType": "application/json"}, "partition": 1, "offset": 1561}
+{"topic": "metrics", "key": null, "value": {"name": "cpu-0107", "value": 88.875}, "headers": {}, "partition": 2, "offset": 3070, "timestamp": 1704068270}
+{"topic": "metrics", "key": null, "value": {"name": "memory-0108", "value": 73.5}, "headers": {}, "partition": 2, "offset": 3081, "timestamp": 1704068281}
+{"topic": "users", "key": "user-1-0109", "value": {"id": 1091, "name": "Alice-0109"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 2090}
+{"topic": "users", "key": "user-2-0110", "value": {"id": 1102, "name": "Bob-0110"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 2101}
+{"topic": "orders", "key": "order-1-0111", "value": {"orderId": 1210, "items": 1113, "total": 63.875}, "headers": {"contentType": "application/json", "traceId": "abc-0111"}, "partition": 1, "offset": 1610}
+{"topic": "orders", "key": "order-2-0112", "value": {"orderId": 1221, "items": 1121, "total": 39.0}, "headers": {"contentType": "application/json"}, "partition": 1, "offset": 1621}
+{"topic": "metrics", "key": null, "value": {"name": "cpu-0113", "value": 89.625}, "headers": {}, "partition": 2, "offset": 3130, "timestamp": 1704068330}
+{"topic": "metrics", "key": null, "value": {"name": "memory-0114", "value": 74.25}, "headers": {}, "partition": 2, "offset": 3141, "timestamp": 1704068341}
+{"topic": "users", "key": "user-1-0115", "value": {"id": 1151, "name": "Alice-0115"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 2150}
+{"topic": "users", "key": "user-2-0116", "value": {"id": 1162, "name": "Bob-0116"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 2161}
+{"topic": "orders", "key": "order-1-0117", "value": {"orderId": 1270, "items": 1173, "total": 64.625}, "headers": {"contentType": "application/json", "traceId": "abc-0117"}, "partition": 1, "offset": 1670}
+{"topic": "orders", "key": "order-2-0118", "value": {"orderId": 1281, "items": 1181, "total": 39.75}, "headers": {"contentType": "application/json"}, "partition": 1, "offset": 1681}
+{"topic": "metrics", "key": null, "value": {"name": "cpu-0119", "value": 90.375}, "headers": {}, "partition": 2, "offset": 3190, "timestamp": 1704068390}
+{"topic": "metrics", "key": null, "value": {"name": "memory-0120", "value": 75.0}, "headers": {}, "partition": 2, "offset": 3201, "timestamp": 1704068401}
+{"topic": "users", "key": "user-1-0121", "value": {"id": 1211, "name": "Alice-0121"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 2210}
+{"topic": "users", "key": "user-2-0122", "value": {"id": 1222, "name": "Bob-0122"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 2221}
+{"topic": "orders", "key": "order-1-0123", "value": {"orderId": 1330, "items": 1233, "total": 65.375}, "headers": {"contentType": "application/json", "traceId": "abc-0123"}, "partition": 1, "offset": 1730}
+{"topic": "orders", "key": "order-2-0124", "value": {"orderId": 1341, "items": 1241, "total": 40.5}, "headers": {"contentType": "application/json"}, "partition": 1, "offset": 1741}
+{"topic": "metrics", "key": null, "value": {"name": "cpu-0125", "value": 91.125}, "headers": {}, "partition": 2, "offset": 3250, "timestamp": 1704068450}
+{"topic": "metrics", "key": null, "value": {"name": "memory-0126", "value": 75.75}, "headers": {}, "partition": 2, "offset": 3261, "timestamp": 1704068461}
+{"topic": "users", "key": "user-1-0127", "value": {"id": 1271, "name": "Alice-0127"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 2270}
+{"topic": "users", "key": "user-2-0128", "value": {"id": 1282, "name": "Bob-0128"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 2281}
+{"topic": "orders", "key": "order-1-0129", "value": {"orderId": 1390, "items": 1293, "total": 66.125}, "headers": {"contentType": "application/json", "traceId": "abc-0129"}, "partition": 1, "offset": 1790}
+{"topic": "orders", "key": "order-2-0130", "value": {"orderId": 1401, "items": 1301, "total": 41.25}, "headers": {"contentType": "application/json"}, "partition": 1, "offset": 1801}
+{"topic": "metrics", "key": null, "value": {"name": "cpu-0131", "value": 91.875}, "headers": {}, "partition": 2, "offset": 3310, "timestamp": 1704068510}
+{"topic": "metrics", "key": null, "value": {"name": "memory-0132", "value": 76.5}, "headers": {}, "partition": 2, "offset": 3321, "timestamp": 1704068521}
+{"topic": "users", "key": "user-1-0133", "value": {"id": 1331, "name": "Alice-0133"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 2330}
+{"topic": "users", "key": "user-2-0134", "value": {"id": 1342, "name": "Bob-0134"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 2341}
+{"topic": "orders", "key": "order-1-0135", "value": {"orderId": 1450, "items": 1353, "total": 66.875}, "headers": {"contentType": "application/json", "traceId": "abc-0135"}, "partition": 1, "offset": 1850}
+{"topic": "orders", "key": "order-2-0136", "value": {"orderId": 1461, "items": 1361, "total": 42.0}, "headers": {"contentType": "application/json"}, "partition": 1, "offset": 1861}
+{"topic": "metrics", "key": null, "value": {"name": "cpu-0137", "value": 92.625}, "headers": {}, "partition": 2, "offset": 3370, "timestamp": 1704068570}
+{"topic": "metrics", "key": null, "value": {"name": "memory-0138", "value": 77.25}, "headers": {}, "partition": 2, "offset": 3381, "timestamp": 1704068581}
+{"topic": "users", "key": "user-1-0139", "value": {"id": 1391, "name": "Alice-0139"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 2390}
+{"topic": "users", "key": "user-2-0140", "value": {"id": 1402, "name": "Bob-0140"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 2401}
+{"topic": "orders", "key": "order-1-0141", "value": {"orderId": 1510, "items": 1413, "total": 67.625}, "headers": {"contentType": "application/json", "traceId": "abc-0141"}, "partition": 1, "offset": 1910}
+{"topic": "orders", "key": "order-2-0142", "value": {"orderId": 1521, "items": 1421, "total": 42.75}, "headers": {"contentType": "application/json"}, "partition": 1, "offset": 1921}
+{"topic": "metrics", "key": null, "value": {"name": "cpu-0143", "value": 93.375}, "headers": {}, "partition": 2, "offset": 3430, "timestamp": 1704068630}
+{"topic": "metrics", "key": null, "value": {"name": "memory-0144", "value": 78.0}, "headers": {}, "partition": 2, "offset": 3441, "timestamp": 1704068641}
+{"topic": "users", "key": "user-1-0145", "value": {"id": 1451, "name": "Alice-0145"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 2450}
+{"topic": "users", "key": "user-2-0146", "value": {"id": 1462, "name": "Bob-0146"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 2461}
+{"topic": "orders", "key": "order-1-0147", "value": {"orderId": 1570, "items": 1473, "total": 68.375}, "headers": {"contentType": "application/json", "traceId": "abc-0147"}, "partition": 1, "offset": 1970}
+{"topic": "orders", "key": "order-2-0148", "value": {"orderId": 1581, "items": 1481, "total": 43.5}, "headers": {"contentType": "application/json"}, "partition": 1, "offset": 1981}
+{"topic": "metrics", "key": null, "value": {"name": "cpu-0149", "value": 94.125}, "headers": {}, "partition": 2, "offset": 3490, "timestamp": 1704068690}
+{"topic": "metrics", "key": null, "value": {"name": "memory-0150", "value": 78.75}, "headers": {}, "partition": 2, "offset": 3501, "timestamp": 1704068701}
+{"topic": "users", "key": "user-1-0151", "value": {"id": 1511, "name": "Alice-0151"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 2510}
+{"topic": "users", "key": "user-2-0152", "value": {"id": 1522, "name": "Bob-0152"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 2521}
+{"topic": "orders", "key": "order-1-0153", "value": {"orderId": 1630, "items": 1533, "total": 69.125}, "headers": {"contentType": "application/json", "traceId": "abc-0153"}, "partition": 1, "offset": 2030}
+{"topic": "orders", "key": "order-2-0154", "value": {"orderId": 1641, "items": 1541, "total": 44.25}, "headers": {"contentType": "application/json"}, "partition": 1, "offset": 2041}
+{"topic": "metrics", "key": null, "value": {"name": "cpu-0155", "value": 94.875}, "headers": {}, "partition": 2, "offset": 3550, "timestamp": 1704068750}
+{"topic": "metrics", "key": null, "value": {"name": "memory-0156", "value": 79.5}, "headers": {}, "partition": 2, "offset": 3561, "timestamp": 1704068761}
+{"topic": "users", "key": "user-1-0157", "value": {"id": 1571, "name": "Alice-0157"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 2570}
+{"topic": "users", "key": "user-2-0158", "value": {"id": 1582, "name": "Bob-0158"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 2581}
+{"topic": "orders", "key": "order-1-0159", "value": {"orderId": 1690, "items": 1593, "total": 69.875}, "headers": {"contentType": "application/json", "traceId": "abc-0159"}, "partition": 1, "offset": 2090}
+{"topic": "orders", "key": "order-2-0160", "value": {"orderId": 1701, "items": 1601, "total": 45.0}, "headers": {"contentType": "application/json"}, "partition": 1, "offset": 2101}
+{"topic": "metrics", "key": null, "value": {"name": "cpu-0161", "value": 95.625}, "headers": {}, "partition": 2, "offset": 3610, "timestamp": 1704068810}
+{"topic": "metrics", "key": null, "value": {"name": "memory-0162", "value": 80.25}, "headers": {}, "partition": 2, "offset": 3621, "timestamp": 1704068821}
+{"topic": "users", "key": "user-1-0163", "value": {"id": 1631, "name": "Alice-0163"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 2630}
+{"topic": "users", "key": "user-2-0164", "value": {"id": 1642, "name": "Bob-0164"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 2641}
+{"topic": "orders", "key": "order-1-0165", "value": {"orderId": 1750, "items": 1653, "total": 70.625}, "headers": {"contentType": "application/json", "traceId": "abc-0165"}, "partition": 1, "offset": 2150}
+{"topic": "orders", "key": "order-2-0166", "value": {"orderId": 1761, "items": 1661, "total": 45.75}, "headers": {"contentType": "application/json"}, "partition": 1, "offset": 2161}
+{"topic": "metrics", "key": null, "value": {"name": "cpu-0167", "value": 96.375}, "headers": {}, "partition": 2, "offset": 3670, "timestamp": 1704068870}
+{"topic": "metrics", "key": null, "value": {"name": "memory-0168", "value": 81.0}, "headers": {}, "partition": 2, "offset": 3681, "timestamp": 1704068881}
+{"topic": "users", "key": "user-1-0169", "value": {"id": 1691, "name": "Alice-0169"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 2690}
+{"topic": "users", "key": "user-2-0170", "value": {"id": 1702, "name": "Bob-0170"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 2701}
+{"topic": "orders", "key": "order-1-0171", "value": {"orderId": 1810, "items": 1713, "total": 71.375}, "headers": {"contentType": "application/json", "traceId": "abc-0171"}, "partition": 1, "offset": 2210}
+{"topic": "orders", "key": "order-2-0172", "value": {"orderId": 1821, "items": 1721, "total": 46.5}, "headers": {"contentType": "application/json"}, "partition": 1, "offset": 2221}
+{"topic": "metrics", "key": null, "value": {"name": "cpu-0173", "value": 97.125}, "headers": {}, "partition": 2, "offset": 3730, "timestamp": 1704068930}
+{"topic": "metrics", "key": null, "value": {"name": "memory-0174", "value": 81.75}, "headers": {}, "partition": 2, "offset": 3741, "timestamp": 1704068941}
+{"topic": "users", "key": "user-1-0175", "value": {"id": 1751, "name": "Alice-0175"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 2750}
+{"topic": "users", "key": "user-2-0176", "value": {"id": 1762, "name": "Bob-0176"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 2761}
+{"topic": "orders", "key": "order-1-0177", "value": {"orderId": 1870, "items": 1773, "total": 72.125}, "headers": {"contentType": "application/json", "traceId": "abc-0177"}, "partition": 1, "offset": 2270}
+{"topic": "orders", "key": "order-2-0178", "value": {"orderId": 1881, "items": 1781, "total": 47.25}, "headers": {"contentType": "application/json"}, "partition": 1, "offset": 2281}
+{"topic": "metrics", "key": null, "value": {"name": "cpu-0179", "value": 97.875}, "headers": {}, "partition": 2, "offset": 3790, "timestamp": 1704068990}
+{"topic": "metrics", "key": null, "value": {"name": "memory-0180", "value": 82.5}, "headers": {}, "partition": 2, "offset": 3801, "timestamp": 1704069001}
+{"topic": "users", "key": "user-1-0181", "value": {"id": 1811, "name": "Alice-0181"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 2810}
+{"topic": "users", "key": "user-2-0182", "value": {"id": 1822, "name": "Bob-0182"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 2821}
+{"topic": "orders", "key": "order-1-0183", "value": {"orderId": 1930, "items": 1833, "total": 72.875}, "headers": {"contentType": "application/json", "traceId": "abc-0183"}, "partition": 1, "offset": 2330}
+{"topic": "orders", "key": "order-2-0184", "value": {"orderId": 1941, "items": 1841, "total": 48.0}, "headers": {"contentType": "application/json"}, "partition": 1, "offset": 2341}
+{"topic": "metrics", "key": null, "value": {"name": "cpu-0185", "value": 98.625}, "headers": {}, "partition": 2, "offset": 3850, "timestamp": 1704069050}
+{"topic": "metrics", "key": null, "value": {"name": "memory-0186", "value": 83.25}, "headers": {}, "partition": 2, "offset": 3861, "timestamp": 1704069061}
+{"topic": "users", "key": "user-1-0187", "value": {"id": 1871, "name": "Alice-0187"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 2870}
+{"topic": "users", "key": "user-2-0188", "value": {"id": 1882, "name": "Bob-0188"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 2881}
+{"topic": "orders", "key": "order-1-0189", "value": {"orderId": 1990, "items": 1893, "total": 73.625}, "headers": {"contentType": "application/json", "traceId": "abc-0189"}, "partition": 1, "offset": 2390}
+{"topic": "orders", "key": "order-2-0190", "value": {"orderId": 2001, "items": 1901, "total": 48.75}, "headers": {"contentType": "application/json"}, "partition": 1, "offset": 2401}
+{"topic": "metrics", "key": null, "value": {"name": "cpu-0191", "value": 99.375}, "headers": {}, "partition": 2, "offset": 3910, "timestamp": 1704069110}
+{"topic": "metrics", "key": null, "value": {"name": "memory-0192", "value": 84.0}, "headers": {}, "partition": 2, "offset": 3921, "timestamp": 1704069121}
+{"topic": "users", "key": "user-1-0193", "value": {"id": 1931, "name": "Alice-0193"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 2930}
+{"topic": "users", "key": "user-2-0194", "value": {"id": 1942, "name": "Bob-0194"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 2941}
+{"topic": "orders", "key": "order-1-0195", "value": {"orderId": 2050, "items": 1953, "total": 74.375}, "headers": {"contentType": "application/json", "traceId": "abc-0195"}, "partition": 1, "offset": 2450}
+{"topic": "orders", "key": "order-2-0196", "value": {"orderId": 2061, "items": 1961, "total": 49.5}, "headers": {"contentType": "application/json"}, "partition": 1, "offset": 2461}
+{"topic": "metrics", "key": null, "value": {"name": "cpu-0197", "value": 100.125}, "headers": {}, "partition": 2, "offset": 3970, "timestamp": 1704069170}
+{"topic": "metrics", "key": null, "value": {"name": "memory-0198", "value": 84.75}, "headers": {}, "partition": 2, "offset": 3981, "timestamp": 1704069181}
+{"topic": "users", "key": "user-1-0199", "value": {"id": 1991, "name": "Alice-0199"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 2990}
+{"topic": "users", "key": "user-2-0200", "value": {"id": 2002, "name": "Bob-0200"}, "headers": {"contentType": "application/json"}, "partition": 0, "offset": 3001}

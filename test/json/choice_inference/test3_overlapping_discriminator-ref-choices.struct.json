@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "choice",
+  "$extends": "#/definitions/DocumentBase",
+  "selector": "type",
+  "choices": {
+    "company": {
+      "type": {
+        "$ref": "#/definitions/company"
+      }
+    },
+    "person": {
+      "type": {
+        "$ref": "#/definitions/person"
+      }
+    }
+  },
+  "definitions": {
+    "DocumentBase": {
+      "abstract": true,
+      "type": "object",
+      "name": "DocumentBase",
+      "properties": {
+        "email": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "type": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "email",
+        "name"
+      ]
+    },
+    "company": {
+      "type": "object",
+      "name": "company",
+      "properties": {
+        "employees": {
+          "type": "integer"
+        },
+        "founded": {
+          "type": "integer"
+        },
+        "industry": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "employees"
+      ]
+    },
+    "person": {
+      "type": "object",
+      "name": "person",
+      "properties": {
+        "age": {
+          "type": "integer"
+        },
+        "phone": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase"
+    }
+  }
+}

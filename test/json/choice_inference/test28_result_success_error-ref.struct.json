@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "cached": {
+      "type": "boolean"
+    },
+    "data": {
+      "type": "object",
+      "name": "Document_data",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "orderId": {
+          "type": "integer"
+        },
+        "total": {
+          "type": "double"
+        },
+        "userId": {
+          "type": "integer"
+        }
+      }
+    },
+    "error": {
+      "type": "object",
+      "name": "Document_error",
+      "properties": {
+        "code": {
+          "type": "string"
+        },
+        "fields": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "message": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "code",
+        "message"
+      ]
+    },
+    "requestId": {
+      "type": "string"
+    },
+    "retryAfter": {
+      "type": "integer"
+    },
+    "success": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "requestId",
+    "success"
+  ]
+}

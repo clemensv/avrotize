@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "badge": {
+      "type": "integer"
+    },
+    "body": {
+      "type": "string"
+    },
+    "cc": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "channel": {
+      "type": "string"
+    },
+    "data": {
+      "type": "object",
+      "name": "Document_data",
+      "properties": {
+        "promo": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "promo"
+      ]
+    },
+    "deviceToken": {
+      "type": "string"
+    },
+    "from": {
+      "type": "string"
+    },
+    "headers": {
+      "type": "object",
+      "name": "Document_headers",
+      "properties": {
+        "X_Api_Key": {
+          "type": "string",
+          "altnames": {
+            "json": "X-Api-Key"
+          }
+        }
+      },
+      "required": [
+        "X_Api_Key"
+      ]
+    },
+    "icon_emoji": {
+      "type": "string"
+    },
+    "method": {
+      "type": "string"
+    },
+    "payload": {
+      "type": "object",
+      "name": "Document_payload",
+      "properties": {
+        "event": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "event"
+      ]
+    },
+    "sender": {
+      "type": "string"
+    },
+    "sound": {
+      "type": "string"
+    },
+    "subject": {
+      "type": "string"
+    },
+    "text": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "to": {
+      "type": "string"
+    },
+    "url": {
+      "type": "string"
+    },
+    "username": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "channel"
+  ]
+}

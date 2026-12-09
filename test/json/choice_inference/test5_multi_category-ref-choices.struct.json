@@ -1,0 +1,121 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "choice",
+  "$extends": "#/definitions/DocumentBase",
+  "selector": "category",
+  "choices": {
+    "clothing": {
+      "type": {
+        "$ref": "#/definitions/clothing"
+      }
+    },
+    "electronics": {
+      "type": {
+        "$ref": "#/definitions/electronics"
+      }
+    },
+    "food": {
+      "type": {
+        "$ref": "#/definitions/food"
+      }
+    }
+  },
+  "definitions": {
+    "DocumentBase": {
+      "abstract": true,
+      "type": "object",
+      "name": "DocumentBase",
+      "properties": {
+        "item": {
+          "type": "string"
+        },
+        "category": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "item"
+      ]
+    },
+    "clothing": {
+      "type": "object",
+      "name": "clothing",
+      "properties": {
+        "color": {
+          "type": "string"
+        },
+        "material": {
+          "type": "string"
+        },
+        "size": {
+          "type": "string"
+        },
+        "waterproof": {
+          "type": "boolean"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "material",
+        "size"
+      ]
+    },
+    "electronics": {
+      "type": "object",
+      "name": "electronics",
+      "properties": {
+        "brand": {
+          "type": "string"
+        },
+        "specs": {
+          "type": "object",
+          "name": "electronics_specs",
+          "properties": {
+            "color": {
+              "type": "string"
+            },
+            "cpu": {
+              "type": "string"
+            },
+            "ram": {
+              "type": "integer"
+            },
+            "screen": {
+              "type": "double"
+            },
+            "storage": {
+              "type": "integer"
+            }
+          }
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "brand",
+        "specs"
+      ]
+    },
+    "food": {
+      "type": "object",
+      "name": "food",
+      "properties": {
+        "organic": {
+          "type": "boolean"
+        },
+        "quantity": {
+          "type": "integer"
+        },
+        "unit": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "quantity",
+        "unit"
+      ]
+    }
+  }
+}

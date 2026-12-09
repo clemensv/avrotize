@@ -1,0 +1,217 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "choice",
+  "$extends": "#/definitions/DocumentBase",
+  "selector": "channel",
+  "choices": {
+    "#general": {
+      "type": {
+        "$ref": "#/definitions/_general"
+      }
+    },
+    "email": {
+      "type": {
+        "$ref": "#/definitions/email"
+      }
+    },
+    "push": {
+      "type": {
+        "$ref": "#/definitions/push"
+      }
+    },
+    "sms": {
+      "type": {
+        "$ref": "#/definitions/sms"
+      }
+    },
+    "webhook": {
+      "type": {
+        "$ref": "#/definitions/webhook"
+      }
+    }
+  },
+  "definitions": {
+    "DocumentBase": {
+      "abstract": true,
+      "type": "object",
+      "name": "DocumentBase",
+      "properties": {
+        "channel": {
+          "type": "string",
+          "enum": [
+            "#general",
+            "email",
+            "push",
+            "sms",
+            "webhook"
+          ]
+        }
+      }
+    },
+    "_general": {
+      "type": "object",
+      "name": "_general",
+      "properties": {
+        "icon_emoji": {
+          "type": "string"
+        },
+        "text": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "icon_emoji",
+        "text",
+        "username"
+      ]
+    },
+    "email": {
+      "type": "object",
+      "name": "email",
+      "properties": {
+        "body": {
+          "type": "string"
+        },
+        "cc": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "from": {
+          "type": "string"
+        },
+        "subject": {
+          "type": "string"
+        },
+        "to": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "body",
+        "from",
+        "subject",
+        "to"
+      ]
+    },
+    "push": {
+      "type": "object",
+      "name": "push",
+      "properties": {
+        "badge": {
+          "type": "integer"
+        },
+        "body": {
+          "type": "string"
+        },
+        "data": {
+          "type": "object",
+          "name": "push_data",
+          "properties": {
+            "promo": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "promo"
+          ]
+        },
+        "deviceToken": {
+          "type": "string"
+        },
+        "sound": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "badge",
+        "body",
+        "deviceToken",
+        "title"
+      ]
+    },
+    "sms": {
+      "type": "object",
+      "name": "sms",
+      "properties": {
+        "body": {
+          "type": "string"
+        },
+        "sender": {
+          "type": "string",
+          "enum": [
+            "MYAPP",
+            "ORDERS"
+          ]
+        },
+        "to": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "body",
+        "sender",
+        "to"
+      ]
+    },
+    "webhook": {
+      "type": "object",
+      "name": "webhook",
+      "properties": {
+        "headers": {
+          "type": "object",
+          "name": "webhook_headers",
+          "properties": {
+            "X_Api_Key": {
+              "type": "string",
+              "altnames": {
+                "json": "X-Api-Key"
+              }
+            }
+          },
+          "required": [
+            "X_Api_Key"
+          ]
+        },
+        "method": {
+          "type": "string"
+        },
+        "payload": {
+          "type": "object",
+          "name": "webhook_payload",
+          "properties": {
+            "event": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "event"
+          ]
+        },
+        "url": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "headers",
+        "method",
+        "payload",
+        "url"
+      ]
+    }
+  }
+}

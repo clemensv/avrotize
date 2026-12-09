@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "event": {
+      "type": "object",
+      "name": "Document_event",
+      "properties": {
+        "_type": {
+          "type": "string"
+        },
+        "foul": {
+          "type": "object",
+          "name": "Document_event_foul",
+          "properties": {
+            "severity": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "severity"
+          ]
+        },
+        "play": {
+          "type": "object",
+          "name": "Document_event_play",
+          "properties": {
+            "_subtype": {
+              "type": "string"
+            },
+            "destination": {
+              "type": "string"
+            },
+            "result": {
+              "type": "string"
+            },
+            "target": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "_subtype"
+          ]
+        }
+      },
+      "required": [
+        "_type"
+      ]
+    },
+    "id": {
+      "type": "integer"
+    }
+  },
+  "required": [
+    "event",
+    "id"
+  ]
+}

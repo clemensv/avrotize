@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "choice",
+  "$extends": "#/definitions/DocumentBase",
+  "selector": "type",
+  "choices": {
+    "domestic": {
+      "type": {
+        "$ref": "#/definitions/domestic"
+      }
+    },
+    "international": {
+      "type": {
+        "$ref": "#/definitions/international"
+      }
+    }
+  },
+  "definitions": {
+    "DocumentBase": {
+      "abstract": true,
+      "type": "object",
+      "name": "DocumentBase",
+      "properties": {
+        "carrier": {
+          "type": "string"
+        },
+        "cost": {
+          "type": "double"
+        },
+        "destination": {
+          "type": "string"
+        },
+        "id": {
+          "type": "integer"
+        },
+        "origin": {
+          "type": "string"
+        },
+        "weight": {
+          "type": "double"
+        },
+        "type": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "carrier",
+        "cost",
+        "destination",
+        "id",
+        "origin",
+        "weight"
+      ]
+    },
+    "domestic": {
+      "type": "object",
+      "name": "domestic",
+      "properties": {
+        "insurance": {
+          "type": "boolean"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase"
+    },
+    "international": {
+      "type": "object",
+      "name": "international",
+      "properties": {
+        "customsValue": {
+          "type": "double"
+        },
+        "dutiesPaid": {
+          "type": "boolean"
+        },
+        "hsCode": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "customsValue",
+        "hsCode"
+      ]
+    }
+  }
+}

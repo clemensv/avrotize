@@ -6,3 +6,195 @@
 {"source": "manual", "operator": "jane", "value": 50}
 {"source": "computed", "formula": "max(humid-*)", "result": 65, "inputs": ["humid-01"], "confidence": 0.99}
 {"source": "sensor", "device": "press-01", "reading": 1013.25, "unit": "hPa", "timestamp": "2024-01-01T10:00:05Z"}
+{"source": "sensor", "device": "temp-01-0009", "reading": 24.625, "unit": "C", "timestamp": "2024-01-01T10:00:00Z"}
+{"source": "sensor", "device": "temp-02-0010", "reading": 25.35, "unit": "C", "timestamp": "2024-01-01T10:00:01Z", "battery": 185}
+{"source": "manual", "operator": "john-0011", "value": 210, "notes": "Calibration check-0011"}
+{"source": "sensor", "device": "humid-01-0012", "reading": 185, "unit": "%", "timestamp": "2024-01-01T10:00:02Z"}
+{"source": "computed", "formula": "avg(temp-*)", "result": 25.425, "inputs": ["temp-01-0013", "temp-02-0013"]}
+{"source": "manual", "operator": "jane-0014", "value": 190}
+{"source": "computed", "formula": "max(humid-*)", "result": 215, "inputs": ["humid-01-0015"], "confidence": 0.99}
+{"source": "sensor", "device": "press-01-0016", "reading": 1015.25, "unit": "hPa", "timestamp": "2024-01-01T10:00:05Z"}
+{"source": "sensor", "device": "temp-01-0017", "reading": 25.625, "unit": "C", "timestamp": "2024-01-01T10:00:00Z"}
+{"source": "sensor", "device": "temp-02-0018", "reading": 26.35, "unit": "C", "timestamp": "2024-01-01T10:00:01Z", "battery": 265}
+{"source": "manual", "operator": "john-0019", "value": 290, "notes": "Calibration check-0019"}
+{"source": "sensor", "device": "humid-01-0020", "reading": 265, "unit": "%", "timestamp": "2024-01-01T10:00:02Z"}
+{"source": "computed", "formula": "avg(temp-*)", "result": 26.425, "inputs": ["temp-01-0021", "temp-02-0021"]}
+{"source": "manual", "operator": "jane-0022", "value": 270}
+{"source": "computed", "formula": "max(humid-*)", "result": 295, "inputs": ["humid-01-0023"], "confidence": 0.99}
+{"source": "sensor", "device": "press-01-0024", "reading": 1016.25, "unit": "hPa", "timestamp": "2024-01-01T10:00:05Z"}
+{"source": "sensor", "device": "temp-01-0025", "reading": 26.625, "unit": "C", "timestamp": "2024-01-01T10:00:00Z"}
+{"source": "sensor", "device": "temp-02-0026", "reading": 27.35, "unit": "C", "timestamp": "2024-01-01T10:00:01Z", "battery": 345}
+{"source": "manual", "operator": "john-0027", "value": 370, "notes": "Calibration check-0027"}
+{"source": "sensor", "device": "humid-01-0028", "reading": 345, "unit": "%", "timestamp": "2024-01-01T10:00:02Z"}
+{"source": "computed", "formula": "avg(temp-*)", "result": 27.425, "inputs": ["temp-01-0029", "temp-02-0029"]}
+{"source": "manual", "operator": "jane-0030", "value": 350}
+{"source": "computed", "formula": "max(humid-*)", "result": 375, "inputs": ["humid-01-0031"], "confidence": 0.99}
+{"source": "sensor", "device": "press-01-0032", "reading": 1017.25, "unit": "hPa", "timestamp": "2024-01-01T10:00:05Z"}
+{"source": "sensor", "device": "temp-01-0033", "reading": 27.625, "unit": "C", "timestamp": "2024-01-01T10:00:00Z"}
+{"source": "sensor", "device": "temp-02-0034", "reading": 28.35, "unit": "C", "timestamp": "2024-01-01T10:00:01Z", "battery": 425}
+{"source": "manual", "operator": "john-0035", "value": 450, "notes": "Calibration check-0035"}
+{"source": "sensor", "device": "humid-01-0036", "reading": 425, "unit": "%", "timestamp": "2024-01-01T10:00:02Z"}
+{"source": "computed", "formula": "avg(temp-*)", "result": 28.425, "inputs": ["temp-01-0037", "temp-02-0037"]}
+{"source": "manual", "operator": "jane-0038", "value": 430}
+{"source": "computed", "formula": "max(humid-*)", "result": 455, "inputs": ["humid-01-0039"], "confidence": 0.99}
+{"source": "sensor", "device": "press-01-0040", "reading": 1018.25, "unit": "hPa", "timestamp": "2024-01-01T10:00:05Z"}
+{"source": "sensor", "device": "temp-01-0041", "reading": 28.625, "unit": "C", "timestamp": "2024-01-01T10:00:00Z"}
+{"source": "sensor", "device": "temp-02-0042", "reading": 29.35, "unit": "C", "timestamp": "2024-01-01T10:00:01Z", "battery": 505}
+{"source": "manual", "operator": "john-0043", "value": 530, "notes": "Calibration check-0043"}
+{"source": "sensor", "device": "humid-01-0044", "reading": 505, "unit": "%", "timestamp": "2024-01-01T10:00:02Z"}
+{"source": "computed", "formula": "avg(temp-*)", "result": 29.425, "inputs": ["temp-01-0045", "temp-02-0045"]}
+{"source": "manual", "operator": "jane-0046", "value": 510}
+{"source": "computed", "formula": "max(humid-*)", "result": 535, "inputs": ["humid-01-0047"], "confidence": 0.99}
+{"source": "sensor", "device": "press-01-0048", "reading": 1019.25, "unit": "hPa", "timestamp": "2024-01-01T10:00:05Z"}
+{"source": "sensor", "device": "temp-01-0049", "reading": 29.625, "unit": "C", "timestamp": "2024-01-01T10:00:00Z"}
+{"source": "sensor", "device": "temp-02-0050", "reading": 30.35, "unit": "C", "timestamp": "2024-01-01T10:00:01Z", "battery": 585}
+{"source": "manual", "operator": "john-0051", "value": 610, "notes": "Calibration check-0051"}
+{"source": "sensor", "device": "humid-01-0052", "reading": 585, "unit": "%", "timestamp": "2024-01-01T10:00:02Z"}
+{"source": "computed", "formula": "avg(temp-*)", "result": 30.425, "inputs": ["temp-01-0053", "temp-02-0053"]}
+{"source": "manual", "operator": "jane-0054", "value": 590}
+{"source": "computed", "formula": "max(humid-*)", "result": 615, "inputs": ["humid-01-0055"], "confidence": 0.99}
+{"source": "sensor", "device": "press-01-0056", "reading": 1020.25, "unit": "hPa", "timestamp": "2024-01-01T10:00:05Z"}
+{"source": "sensor", "device": "temp-01-0057", "reading": 30.625, "unit": "C", "timestamp": "2024-01-01T10:00:00Z"}
+{"source": "sensor", "device": "temp-02-0058", "reading": 31.35, "unit": "C", "timestamp": "2024-01-01T10:00:01Z", "battery": 665}
+{"source": "manual", "operator": "john-0059", "value": 690, "notes": "Calibration check-0059"}
+{"source": "sensor", "device": "humid-01-0060", "reading": 665, "unit": "%", "timestamp": "2024-01-01T10:00:02Z"}
+{"source": "computed", "formula": "avg(temp-*)", "result": 31.425, "inputs": ["temp-01-0061", "temp-02-0061"]}
+{"source": "manual", "operator": "jane-0062", "value": 670}
+{"source": "computed", "formula": "max(humid-*)", "result": 695, "inputs": ["humid-01-0063"], "confidence": 0.99}
+{"source": "sensor", "device": "press-01-0064", "reading": 1021.25, "unit": "hPa", "timestamp": "2024-01-01T10:00:05Z"}
+{"source": "sensor", "device": "temp-01-0065", "reading": 31.625, "unit": "C", "timestamp": "2024-01-01T10:00:00Z"}
+{"source": "sensor", "device": "temp-02-0066", "reading": 32.35, "unit": "C", "timestamp": "2024-01-01T10:00:01Z", "battery": 745}
+{"source": "manual", "operator": "john-0067", "value": 770, "notes": "Calibration check-0067"}
+{"source": "sensor", "device": "humid-01-0068", "reading": 745, "unit": "%", "timestamp": "2024-01-01T10:00:02Z"}
+{"source": "computed", "formula": "avg(temp-*)", "result": 32.425, "inputs": ["temp-01-0069", "temp-02-0069"]}
+{"source": "manual", "operator": "jane-0070", "value": 750}
+{"source": "computed", "formula": "max(humid-*)", "result": 775, "inputs": ["humid-01-0071"], "confidence": 0.99}
+{"source": "sensor", "device": "press-01-0072", "reading": 1022.25, "unit": "hPa", "timestamp": "2024-01-01T10:00:05Z"}
+{"source": "sensor", "device": "temp-01-0073", "reading": 32.625, "unit": "C", "timestamp": "2024-01-01T10:00:00Z"}
+{"source": "sensor", "device": "temp-02-0074", "reading": 33.35, "unit": "C", "timestamp": "2024-01-01T10:00:01Z", "battery": 825}
+{"source": "manual", "operator": "john-0075", "value": 850, "notes": "Calibration check-0075"}
+{"source": "sensor", "device": "humid-01-0076", "reading": 825, "unit": "%", "timestamp": "2024-01-01T10:00:02Z"}
+{"source": "computed", "formula": "avg(temp-*)", "result": 33.425, "inputs": ["temp-01-0077", "temp-02-0077"]}
+{"source": "manual", "operator": "jane-0078", "value": 830}
+{"source": "computed", "formula": "max(humid-*)", "result": 855, "inputs": ["humid-01-0079"], "confidence": 0.99}
+{"source": "sensor", "device": "press-01-0080", "reading": 1023.25, "unit": "hPa", "timestamp": "2024-01-01T10:00:05Z"}
+{"source": "sensor", "device": "temp-01-0081", "reading": 33.625, "unit": "C", "timestamp": "2024-01-01T10:00:00Z"}
+{"source": "sensor", "device": "temp-02-0082", "reading": 34.35, "unit": "C", "timestamp": "2024-01-01T10:00:01Z", "battery": 905}
+{"source": "manual", "operator": "john-0083", "value": 930, "notes": "Calibration check-0083"}
+{"source": "sensor", "device": "humid-01-0084", "reading": 905, "unit": "%", "timestamp": "2024-01-01T10:00:02Z"}
+{"source": "computed", "formula": "avg(temp-*)", "result": 34.425, "inputs": ["temp-01-0085", "temp-02-0085"]}
+{"source": "manual", "operator": "jane-0086", "value": 910}
+{"source": "computed", "formula": "max(humid-*)", "result": 935, "inputs": ["humid-01-0087"], "confidence": 0.99}
+{"source": "sensor", "device": "press-01-0088", "reading": 1024.25, "unit": "hPa", "timestamp": "2024-01-01T10:00:05Z"}
+{"source": "sensor", "device": "temp-01-0089", "reading": 34.625, "unit": "C", "timestamp": "2024-01-01T10:00:00Z"}
+{"source": "sensor", "device": "temp-02-0090", "reading": 35.35, "unit": "C", "timestamp": "2024-01-01T10:00:01Z", "battery": 985}
+{"source": "manual", "operator": "john-0091", "value": 1010, "notes": "Calibration check-0091"}
+{"source": "sensor", "device": "humid-01-0092", "reading": 985, "unit": "%", "timestamp": "2024-01-01T10:00:02Z"}
+{"source": "computed", "formula": "avg(temp-*)", "result": 35.425, "inputs": ["temp-01-0093", "temp-02-0093"]}
+{"source": "manual", "operator": "jane-0094", "value": 990}
+{"source": "computed", "formula": "max(humid-*)", "result": 1015, "inputs": ["humid-01-0095"], "confidence": 0.99}
+{"source": "sensor", "device": "press-01-0096", "reading": 1025.25, "unit": "hPa", "timestamp": "2024-01-01T10:00:05Z"}
+{"source": "sensor", "device": "temp-01-0097", "reading": 35.625, "unit": "C", "timestamp": "2024-01-01T10:00:00Z"}
+{"source": "sensor", "device": "temp-02-0098", "reading": 36.35, "unit": "C", "timestamp": "2024-01-01T10:00:01Z", "battery": 1065}
+{"source": "manual", "operator": "john-0099", "value": 1090, "notes": "Calibration check-0099"}
+{"source": "sensor", "device": "humid-01-0100", "reading": 1065, "unit": "%", "timestamp": "2024-01-01T10:00:02Z"}
+{"source": "computed", "formula": "avg(temp-*)", "result": 36.425, "inputs": ["temp-01-0101", "temp-02-0101"]}
+{"source": "manual", "operator": "jane-0102", "value": 1070}
+{"source": "computed", "formula": "max(humid-*)", "result": 1095, "inputs": ["humid-01-0103"], "confidence": 0.99}
+{"source": "sensor", "device": "press-01-0104", "reading": 1026.25, "unit": "hPa", "timestamp": "2024-01-01T10:00:05Z"}
+{"source": "sensor", "device": "temp-01-0105", "reading": 36.625, "unit": "C", "timestamp": "2024-01-01T10:00:00Z"}
+{"source": "sensor", "device": "temp-02-0106", "reading": 37.35, "unit": "C", "timestamp": "2024-01-01T10:00:01Z", "battery": 1145}
+{"source": "manual", "operator": "john-0107", "value": 1170, "notes": "Calibration check-0107"}
+{"source": "sensor", "device": "humid-01-0108", "reading": 1145, "unit": "%", "timestamp": "2024-01-01T10:00:02Z"}
+{"source": "computed", "formula": "avg(temp-*)", "result": 37.425, "inputs": ["temp-01-0109", "temp-02-0109"]}
+{"source": "manual", "operator": "jane-0110", "value": 1150}
+{"source": "computed", "formula": "max(humid-*)", "result": 1175, "inputs": ["humid-01-0111"], "confidence": 0.99}
+{"source": "sensor", "device": "press-01-0112", "reading": 1027.25, "unit": "hPa", "timestamp": "2024-01-01T10:00:05Z"}
+{"source": "sensor", "device": "temp-01-0113", "reading": 37.625, "unit": "C", "timestamp": "2024-01-01T10:00:00Z"}
+{"source": "sensor", "device": "temp-02-0114", "reading": 38.35, "unit": "C", "timestamp": "2024-01-01T10:00:01Z", "battery": 1225}
+{"source": "manual", "operator": "john-0115", "value": 1250, "notes": "Calibration check-0115"}
+{"source": "sensor", "device": "humid-01-0116", "reading": 1225, "unit": "%", "timestamp": "2024-01-01T10:00:02Z"}
+{"source": "computed", "formula": "avg(temp-*)", "result": 38.425, "inputs": ["temp-01-0117", "temp-02-0117"]}
+{"source": "manual", "operator": "jane-0118", "value": 1230}
+{"source": "computed", "formula": "max(humid-*)", "result": 1255, "inputs": ["humid-01-0119"], "confidence": 0.99}
+{"source": "sensor", "device": "press-01-0120", "reading": 1028.25, "unit": "hPa", "timestamp": "2024-01-01T10:00:05Z"}
+{"source": "sensor", "device": "temp-01-0121", "reading": 38.625, "unit": "C", "timestamp": "2024-01-01T10:00:00Z"}
+{"source": "sensor", "device": "temp-02-0122", "reading": 39.35, "unit": "C", "timestamp": "2024-01-01T10:00:01Z", "battery": 1305}
+{"source": "manual", "operator": "john-0123", "value": 1330, "notes": "Calibration check-0123"}
+{"source": "sensor", "device": "humid-01-0124", "reading": 1305, "unit": "%", "timestamp": "2024-01-01T10:00:02Z"}
+{"source": "computed", "formula": "avg(temp-*)", "result": 39.425, "inputs": ["temp-01-0125", "temp-02-0125"]}
+{"source": "manual", "operator": "jane-0126", "value": 1310}
+{"source": "computed", "formula": "max(humid-*)", "result": 1335, "inputs": ["humid-01-0127"], "confidence": 0.99}
+{"source": "sensor", "device": "press-01-0128", "reading": 1029.25, "unit": "hPa", "timestamp": "2024-01-01T10:00:05Z"}
+{"source": "sensor", "device": "temp-01-0129", "reading": 39.625, "unit": "C", "timestamp": "2024-01-01T10:00:00Z"}
+{"source": "sensor", "device": "temp-02-0130", "reading": 40.35, "unit": "C", "timestamp": "2024-01-01T10:00:01Z", "battery": 1385}
+{"source": "manual", "operator": "john-0131", "value": 1410, "notes": "Calibration check-0131"}
+{"source": "sensor", "device": "humid-01-0132", "reading": 1385, "unit": "%", "timestamp": "2024-01-01T10:00:02Z"}
+{"source": "computed", "formula": "avg(temp-*)", "result": 40.425, "inputs": ["temp-01-0133", "temp-02-0133"]}
+{"source": "manual", "operator": "jane-0134", "value": 1390}
+{"source": "computed", "formula": "max(humid-*)", "result": 1415, "inputs": ["humid-01-0135"], "confidence": 0.99}
+{"source": "sensor", "device": "press-01-0136", "reading": 1030.25, "unit": "hPa", "timestamp": "2024-01-01T10:00:05Z"}
+{"source": "sensor", "device": "temp-01-0137", "reading": 40.625, "unit": "C", "timestamp": "2024-01-01T10:00:00Z"}
+{"source": "sensor", "device": "temp-02-0138", "reading": 41.35, "unit": "C", "timestamp": "2024-01-01T10:00:01Z", "battery": 1465}
+{"source": "manual", "operator": "john-0139", "value": 1490, "notes": "Calibration check-0139"}
+{"source": "sensor", "device": "humid-01-0140", "reading": 1465, "unit": "%", "timestamp": "2024-01-01T10:00:02Z"}
+{"source": "computed", "formula": "avg(temp-*)", "result": 41.425, "inputs": ["temp-01-0141", "temp-02-0141"]}
+{"source": "manual", "operator": "jane-0142", "value": 1470}
+{"source": "computed", "formula": "max(humid-*)", "result": 1495, "inputs": ["humid-01-0143"], "confidence": 0.99}
+{"source": "sensor", "device": "press-01-0144", "reading": 1031.25, "unit": "hPa", "timestamp": "2024-01-01T10:00:05Z"}
+{"source": "sensor", "device": "temp-01-0145", "reading": 41.625, "unit": "C", "timestamp": "2024-01-01T10:00:00Z"}
+{"source": "sensor", "device": "temp-02-0146", "reading": 42.35, "unit": "C", "timestamp": "2024-01-01T10:00:01Z", "battery": 1545}
+{"source": "manual", "operator": "john-0147", "value": 1570, "notes": "Calibration check-0147"}
+{"source": "sensor", "device": "humid-01-0148", "reading": 1545, "unit": "%", "timestamp": "2024-01-01T10:00:02Z"}
+{"source": "computed", "formula": "avg(temp-*)", "result": 42.425, "inputs": ["temp-01-0149", "temp-02-0149"]}
+{"source": "manual", "operator": "jane-0150", "value": 1550}
+{"source": "computed", "formula": "max(humid-*)", "result": 1575, "inputs": ["humid-01-0151"], "confidence": 0.99}
+{"source": "sensor", "device": "press-01-0152", "reading": 1032.25, "unit": "hPa", "timestamp": "2024-01-01T10:00:05Z"}
+{"source": "sensor", "device": "temp-01-0153", "reading": 42.625, "unit": "C", "timestamp": "2024-01-01T10:00:00Z"}
+{"source": "sensor", "device": "temp-02-0154", "reading": 43.35, "unit": "C", "timestamp": "2024-01-01T10:00:01Z", "battery": 1625}
+{"source": "manual", "operator": "john-0155", "value": 1650, "notes": "Calibration check-0155"}
+{"source": "sensor", "device": "humid-01-0156", "reading": 1625, "unit": "%", "timestamp": "2024-01-01T10:00:02Z"}
+{"source": "computed", "formula": "avg(temp-*)", "result": 43.425, "inputs": ["temp-01-0157", "temp-02-0157"]}
+{"source": "manual", "operator": "jane-0158", "value": 1630}
+{"source": "computed", "formula": "max(humid-*)", "result": 1655, "inputs": ["humid-01-0159"], "confidence": 0.99}
+{"source": "sensor", "device": "press-01-0160", "reading": 1033.25, "unit": "hPa", "timestamp": "2024-01-01T10:00:05Z"}
+{"source": "sensor", "device": "temp-01-0161", "reading": 43.625, "unit": "C", "timestamp": "2024-01-01T10:00:00Z"}
+{"source": "sensor", "device": "temp-02-0162", "reading": 44.35, "unit": "C", "timestamp": "2024-01-01T10:00:01Z", "battery": 1705}
+{"source": "manual", "operator": "john-0163", "value": 1730, "notes": "Calibration check-0163"}
+{"source": "sensor", "device": "humid-01-0164", "reading": 1705, "unit": "%", "timestamp": "2024-01-01T10:00:02Z"}
+{"source": "computed", "formula": "avg(temp-*)", "result": 44.425, "inputs": ["temp-01-0165", "temp-02-0165"]}
+{"source": "manual", "operator": "jane-0166", "value": 1710}
+{"source": "computed", "formula": "max(humid-*)", "result": 1735, "inputs": ["humid-01-0167"], "confidence": 0.99}
+{"source": "sensor", "device": "press-01-0168", "reading": 1034.25, "unit": "hPa", "timestamp": "2024-01-01T10:00:05Z"}
+{"source": "sensor", "device": "temp-01-0169", "reading": 44.625, "unit": "C", "timestamp": "2024-01-01T10:00:00Z"}
+{"source": "sensor", "device": "temp-02-0170", "reading": 45.35, "unit": "C", "timestamp": "2024-01-01T10:00:01Z", "battery": 1785}
+{"source": "manual", "operator": "john-0171", "value": 1810, "notes": "Calibration check-0171"}
+{"source": "sensor", "device": "humid-01-0172", "reading": 1785, "unit": "%", "timestamp": "2024-01-01T10:00:02Z"}
+{"source": "computed", "formula": "avg(temp-*)", "result": 45.425, "inputs": ["temp-01-0173", "temp-02-0173"]}
+{"source": "manual", "operator": "jane-0174", "value": 1790}
+{"source": "computed", "formula": "max(humid-*)", "result": 1815, "inputs": ["humid-01-0175"], "confidence": 0.99}
+{"source": "sensor", "device": "press-01-0176", "reading": 1035.25, "unit": "hPa", "timestamp": "2024-01-01T10:00:05Z"}
+{"source": "sensor", "device": "temp-01-0177", "reading": 45.625, "unit": "C", "timestamp": "2024-01-01T10:00:00Z"}
+{"source": "sensor", "device": "temp-02-0178", "reading": 46.35, "unit": "C", "timestamp": "2024-01-01T10:00:01Z", "battery": 1865}
+{"source": "manual", "operator": "john-0179", "value": 1890, "notes": "Calibration check-0179"}
+{"source": "sensor", "device": "humid-01-0180", "reading": 1865, "unit": "%", "timestamp": "2024-01-01T10:00:02Z"}
+{"source": "computed", "formula": "avg(temp-*)", "result": 46.425, "inputs": ["temp-01-0181", "temp-02-0181"]}
+{"source": "manual", "operator": "jane-0182", "value": 1870}
+{"source": "computed", "formula": "max(humid-*)", "result": 1895, "inputs": ["humid-01-0183"], "confidence": 0.99}
+{"source": "sensor", "device": "press-01-0184", "reading": 1036.25, "unit": "hPa", "timestamp": "2024-01-01T10:00:05Z"}
+{"source": "sensor", "device": "temp-01-0185", "reading": 46.625, "unit": "C", "timestamp": "2024-01-01T10:00:00Z"}
+{"source": "sensor", "device": "temp-02-0186", "reading": 47.35, "unit": "C", "timestamp": "2024-01-01T10:00:01Z", "battery": 1945}
+{"source": "manual", "operator": "john-0187", "value": 1970, "notes": "Calibration check-0187"}
+{"source": "sensor", "device": "humid-01-0188", "reading": 1945, "unit": "%", "timestamp": "2024-01-01T10:00:02Z"}
+{"source": "computed", "formula": "avg(temp-*)", "result": 47.425, "inputs": ["temp-01-0189", "temp-02-0189"]}
+{"source": "manual", "operator": "jane-0190", "value": 1950}
+{"source": "computed", "formula": "max(humid-*)", "result": 1975, "inputs": ["humid-01-0191"], "confidence": 0.99}
+{"source": "sensor", "device": "press-01-0192", "reading": 1037.25, "unit": "hPa", "timestamp": "2024-01-01T10:00:05Z"}
+{"source": "sensor", "device": "temp-01-0193", "reading": 47.625, "unit": "C", "timestamp": "2024-01-01T10:00:00Z"}
+{"source": "sensor", "device": "temp-02-0194", "reading": 48.35, "unit": "C", "timestamp": "2024-01-01T10:00:01Z", "battery": 2025}
+{"source": "manual", "operator": "john-0195", "value": 2050, "notes": "Calibration check-0195"}
+{"source": "sensor", "device": "humid-01-0196", "reading": 2025, "unit": "%", "timestamp": "2024-01-01T10:00:02Z"}
+{"source": "computed", "formula": "avg(temp-*)", "result": 48.425, "inputs": ["temp-01-0197", "temp-02-0197"]}
+{"source": "manual", "operator": "jane-0198", "value": 2030}
+{"source": "computed", "formula": "max(humid-*)", "result": 2055, "inputs": ["humid-01-0199"], "confidence": 0.99}
+{"source": "sensor", "device": "press-01-0200", "reading": 1038.25, "unit": "hPa", "timestamp": "2024-01-01T10:00:05Z"}

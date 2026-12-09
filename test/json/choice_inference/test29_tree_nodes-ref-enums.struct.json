@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "children": {
+      "type": "array",
+      "items": {
+        "type": "integer"
+      }
+    },
+    "dimensions": {
+      "type": "object",
+      "name": "Document_dimensions",
+      "properties": {
+        "h": {
+          "type": "integer"
+        },
+        "w": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "h",
+        "w"
+      ]
+    },
+    "id": {
+      "type": "integer"
+    },
+    "mimeType": {
+      "type": "string",
+      "enum": [
+        "application/json",
+        "image/png",
+        "text/plain"
+      ]
+    },
+    "name": {
+      "type": "string"
+    },
+    "nodeType": {
+      "type": "string",
+      "enum": [
+        "file",
+        "folder",
+        "symlink"
+      ]
+    },
+    "parent": {
+      "type": "integer"
+    },
+    "size": {
+      "type": "integer"
+    },
+    "target": {
+      "type": "integer"
+    }
+  },
+  "required": [
+    "id",
+    "name",
+    "nodeType"
+  ]
+}

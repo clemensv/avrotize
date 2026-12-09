@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "channel": {
+      "type": "string",
+      "enum": [
+        "general",
+        "random"
+      ]
+    },
+    "channels": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "general",
+          "random"
+        ]
+      }
+    },
+    "content": {
+      "type": "string"
+    },
+    "error": {
+      "type": "object",
+      "name": "Document_error",
+      "properties": {
+        "code": {
+          "type": "integer"
+        },
+        "message": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "code",
+        "message"
+      ]
+    },
+    "heartbeat": {
+      "type": "boolean"
+    },
+    "mentions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "opcode": {
+      "type": "integer"
+    },
+    "payload": {
+      "type": "object",
+      "name": "Document_payload",
+      "properties": {
+        "token": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "token"
+      ]
+    },
+    "retry": {
+      "type": "boolean"
+    },
+    "seq": {
+      "type": "integer"
+    },
+    "timestamp": {
+      "type": "integer"
+    }
+  },
+  "required": [
+    "opcode",
+    "seq",
+    "timestamp"
+  ]
+}

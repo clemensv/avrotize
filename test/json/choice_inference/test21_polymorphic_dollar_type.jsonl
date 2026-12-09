@@ -5,3 +5,196 @@
 {"$type": "com.example.Address", "street": "123 Main St", "city": "NYC", "zip": "10001"}
 {"$type": "com.example.Address", "street": "456 Oak Ave", "city": "LA", "zip": "90001", "apt": "4B"}
 {"$type": "com.example.PhoneNumber", "country": "+1", "number": "555-1234", "type": "mobile"}
+{"$type": "com.example.Person", "firstName": "Alice-0008", "lastName": "Smith-0008", "age": 26}
+{"$type": "com.example.Person", "firstName": "Bob-0009", "lastName": "Jones-0009", "age": 27, "title": "Dr"}
+{"$type": "com.example.Company", "name": "Acme Corp-0010", "taxId": "12-345-0010", "employees": 200}
+{"$type": "com.example.Company", "name": "BigCo-0011", "taxId": "67-890-0011", "employees": 5110, "public": true}
+{"$type": "com.example.Address", "street": "123 Main St-0012", "city": "NYC", "zip": "10001-0012"}
+{"$type": "com.example.Address", "street": "456 Oak Ave-0013", "city": "LA", "zip": "90001-0013", "apt": "4B-0013"}
+{"$type": "com.example.PhoneNumber", "country": "+1", "number": "555-1234-0014", "type": "mobile"}
+{"$type": "com.example.Person", "firstName": "Alice-0015", "lastName": "Smith-0015", "age": 33}
+{"$type": "com.example.Person", "firstName": "Bob-0016", "lastName": "Jones-0016", "age": 34, "title": "Dr"}
+{"$type": "com.example.Company", "name": "Acme Corp-0017", "taxId": "12-345-0017", "employees": 270}
+{"$type": "com.example.Company", "name": "BigCo-0018", "taxId": "67-890-0018", "employees": 5180, "public": true}
+{"$type": "com.example.Address", "street": "123 Main St-0019", "city": "NYC", "zip": "10001-0019"}
+{"$type": "com.example.Address", "street": "456 Oak Ave-0020", "city": "LA", "zip": "90001-0020", "apt": "4B-0020"}
+{"$type": "com.example.PhoneNumber", "country": "+1", "number": "555-1234-0021", "type": "mobile"}
+{"$type": "com.example.Person", "firstName": "Alice-0022", "lastName": "Smith-0022", "age": 40}
+{"$type": "com.example.Person", "firstName": "Bob-0023", "lastName": "Jones-0023", "age": 41, "title": "Dr"}
+{"$type": "com.example.Company", "name": "Acme Corp-0024", "taxId": "12-345-0024", "employees": 340}
+{"$type": "com.example.Company", "name": "BigCo-0025", "taxId": "67-890-0025", "employees": 5250, "public": true}
+{"$type": "com.example.Address", "street": "123 Main St-0026", "city": "NYC", "zip": "10001-0026"}
+{"$type": "com.example.Address", "street": "456 Oak Ave-0027", "city": "LA", "zip": "90001-0027", "apt": "4B-0027"}
+{"$type": "com.example.PhoneNumber", "country": "+1", "number": "555-1234-0028", "type": "mobile"}
+{"$type": "com.example.Person", "firstName": "Alice-0029", "lastName": "Smith-0029", "age": 47}
+{"$type": "com.example.Person", "firstName": "Bob-0030", "lastName": "Jones-0030", "age": 48, "title": "Dr"}
+{"$type": "com.example.Company", "name": "Acme Corp-0031", "taxId": "12-345-0031", "employees": 410}
+{"$type": "com.example.Company", "name": "BigCo-0032", "taxId": "67-890-0032", "employees": 5320, "public": true}
+{"$type": "com.example.Address", "street": "123 Main St-0033", "city": "NYC", "zip": "10001-0033"}
+{"$type": "com.example.Address", "street": "456 Oak Ave-0034", "city": "LA", "zip": "90001-0034", "apt": "4B-0034"}
+{"$type": "com.example.PhoneNumber", "country": "+1", "number": "555-1234-0035", "type": "mobile"}
+{"$type": "com.example.Person", "firstName": "Alice-0036", "lastName": "Smith-0036", "age": 54}
+{"$type": "com.example.Person", "firstName": "Bob-0037", "lastName": "Jones-0037", "age": 55, "title": "Dr"}
+{"$type": "com.example.Company", "name": "Acme Corp-0038", "taxId": "12-345-0038", "employees": 480}
+{"$type": "com.example.Company", "name": "BigCo-0039", "taxId": "67-890-0039", "employees": 5390, "public": true}
+{"$type": "com.example.Address", "street": "123 Main St-0040", "city": "NYC", "zip": "10001-0040"}
+{"$type": "com.example.Address", "street": "456 Oak Ave-0041", "city": "LA", "zip": "90001-0041", "apt": "4B-0041"}
+{"$type": "com.example.PhoneNumber", "country": "+1", "number": "555-1234-0042", "type": "mobile"}
+{"$type": "com.example.Person", "firstName": "Alice-0043", "lastName": "Smith-0043", "age": 61}
+{"$type": "com.example.Person", "firstName": "Bob-0044", "lastName": "Jones-0044", "age": 62, "title": "Dr"}
+{"$type": "com.example.Company", "name": "Acme Corp-0045", "taxId": "12-345-0045", "employees": 550}
+{"$type": "com.example.Company", "name": "BigCo-0046", "taxId": "67-890-0046", "employees": 5460, "public": true}
+{"$type": "com.example.Address", "street": "123 Main St-0047", "city": "NYC", "zip": "10001-0047"}
+{"$type": "com.example.Address", "street": "456 Oak Ave-0048", "city": "LA", "zip": "90001-0048", "apt": "4B-0048"}
+{"$type": "com.example.PhoneNumber", "country": "+1", "number": "555-1234-0049", "type": "mobile"}
+{"$type": "com.example.Person", "firstName": "Alice-0050", "lastName": "Smith-0050", "age": 68}
+{"$type": "com.example.Person", "firstName": "Bob-0051", "lastName": "Jones-0051", "age": 69, "title": "Dr"}
+{"$type": "com.example.Company", "name": "Acme Corp-0052", "taxId": "12-345-0052", "employees": 620}
+{"$type": "com.example.Company", "name": "BigCo-0053", "taxId": "67-890-0053", "employees": 5530, "public": true}
+{"$type": "com.example.Address", "street": "123 Main St-0054", "city": "NYC", "zip": "10001-0054"}
+{"$type": "com.example.Address", "street": "456 Oak Ave-0055", "city": "LA", "zip": "90001-0055", "apt": "4B-0055"}
+{"$type": "com.example.PhoneNumber", "country": "+1", "number": "555-1234-0056", "type": "mobile"}
+{"$type": "com.example.Person", "firstName": "Alice-0057", "lastName": "Smith-0057", "age": 75}
+{"$type": "com.example.Person", "firstName": "Bob-0058", "lastName": "Jones-0058", "age": 76, "title": "Dr"}
+{"$type": "com.example.Company", "name": "Acme Corp-0059", "taxId": "12-345-0059", "employees": 690}
+{"$type": "com.example.Company", "name": "BigCo-0060", "taxId": "67-890-0060", "employees": 5600, "public": true}
+{"$type": "com.example.Address", "street": "123 Main St-0061", "city": "NYC", "zip": "10001-0061"}
+{"$type": "com.example.Address", "street": "456 Oak Ave-0062", "city": "LA", "zip": "90001-0062", "apt": "4B-0062"}
+{"$type": "com.example.PhoneNumber", "country": "+1", "number": "555-1234-0063", "type": "mobile"}
+{"$type": "com.example.Person", "firstName": "Alice-0064", "lastName": "Smith-0064", "age": 82}
+{"$type": "com.example.Person", "firstName": "Bob-0065", "lastName": "Jones-0065", "age": 83, "title": "Dr"}
+{"$type": "com.example.Company", "name": "Acme Corp-0066", "taxId": "12-345-0066", "employees": 760}
+{"$type": "com.example.Company", "name": "BigCo-0067", "taxId": "67-890-0067", "employees": 5670, "public": true}
+{"$type": "com.example.Address", "street": "123 Main St-0068", "city": "NYC", "zip": "10001-0068"}
+{"$type": "com.example.Address", "street": "456 Oak Ave-0069", "city": "LA", "zip": "90001-0069", "apt": "4B-0069"}
+{"$type": "com.example.PhoneNumber", "country": "+1", "number": "555-1234-0070", "type": "mobile"}
+{"$type": "com.example.Person", "firstName": "Alice-0071", "lastName": "Smith-0071", "age": 19}
+{"$type": "com.example.Person", "firstName": "Bob-0072", "lastName": "Jones-0072", "age": 20, "title": "Dr"}
+{"$type": "com.example.Company", "name": "Acme Corp-0073", "taxId": "12-345-0073", "employees": 830}
+{"$type": "com.example.Company", "name": "BigCo-0074", "taxId": "67-890-0074", "employees": 5740, "public": true}
+{"$type": "com.example.Address", "street": "123 Main St-0075", "city": "NYC", "zip": "10001-0075"}
+{"$type": "com.example.Address", "street": "456 Oak Ave-0076", "city": "LA", "zip": "90001-0076", "apt": "4B-0076"}
+{"$type": "com.example.PhoneNumber", "country": "+1", "number": "555-1234-0077", "type": "mobile"}
+{"$type": "com.example.Person", "firstName": "Alice-0078", "lastName": "Smith-0078", "age": 26}
+{"$type": "com.example.Person", "firstName": "Bob-0079", "lastName": "Jones-0079", "age": 27, "title": "Dr"}
+{"$type": "com.example.Company", "name": "Acme Corp-0080", "taxId": "12-345-0080", "employees": 900}
+{"$type": "com.example.Company", "name": "BigCo-0081", "taxId": "67-890-0081", "employees": 5810, "public": true}
+{"$type": "com.example.Address", "street": "123 Main St-0082", "city": "NYC", "zip": "10001-0082"}
+{"$type": "com.example.Address", "street": "456 Oak Ave-0083", "city": "LA", "zip": "90001-0083", "apt": "4B-0083"}
+{"$type": "com.example.PhoneNumber", "country": "+1", "number": "555-1234-0084", "type": "mobile"}
+{"$type": "com.example.Person", "firstName": "Alice-0085", "lastName": "Smith-0085", "age": 33}
+{"$type": "com.example.Person", "firstName": "Bob-0086", "lastName": "Jones-0086", "age": 34, "title": "Dr"}
+{"$type": "com.example.Company", "name": "Acme Corp-0087", "taxId": "12-345-0087", "employees": 970}
+{"$type": "com.example.Company", "name": "BigCo-0088", "taxId": "67-890-0088", "employees": 5880, "public": true}
+{"$type": "com.example.Address", "street": "123 Main St-0089", "city": "NYC", "zip": "10001-0089"}
+{"$type": "com.example.Address", "street": "456 Oak Ave-0090", "city": "LA", "zip": "90001-0090", "apt": "4B-0090"}
+{"$type": "com.example.PhoneNumber", "country": "+1", "number": "555-1234-0091", "type": "mobile"}
+{"$type": "com.example.Person", "firstName": "Alice-0092", "lastName": "Smith-0092", "age": 40}
+{"$type": "com.example.Person", "firstName": "Bob-0093", "lastName": "Jones-0093", "age": 41, "title": "Dr"}
+{"$type": "com.example.Company", "name": "Acme Corp-0094", "taxId": "12-345-0094", "employees": 1040}
+{"$type": "com.example.Company", "name": "BigCo-0095", "taxId": "67-890-0095", "employees": 5950, "public": true}
+{"$type": "com.example.Address", "street": "123 Main St-0096", "city": "NYC", "zip": "10001-0096"}
+{"$type": "com.example.Address", "street": "456 Oak Ave-0097", "city": "LA", "zip": "90001-0097", "apt": "4B-0097"}
+{"$type": "com.example.PhoneNumber", "country": "+1", "number": "555-1234-0098", "type": "mobile"}
+{"$type": "com.example.Person", "firstName": "Alice-0099", "lastName": "Smith-0099", "age": 47}
+{"$type": "com.example.Person", "firstName": "Bob-0100", "lastName": "Jones-0100", "age": 48, "title": "Dr"}
+{"$type": "com.example.Company", "name": "Acme Corp-0101", "taxId": "12-345-0101", "employees": 1110}
+{"$type": "com.example.Company", "name": "BigCo-0102", "taxId": "67-890-0102", "employees": 6020, "public": true}
+{"$type": "com.example.Address", "street": "123 Main St-0103", "city": "NYC", "zip": "10001-0103"}
+{"$type": "com.example.Address", "street": "456 Oak Ave-0104", "city": "LA", "zip": "90001-0104", "apt": "4B-0104"}
+{"$type": "com.example.PhoneNumber", "country": "+1", "number": "555-1234-0105", "type": "mobile"}
+{"$type": "com.example.Person", "firstName": "Alice-0106", "lastName": "Smith-0106", "age": 54}
+{"$type": "com.example.Person", "firstName": "Bob-0107", "lastName": "Jones-0107", "age": 55, "title": "Dr"}
+{"$type": "com.example.Company", "name": "Acme Corp-0108", "taxId": "12-345-0108", "employees": 1180}
+{"$type": "com.example.Company", "name": "BigCo-0109", "taxId": "67-890-0109", "employees": 6090, "public": true}
+{"$type": "com.example.Address", "street": "123 Main St-0110", "city": "NYC", "zip": "10001-0110"}
+{"$type": "com.example.Address", "street": "456 Oak Ave-0111", "city": "LA", "zip": "90001-0111", "apt": "4B-0111"}
+{"$type": "com.example.PhoneNumber", "country": "+1", "number": "555-1234-0112", "type": "mobile"}
+{"$type": "com.example.Person", "firstName": "Alice-0113", "lastName": "Smith-0113", "age": 61}
+{"$type": "com.example.Person", "firstName": "Bob-0114", "lastName": "Jones-0114", "age": 62, "title": "Dr"}
+{"$type": "com.example.Company", "name": "Acme Corp-0115", "taxId": "12-345-0115", "employees": 1250}
+{"$type": "com.example.Company", "name": "BigCo-0116", "taxId": "67-890-0116", "employees": 6160, "public": true}
+{"$type": "com.example.Address", "street": "123 Main St-0117", "city": "NYC", "zip": "10001-0117"}
+{"$type": "com.example.Address", "street": "456 Oak Ave-0118", "city": "LA", "zip": "90001-0118", "apt": "4B-0118"}
+{"$type": "com.example.PhoneNumber", "country": "+1", "number": "555-1234-0119", "type": "mobile"}
+{"$type": "com.example.Person", "firstName": "Alice-0120", "lastName": "Smith-0120", "age": 68}
+{"$type": "com.example.Person", "firstName": "Bob-0121", "lastName": "Jones-0121", "age": 69, "title": "Dr"}
+{"$type": "com.example.Company", "name": "Acme Corp-0122", "taxId": "12-345-0122", "employees": 1320}
+{"$type": "com.example.Company", "name": "BigCo-0123", "taxId": "67-890-0123", "employees": 6230, "public": true}
+{"$type": "com.example.Address", "street": "123 Main St-0124", "city": "NYC", "zip": "10001-0124"}
+{"$type": "com.example.Address", "street": "456 Oak Ave-0125", "city": "LA", "zip": "90001-0125", "apt": "4B-0125"}
+{"$type": "com.example.PhoneNumber", "country": "+1", "number": "555-1234-0126", "type": "mobile"}
+{"$type": "com.example.Person", "firstName": "Alice-0127", "lastName": "Smith-0127", "age": 75}
+{"$type": "com.example.Person", "firstName": "Bob-0128", "lastName": "Jones-0128", "age": 76, "title": "Dr"}
+{"$type": "com.example.Company", "name": "Acme Corp-0129", "taxId": "12-345-0129", "employees": 1390}
+{"$type": "com.example.Company", "name": "BigCo-0130", "taxId": "67-890-0130", "employees": 6300, "public": true}
+{"$type": "com.example.Address", "street": "123 Main St-0131", "city": "NYC", "zip": "10001-0131"}
+{"$type": "com.example.Address", "street": "456 Oak Ave-0132", "city": "LA", "zip": "90001-0132", "apt": "4B-0132"}
+{"$type": "com.example.PhoneNumber", "country": "+1", "number": "555-1234-0133", "type": "mobile"}
+{"$type": "com.example.Person", "firstName": "Alice-0134", "lastName": "Smith-0134", "age": 82}
+{"$type": "com.example.Person", "firstName": "Bob-0135", "lastName": "Jones-0135", "age": 83, "title": "Dr"}
+{"$type": "com.example.Company", "name": "Acme Corp-0136", "taxId": "12-345-0136", "employees": 1460}
+{"$type": "com.example.Company", "name": "BigCo-0137", "taxId": "67-890-0137", "employees": 6370, "public": true}
+{"$type": "com.example.Address", "street": "123 Main St-0138", "city": "NYC", "zip": "10001-0138"}
+{"$type": "com.example.Address", "street": "456 Oak Ave-0139", "city": "LA", "zip": "90001-0139", "apt": "4B-0139"}
+{"$type": "com.example.PhoneNumber", "country": "+1", "number": "555-1234-0140", "type": "mobile"}
+{"$type": "com.example.Person", "firstName": "Alice-0141", "lastName": "Smith-0141", "age": 19}
+{"$type": "com.example.Person", "firstName": "Bob-0142", "lastName": "Jones-0142", "age": 20, "title": "Dr"}
+{"$type": "com.example.Company", "name": "Acme Corp-0143", "taxId": "12-345-0143", "employees": 1530}
+{"$type": "com.example.Company", "name": "BigCo-0144", "taxId": "67-890-0144", "employees": 6440, "public": true}
+{"$type": "com.example.Address", "street": "123 Main St-0145", "city": "NYC", "zip": "10001-0145"}
+{"$type": "com.example.Address", "street": "456 Oak Ave-0146", "city": "LA", "zip": "90001-0146", "apt": "4B-0146"}
+{"$type": "com.example.PhoneNumber", "country": "+1", "number": "555-1234-0147", "type": "mobile"}
+{"$type": "com.example.Person", "firstName": "Alice-0148", "lastName": "Smith-0148", "age": 26}
+{"$type": "com.example.Person", "firstName": "Bob-0149", "lastName": "Jones-0149", "age": 27, "title": "Dr"}
+{"$type": "com.example.Company", "name": "Acme Corp-0150", "taxId": "12-345-0150", "employees": 1600}
+{"$type": "com.example.Company", "name": "BigCo-0151", "taxId": "67-890-0151", "employees": 6510, "public": true}
+{"$type": "com.example.Address", "street": "123 Main St-0152", "city": "NYC", "zip": "10001-0152"}
+{"$type": "com.example.Address", "street": "456 Oak Ave-0153", "city": "LA", "zip": "90001-0153", "apt": "4B-0153"}
+{"$type": "com.example.PhoneNumber", "country": "+1", "number": "555-1234-0154", "type": "mobile"}
+{"$type": "com.example.Person", "firstName": "Alice-0155", "lastName": "Smith-0155", "age": 33}
+{"$type": "com.example.Person", "firstName": "Bob-0156", "lastName": "Jones-0156", "age": 34, "title": "Dr"}
+{"$type": "com.example.Company", "name": "Acme Corp-0157", "taxId": "12-345-0157", "employees": 1670}
+{"$type": "com.example.Company", "name": "BigCo-0158", "taxId": "67-890-0158", "employees": 6580, "public": true}
+{"$type": "com.example.Address", "street": "123 Main St-0159", "city": "NYC", "zip": "10001-0159"}
+{"$type": "com.example.Address", "street": "456 Oak Ave-0160", "city": "LA", "zip": "90001-0160", "apt": "4B-0160"}
+{"$type": "com.example.PhoneNumber", "country": "+1", "number": "555-1234-0161", "type": "mobile"}
+{"$type": "com.example.Person", "firstName": "Alice-0162", "lastName": "Smith-0162", "age": 40}
+{"$type": "com.example.Person", "firstName": "Bob-0163", "lastName": "Jones-0163", "age": 41, "title": "Dr"}
+{"$type": "com.example.Company", "name": "Acme Corp-0164", "taxId": "12-345-0164", "employees": 1740}
+{"$type": "com.example.Company", "name": "BigCo-0165", "taxId": "67-890-0165", "employees": 6650, "public": true}
+{"$type": "com.example.Address", "street": "123 Main St-0166", "city": "NYC", "zip": "10001-0166"}
+{"$type": "com.example.Address", "street": "456 Oak Ave-0167", "city": "LA", "zip": "90001-0167", "apt": "4B-0167"}
+{"$type": "com.example.PhoneNumber", "country": "+1", "number": "555-1234-0168", "type": "mobile"}
+{"$type": "com.example.Person", "firstName": "Alice-0169", "lastName": "Smith-0169", "age": 47}
+{"$type": "com.example.Person", "firstName": "Bob-0170", "lastName": "Jones-0170", "age": 48, "title": "Dr"}
+{"$type": "com.example.Company", "name": "Acme Corp-0171", "taxId": "12-345-0171", "employees": 1810}
+{"$type": "com.example.Company", "name": "BigCo-0172", "taxId": "67-890-0172", "employees": 6720, "public": true}
+{"$type": "com.example.Address", "street": "123 Main St-0173", "city": "NYC", "zip": "10001-0173"}
+{"$type": "com.example.Address", "street": "456 Oak Ave-0174", "city": "LA", "zip": "90001-0174", "apt": "4B-0174"}
+{"$type": "com.example.PhoneNumber", "country": "+1", "number": "555-1234-0175", "type": "mobile"}
+{"$type": "com.example.Person", "firstName": "Alice-0176", "lastName": "Smith-0176", "age": 54}
+{"$type": "com.example.Person", "firstName": "Bob-0177", "lastName": "Jones-0177", "age": 55, "title": "Dr"}
+{"$type": "com.example.Company", "name": "Acme Corp-0178", "taxId": "12-345-0178", "employees": 1880}
+{"$type": "com.example.Company", "name": "BigCo-0179", "taxId": "67-890-0179", "employees": 6790, "public": true}
+{"$type": "com.example.Address", "street": "123 Main St-0180", "city": "NYC", "zip": "10001-0180"}
+{"$type": "com.example.Address", "street": "456 Oak Ave-0181", "city": "LA", "zip": "90001-0181", "apt": "4B-0181"}
+{"$type": "com.example.PhoneNumber", "country": "+1", "number": "555-1234-0182", "type": "mobile"}
+{"$type": "com.example.Person", "firstName": "Alice-0183", "lastName": "Smith-0183", "age": 61}
+{"$type": "com.example.Person", "firstName": "Bob-0184", "lastName": "Jones-0184", "age": 62, "title": "Dr"}
+{"$type": "com.example.Company", "name": "Acme Corp-0185", "taxId": "12-345-0185", "employees": 1950}
+{"$type": "com.example.Company", "name": "BigCo-0186", "taxId": "67-890-0186", "employees": 6860, "public": true}
+{"$type": "com.example.Address", "street": "123 Main St-0187", "city": "NYC", "zip": "10001-0187"}
+{"$type": "com.example.Address", "street": "456 Oak Ave-0188", "city": "LA", "zip": "90001-0188", "apt": "4B-0188"}
+{"$type": "com.example.PhoneNumber", "country": "+1", "number": "555-1234-0189", "type": "mobile"}
+{"$type": "com.example.Person", "firstName": "Alice-0190", "lastName": "Smith-0190", "age": 68}
+{"$type": "com.example.Person", "firstName": "Bob-0191", "lastName": "Jones-0191", "age": 69, "title": "Dr"}
+{"$type": "com.example.Company", "name": "Acme Corp-0192", "taxId": "12-345-0192", "employees": 2020}
+{"$type": "com.example.Company", "name": "BigCo-0193", "taxId": "67-890-0193", "employees": 6930, "public": true}
+{"$type": "com.example.Address", "street": "123 Main St-0194", "city": "NYC", "zip": "10001-0194"}
+{"$type": "com.example.Address", "street": "456 Oak Ave-0195", "city": "LA", "zip": "90001-0195", "apt": "4B-0195"}
+{"$type": "com.example.PhoneNumber", "country": "+1", "number": "555-1234-0196", "type": "mobile"}
+{"$type": "com.example.Person", "firstName": "Alice-0197", "lastName": "Smith-0197", "age": 75}
+{"$type": "com.example.Person", "firstName": "Bob-0198", "lastName": "Jones-0198", "age": 76, "title": "Dr"}
+{"$type": "com.example.Company", "name": "Acme Corp-0199", "taxId": "12-345-0199", "employees": 2090}
+{"$type": "com.example.Company", "name": "BigCo-0200", "taxId": "67-890-0200", "employees": 7000, "public": true}

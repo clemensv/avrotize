@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "data": {
+      "type": "object",
+      "name": "Document_data",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          }
+        },
+        "key": {
+          "type": "string"
+        }
+      }
+    },
+    "delimiter": {
+      "type": "string",
+      "enum": [
+        ",",
+        ";"
+      ]
+    },
+    "encoding": {
+      "type": "string"
+    },
+    "format": {
+      "type": "string",
+      "enum": [
+        "csv",
+        "json",
+        "xml"
+      ]
+    },
+    "headers": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "namespace": {
+      "type": "string"
+    },
+    "quoteChar": {
+      "type": "string"
+    },
+    "root": {
+      "type": "string"
+    },
+    "schema": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "format",
+    "version"
+  ]
+}

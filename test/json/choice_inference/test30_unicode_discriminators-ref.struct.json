@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "__": {
+      "type": "boolean",
+      "altnames": {
+        "json": "\u4e0a\u5e02"
+      }
+    },
+    "___1": {
+      "type": "string",
+      "altnames": {
+        "json": "\u540d\u5b57"
+      }
+    },
+    "___2": {
+      "type": "string",
+      "altnames": {
+        "json": "\u540d\u79f0"
+      }
+    },
+    "___": {
+      "type": "integer",
+      "altnames": {
+        "json": "\u5458\u5de5\u6570"
+      }
+    },
+    "___3": {
+      "type": "string",
+      "altnames": {
+        "json": "\u57ce\u5e02"
+      }
+    },
+    "___4": {
+      "type": "integer",
+      "altnames": {
+        "json": "\u5e74\u9f84"
+      }
+    },
+    "___5": {
+      "type": "string",
+      "altnames": {
+        "json": "\u7535\u8bdd"
+      }
+    },
+    "___6": {
+      "type": "string",
+      "altnames": {
+        "json": "\u7c7b\u578b"
+      }
+    },
+    "___7": {
+      "type": "string",
+      "altnames": {
+        "json": "\u8857\u9053"
+      }
+    }
+  },
+  "required": [
+    "___6"
+  ]
+}

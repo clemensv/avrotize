@@ -1,0 +1,124 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "choice",
+  "$extends": "#/definitions/DocumentBase",
+  "selector": "event_type",
+  "choices": {
+    "order_placed": {
+      "type": {
+        "$ref": "#/definitions/order_placed"
+      }
+    },
+    "payment_received": {
+      "type": {
+        "$ref": "#/definitions/payment_received"
+      }
+    },
+    "user_created": {
+      "type": {
+        "$ref": "#/definitions/user_created"
+      }
+    }
+  },
+  "definitions": {
+    "DocumentBase": {
+      "abstract": true,
+      "type": "object",
+      "name": "DocumentBase",
+      "properties": {
+        "event_type": {
+          "type": "string"
+        }
+      }
+    },
+    "order_placed": {
+      "type": "object",
+      "name": "order_placed",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "name": "order_placed_items",
+            "properties": {
+              "qty": {
+                "type": "integer"
+              },
+              "sku": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "qty",
+              "sku"
+            ]
+          }
+        },
+        "order_id": {
+          "type": "string"
+        },
+        "total": {
+          "type": "double"
+        },
+        "user_id": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "items",
+        "order_id",
+        "total",
+        "user_id"
+      ]
+    },
+    "payment_received": {
+      "type": "object",
+      "name": "payment_received",
+      "properties": {
+        "amount": {
+          "type": "double"
+        },
+        "method": {
+          "type": "string"
+        },
+        "order_id": {
+          "type": "string"
+        },
+        "payment_id": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "amount",
+        "method",
+        "order_id",
+        "payment_id"
+      ]
+    },
+    "user_created": {
+      "type": "object",
+      "name": "user_created",
+      "properties": {
+        "created_at": {
+          "type": "datetime"
+        },
+        "email": {
+          "type": "string"
+        },
+        "user_id": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "created_at",
+        "email",
+        "user_id"
+      ]
+    }
+  }
+}

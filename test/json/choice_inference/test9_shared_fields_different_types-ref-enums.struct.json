@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "_type": {
+      "type": "string",
+      "enum": [
+        "group",
+        "permission",
+        "user"
+      ]
+    },
+    "budget": {
+      "type": "integer"
+    },
+    "conditions": {
+      "type": "object",
+      "name": "Document_conditions",
+      "properties": {
+        "owner": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "owner"
+      ]
+    },
+    "email": {
+      "type": "string"
+    },
+    "id": {
+      "type": "integer"
+    },
+    "manager": {
+      "type": "integer"
+    },
+    "members": {
+      "type": "array",
+      "items": {
+        "type": "integer"
+      }
+    },
+    "name": {
+      "type": "string"
+    },
+    "resource": {
+      "type": "string"
+    },
+    "role": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "_type",
+    "id",
+    "name"
+  ]
+}

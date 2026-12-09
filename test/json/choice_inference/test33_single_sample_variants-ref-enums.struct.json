@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "amount": {
+      "type": "double"
+    },
+    "creditNumber": {
+      "type": "string"
+    },
+    "dueDate": {
+      "type": "date"
+    },
+    "expiresAt": {
+      "type": "date"
+    },
+    "invoiceNumber": {
+      "type": "string"
+    },
+    "items": {
+      "type": "integer"
+    },
+    "method": {
+      "type": "string"
+    },
+    "orderNumber": {
+      "type": "string"
+    },
+    "originalInvoice": {
+      "type": "string"
+    },
+    "paidDate": {
+      "type": "date"
+    },
+    "quoteNumber": {
+      "type": "string"
+    },
+    "reason": {
+      "type": "string"
+    },
+    "receiptNumber": {
+      "type": "string"
+    },
+    "recordType": {
+      "type": "string",
+      "enum": [
+        "credit",
+        "invoice",
+        "order",
+        "quote",
+        "receipt",
+        "refund"
+      ]
+    },
+    "refundNumber": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string"
+    },
+    "validUntil": {
+      "type": "date"
+    }
+  },
+  "required": [
+    "amount",
+    "recordType"
+  ]
+}

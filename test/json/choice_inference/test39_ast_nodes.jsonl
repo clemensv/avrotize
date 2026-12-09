@@ -8,3 +8,193 @@
 {"nodeKind": "ReturnStatement", "argument": {"type": "Literal", "value": 42}}
 {"nodeKind": "ReturnStatement", "argument": null}
 {"nodeKind": "BinaryExpression", "operator": "+", "left": {"type": "Identifier"}, "right": {"type": "Literal"}}
+{"nodeKind": "Program", "body": [111, 112, 113], "sourceType": "module"}
+{"nodeKind": "FunctionDeclaration", "id": {"name": "foo-0012"}, "params": [], "body": {"type": "BlockStatement"}, "async": false}
+{"nodeKind": "FunctionDeclaration", "id": {"name": "bar-0013"}, "params": [{"name": "x-0013"}], "body": {"type": "BlockStatement"}, "async": true, "generator": true}
+{"nodeKind": "VariableDeclaration", "declarations": [{"id": "x-0014", "init": 182}], "kind": "const"}
+{"nodeKind": "VariableDeclaration", "declarations": [{"id": "y-0015", "init": "hello-0015"}], "kind": "let"}
+{"nodeKind": "IfStatement", "test": {"type": "Identifier"}, "consequent": {"type": "BlockStatement"}, "alternate": null}
+{"nodeKind": "IfStatement", "test": {"type": "BinaryExpression"}, "consequent": {"type": "BlockStatement"}, "alternate": {"type": "IfStatement"}}
+{"nodeKind": "ReturnStatement", "argument": {"type": "Literal", "value": 222}}
+{"nodeKind": "ReturnStatement", "argument": null}
+{"nodeKind": "BinaryExpression", "operator": "+", "left": {"type": "Identifier"}, "right": {"type": "Literal"}}
+{"nodeKind": "Program", "body": [211, 212, 213], "sourceType": "module"}
+{"nodeKind": "FunctionDeclaration", "id": {"name": "foo-0022"}, "params": [], "body": {"type": "BlockStatement"}, "async": false}
+{"nodeKind": "FunctionDeclaration", "id": {"name": "bar-0023"}, "params": [{"name": "x-0023"}], "body": {"type": "BlockStatement"}, "async": true, "generator": true}
+{"nodeKind": "VariableDeclaration", "declarations": [{"id": "x-0024", "init": 282}], "kind": "const"}
+{"nodeKind": "VariableDeclaration", "declarations": [{"id": "y-0025", "init": "hello-0025"}], "kind": "let"}
+{"nodeKind": "IfStatement", "test": {"type": "Identifier"}, "consequent": {"type": "BlockStatement"}, "alternate": null}
+{"nodeKind": "IfStatement", "test": {"type": "BinaryExpression"}, "consequent": {"type": "BlockStatement"}, "alternate": {"type": "IfStatement"}}
+{"nodeKind": "ReturnStatement", "argument": {"type": "Literal", "value": 322}}
+{"nodeKind": "ReturnStatement", "argument": null}
+{"nodeKind": "BinaryExpression", "operator": "+", "left": {"type": "Identifier"}, "right": {"type": "Literal"}}
+{"nodeKind": "Program", "body": [311, 312, 313], "sourceType": "module"}
+{"nodeKind": "FunctionDeclaration", "id": {"name": "foo-0032"}, "params": [], "body": {"type": "BlockStatement"}, "async": false}
+{"nodeKind": "FunctionDeclaration", "id": {"name": "bar-0033"}, "params": [{"name": "x-0033"}], "body": {"type": "BlockStatement"}, "async": true, "generator": true}
+{"nodeKind": "VariableDeclaration", "declarations": [{"id": "x-0034", "init": 382}], "kind": "const"}
+{"nodeKind": "VariableDeclaration", "declarations": [{"id": "y-0035", "init": "hello-0035"}], "kind": "let"}
+{"nodeKind": "IfStatement", "test": {"type": "Identifier"}, "consequent": {"type": "BlockStatement"}, "alternate": null}
+{"nodeKind": "IfStatement", "test": {"type": "BinaryExpression"}, "consequent": {"type": "BlockStatement"}, "alternate": {"type": "IfStatement"}}
+{"nodeKind": "ReturnStatement", "argument": {"type": "Literal", "value": 422}}
+{"nodeKind": "ReturnStatement", "argument": null}
+{"nodeKind": "BinaryExpression", "operator": "+", "left": {"type": "Identifier"}, "right": {"type": "Literal"}}
+{"nodeKind": "Program", "body": [411, 412, 413], "sourceType": "module"}
+{"nodeKind": "FunctionDeclaration", "id": {"name": "foo-0042"}, "params": [], "body": {"type": "BlockStatement"}, "async": false}
+{"nodeKind": "FunctionDeclaration", "id": {"name": "bar-0043"}, "params": [{"name": "x-0043"}], "body": {"type": "BlockStatement"}, "async": true, "generator": true}
+{"nodeKind": "VariableDeclaration", "declarations": [{"id": "x-0044", "init": 482}], "kind": "const"}
+{"nodeKind": "VariableDeclaration", "declarations": [{"id": "y-0045", "init": "hello-0045"}], "kind": "let"}
+{"nodeKind": "IfStatement", "test": {"type": "Identifier"}, "consequent": {"type": "BlockStatement"}, "alternate": null}
+{"nodeKind": "IfStatement", "test": {"type": "BinaryExpression"}, "consequent": {"type": "BlockStatement"}, "alternate": {"type": "IfStatement"}}
+{"nodeKind": "ReturnStatement", "argument": {"type": "Literal", "value": 522}}
+{"nodeKind": "ReturnStatement", "argument": null}
+{"nodeKind": "BinaryExpression", "operator": "+", "left": {"type": "Identifier"}, "right": {"type": "Literal"}}
+{"nodeKind": "Program", "body": [511, 512, 513], "sourceType": "module"}
+{"nodeKind": "FunctionDeclaration", "id": {"name": "foo-0052"}, "params": [], "body": {"type": "BlockStatement"}, "async": false}
+{"nodeKind": "FunctionDeclaration", "id": {"name": "bar-0053"}, "params": [{"name": "x-0053"}], "body": {"type": "BlockStatement"}, "async": true, "generator": true}
+{"nodeKind": "VariableDeclaration", "declarations": [{"id": "x-0054", "init": 582}], "kind": "const"}
+{"nodeKind": "VariableDeclaration", "declarations": [{"id": "y-0055", "init": "hello-0055"}], "kind": "let"}
+{"nodeKind": "IfStatement", "test": {"type": "Identifier"}, "consequent": {"type": "BlockStatement"}, "alternate": null}
+{"nodeKind": "IfStatement", "test": {"type": "BinaryExpression"}, "consequent": {"type": "BlockStatement"}, "alternate": {"type": "IfStatement"}}
+{"nodeKind": "ReturnStatement", "argument": {"type": "Literal", "value": 622}}
+{"nodeKind": "ReturnStatement", "argument": null}
+{"nodeKind": "BinaryExpression", "operator": "+", "left": {"type": "Identifier"}, "right": {"type": "Literal"}}
+{"nodeKind": "Program", "body": [611, 612, 613], "sourceType": "module"}
+{"nodeKind": "FunctionDeclaration", "id": {"name": "foo-0062"}, "params": [], "body": {"type": "BlockStatement"}, "async": false}
+{"nodeKind": "FunctionDeclaration", "id": {"name": "bar-0063"}, "params": [{"name": "x-0063"}], "body": {"type": "BlockStatement"}, "async": true, "generator": true}
+{"nodeKind": "VariableDeclaration", "declarations": [{"id": "x-0064", "init": 682}], "kind": "const"}
+{"nodeKind": "VariableDeclaration", "declarations": [{"id": "y-0065", "init": "hello-0065"}], "kind": "let"}
+{"nodeKind": "IfStatement", "test": {"type": "Identifier"}, "consequent": {"type": "BlockStatement"}, "alternate": null}
+{"nodeKind": "IfStatement", "test": {"type": "BinaryExpression"}, "consequent": {"type": "BlockStatement"}, "alternate": {"type": "IfStatement"}}
+{"nodeKind": "ReturnStatement", "argument": {"type": "Literal", "value": 722}}
+{"nodeKind": "ReturnStatement", "argument": null}
+{"nodeKind": "BinaryExpression", "operator": "+", "left": {"type": "Identifier"}, "right": {"type": "Literal"}}
+{"nodeKind": "Program", "body": [711, 712, 713], "sourceType": "module"}
+{"nodeKind": "FunctionDeclaration", "id": {"name": "foo-0072"}, "params": [], "body": {"type": "BlockStatement"}, "async": false}
+{"nodeKind": "FunctionDeclaration", "id": {"name": "bar-0073"}, "params": [{"name": "x-0073"}], "body": {"type": "BlockStatement"}, "async": true, "generator": true}
+{"nodeKind": "VariableDeclaration", "declarations": [{"id": "x-0074", "init": 782}], "kind": "const"}
+{"nodeKind": "VariableDeclaration", "declarations": [{"id": "y-0075", "init": "hello-0075"}], "kind": "let"}
+{"nodeKind": "IfStatement", "test": {"type": "Identifier"}, "consequent": {"type": "BlockStatement"}, "alternate": null}
+{"nodeKind": "IfStatement", "test": {"type": "BinaryExpression"}, "consequent": {"type": "BlockStatement"}, "alternate": {"type": "IfStatement"}}
+{"nodeKind": "ReturnStatement", "argument": {"type": "Literal", "value": 822}}
+{"nodeKind": "ReturnStatement", "argument": null}
+{"nodeKind": "BinaryExpression", "operator": "+", "left": {"type": "Identifier"}, "right": {"type": "Literal"}}
+{"nodeKind": "Program", "body": [811, 812, 813], "sourceType": "module"}
+{"nodeKind": "FunctionDeclaration", "id": {"name": "foo-0082"}, "params": [], "body": {"type": "BlockStatement"}, "async": false}
+{"nodeKind": "FunctionDeclaration", "id": {"name": "bar-0083"}, "params": [{"name": "x-0083"}], "body": {"type": "BlockStatement"}, "async": true, "generator": true}
+{"nodeKind": "VariableDeclaration", "declarations": [{"id": "x-0084", "init": 882}], "kind": "const"}
+{"nodeKind": "VariableDeclaration", "declarations": [{"id": "y-0085", "init": "hello-0085"}], "kind": "let"}
+{"nodeKind": "IfStatement", "test": {"type": "Identifier"}, "consequent": {"type": "BlockStatement"}, "alternate": null}
+{"nodeKind": "IfStatement", "test": {"type": "BinaryExpression"}, "consequent": {"type": "BlockStatement"}, "alternate": {"type": "IfStatement"}}
+{"nodeKind": "ReturnStatement", "argument": {"type": "Literal", "value": 922}}
+{"nodeKind": "ReturnStatement", "argument": null}
+{"nodeKind": "BinaryExpression", "operator": "+", "left": {"type": "Identifier"}, "right": {"type": "Literal"}}
+{"nodeKind": "Program", "body": [911, 912, 913], "sourceType": "module"}
+{"nodeKind": "FunctionDeclaration", "id": {"name": "foo-0092"}, "params": [], "body": {"type": "BlockStatement"}, "async": false}
+{"nodeKind": "FunctionDeclaration", "id": {"name": "bar-0093"}, "params": [{"name": "x-0093"}], "body": {"type": "BlockStatement"}, "async": true, "generator": true}
+{"nodeKind": "VariableDeclaration", "declarations": [{"id": "x-0094", "init": 982}], "kind": "const"}
+{"nodeKind": "VariableDeclaration", "declarations": [{"id": "y-0095", "init": "hello-0095"}], "kind": "let"}
+{"nodeKind": "IfStatement", "test": {"type": "Identifier"}, "consequent": {"type": "BlockStatement"}, "alternate": null}
+{"nodeKind": "IfStatement", "test": {"type": "BinaryExpression"}, "consequent": {"type": "BlockStatement"}, "alternate": {"type": "IfStatement"}}
+{"nodeKind": "ReturnStatement", "argument": {"type": "Literal", "value": 1022}}
+{"nodeKind": "ReturnStatement", "argument": null}
+{"nodeKind": "BinaryExpression", "operator": "+", "left": {"type": "Identifier"}, "right": {"type": "Literal"}}
+{"nodeKind": "Program", "body": [1011, 1012, 1013], "sourceType": "module"}
+{"nodeKind": "FunctionDeclaration", "id": {"name": "foo-0102"}, "params": [], "body": {"type": "BlockStatement"}, "async": false}
+{"nodeKind": "FunctionDeclaration", "id": {"name": "bar-0103"}, "params": [{"name": "x-0103"}], "body": {"type": "BlockStatement"}, "async": true, "generator": true}
+{"nodeKind": "VariableDeclaration", "declarations": [{"id": "x-0104", "init": 1082}], "kind": "const"}
+{"nodeKind": "VariableDeclaration", "declarations": [{"id": "y-0105", "init": "hello-0105"}], "kind": "let"}
+{"nodeKind": "IfStatement", "test": {"type": "Identifier"}, "consequent": {"type": "BlockStatement"}, "alternate": null}
+{"nodeKind": "IfStatement", "test": {"type": "BinaryExpression"}, "consequent": {"type": "BlockStatement"}, "alternate": {"type": "IfStatement"}}
+{"nodeKind": "ReturnStatement", "argument": {"type": "Literal", "value": 1122}}
+{"nodeKind": "ReturnStatement", "argument": null}
+{"nodeKind": "BinaryExpression", "operator": "+", "left": {"type": "Identifier"}, "right": {"type": "Literal"}}
+{"nodeKind": "Program", "body": [1111, 1112, 1113], "sourceType": "module"}
+{"nodeKind": "FunctionDeclaration", "id": {"name": "foo-0112"}, "params": [], "body": {"type": "BlockStatement"}, "async": false}
+{"nodeKind": "FunctionDeclaration", "id": {"name": "bar-0113"}, "params": [{"name": "x-0113"}], "body": {"type": "BlockStatement"}, "async": true, "generator": true}
+{"nodeKind": "VariableDeclaration", "declarations": [{"id": "x-0114", "init": 1182}], "kind": "const"}
+{"nodeKind": "VariableDeclaration", "declarations": [{"id": "y-0115", "init": "hello-0115"}], "kind": "let"}
+{"nodeKind": "IfStatement", "test": {"type": "Identifier"}, "consequent": {"type": "BlockStatement"}, "alternate": null}
+{"nodeKind": "IfStatement", "test": {"type": "BinaryExpression"}, "consequent": {"type": "BlockStatement"}, "alternate": {"type": "IfStatement"}}
+{"nodeKind": "ReturnStatement", "argument": {"type": "Literal", "value": 1222}}
+{"nodeKind": "ReturnStatement", "argument": null}
+{"nodeKind": "BinaryExpression", "operator": "+", "left": {"type": "Identifier"}, "right": {"type": "Literal"}}
+{"nodeKind": "Program", "body": [1211, 1212, 1213], "sourceType": "module"}
+{"nodeKind": "FunctionDeclaration", "id": {"name": "foo-0122"}, "params": [], "body": {"type": "BlockStatement"}, "async": false}
+{"nodeKind": "FunctionDeclaration", "id": {"name": "bar-0123"}, "params": [{"name": "x-0123"}], "body": {"type": "BlockStatement"}, "async": true, "generator": true}
+{"nodeKind": "VariableDeclaration", "declarations": [{"id": "x-0124", "init": 1282}], "kind": "const"}
+{"nodeKind": "VariableDeclaration", "declarations": [{"id": "y-0125", "init": "hello-0125"}], "kind": "let"}
+{"nodeKind": "IfStatement", "test": {"type": "Identifier"}, "consequent": {"type": "BlockStatement"}, "alternate": null}
+{"nodeKind": "IfStatement", "test": {"type": "BinaryExpression"}, "consequent": {"type": "BlockStatement"}, "alternate": {"type": "IfStatement"}}
+{"nodeKind": "ReturnStatement", "argument": {"type": "Literal", "value": 1322}}
+{"nodeKind": "ReturnStatement", "argument": null}
+{"nodeKind": "BinaryExpression", "operator": "+", "left": {"type": "Identifier"}, "right": {"type": "Literal"}}
+{"nodeKind": "Program", "body": [1311, 1312, 1313], "sourceType": "module"}
+{"nodeKind": "FunctionDeclaration", "id": {"name": "foo-0132"}, "params": [], "body": {"type": "BlockStatement"}, "async": false}
+{"nodeKind": "FunctionDeclaration", "id": {"name": "bar-0133"}, "params": [{"name": "x-0133"}], "body": {"type": "BlockStatement"}, "async": true, "generator": true}
+{"nodeKind": "VariableDeclaration", "declarations": [{"id": "x-0134", "init": 1382}], "kind": "const"}
+{"nodeKind": "VariableDeclaration", "declarations": [{"id": "y-0135", "init": "hello-0135"}], "kind": "let"}
+{"nodeKind": "IfStatement", "test": {"type": "Identifier"}, "consequent": {"type": "BlockStatement"}, "alternate": null}
+{"nodeKind": "IfStatement", "test": {"type": "BinaryExpression"}, "consequent": {"type": "BlockStatement"}, "alternate": {"type": "IfStatement"}}
+{"nodeKind": "ReturnStatement", "argument": {"type": "Literal", "value": 1422}}
+{"nodeKind": "ReturnStatement", "argument": null}
+{"nodeKind": "BinaryExpression", "operator": "+", "left": {"type": "Identifier"}, "right": {"type": "Literal"}}
+{"nodeKind": "Program", "body": [1411, 1412, 1413], "sourceType": "module"}
+{"nodeKind": "FunctionDeclaration", "id": {"name": "foo-0142"}, "params": [], "body": {"type": "BlockStatement"}, "async": false}
+{"nodeKind": "FunctionDeclaration", "id": {"name": "bar-0143"}, "params": [{"name": "x-0143"}], "body": {"type": "BlockStatement"}, "async": true, "generator": true}
+{"nodeKind": "VariableDeclaration", "declarations": [{"id": "x-0144", "init": 1482}], "kind": "const"}
+{"nodeKind": "VariableDeclaration", "declarations": [{"id": "y-0145", "init": "hello-0145"}], "kind": "let"}
+{"nodeKind": "IfStatement", "test": {"type": "Identifier"}, "consequent": {"type": "BlockStatement"}, "alternate": null}
+{"nodeKind": "IfStatement", "test": {"type": "BinaryExpression"}, "consequent": {"type": "BlockStatement"}, "alternate": {"type": "IfStatement"}}
+{"nodeKind": "ReturnStatement", "argument": {"type": "Literal", "value": 1522}}
+{"nodeKind": "ReturnStatement", "argument": null}
+{"nodeKind": "BinaryExpression", "operator": "+", "left": {"type": "Identifier"}, "right": {"type": "Literal"}}
+{"nodeKind": "Program", "body": [1511, 1512, 1513], "sourceType": "module"}
+{"nodeKind": "FunctionDeclaration", "id": {"name": "foo-0152"}, "params": [], "body": {"type": "BlockStatement"}, "async": false}
+{"nodeKind": "FunctionDeclaration", "id": {"name": "bar-0153"}, "params": [{"name": "x-0153"}], "body": {"type": "BlockStatement"}, "async": true, "generator": true}
+{"nodeKind": "VariableDeclaration", "declarations": [{"id": "x-0154", "init": 1582}], "kind": "const"}
+{"nodeKind": "VariableDeclaration", "declarations": [{"id": "y-0155", "init": "hello-0155"}], "kind": "let"}
+{"nodeKind": "IfStatement", "test": {"type": "Identifier"}, "consequent": {"type": "BlockStatement"}, "alternate": null}
+{"nodeKind": "IfStatement", "test": {"type": "BinaryExpression"}, "consequent": {"type": "BlockStatement"}, "alternate": {"type": "IfStatement"}}
+{"nodeKind": "ReturnStatement", "argument": {"type": "Literal", "value": 1622}}
+{"nodeKind": "ReturnStatement", "argument": null}
+{"nodeKind": "BinaryExpression", "operator": "+", "left": {"type": "Identifier"}, "right": {"type": "Literal"}}
+{"nodeKind": "Program", "body": [1611, 1612, 1613], "sourceType": "module"}
+{"nodeKind": "FunctionDeclaration", "id": {"name": "foo-0162"}, "params": [], "body": {"type": "BlockStatement"}, "async": false}
+{"nodeKind": "FunctionDeclaration", "id": {"name": "bar-0163"}, "params": [{"name": "x-0163"}], "body": {"type": "BlockStatement"}, "async": true, "generator": true}
+{"nodeKind": "VariableDeclaration", "declarations": [{"id": "x-0164", "init": 1682}], "kind": "const"}
+{"nodeKind": "VariableDeclaration", "declarations": [{"id": "y-0165", "init": "hello-0165"}], "kind": "let"}
+{"nodeKind": "IfStatement", "test": {"type": "Identifier"}, "consequent": {"type": "BlockStatement"}, "alternate": null}
+{"nodeKind": "IfStatement", "test": {"type": "BinaryExpression"}, "consequent": {"type": "BlockStatement"}, "alternate": {"type": "IfStatement"}}
+{"nodeKind": "ReturnStatement", "argument": {"type": "Literal", "value": 1722}}
+{"nodeKind": "ReturnStatement", "argument": null}
+{"nodeKind": "BinaryExpression", "operator": "+", "left": {"type": "Identifier"}, "right": {"type": "Literal"}}
+{"nodeKind": "Program", "body": [1711, 1712, 1713], "sourceType": "module"}
+{"nodeKind": "FunctionDeclaration", "id": {"name": "foo-0172"}, "params": [], "body": {"type": "BlockStatement"}, "async": false}
+{"nodeKind": "FunctionDeclaration", "id": {"name": "bar-0173"}, "params": [{"name": "x-0173"}], "body": {"type": "BlockStatement"}, "async": true, "generator": true}
+{"nodeKind": "VariableDeclaration", "declarations": [{"id": "x-0174", "init": 1782}], "kind": "const"}
+{"nodeKind": "VariableDeclaration", "declarations": [{"id": "y-0175", "init": "hello-0175"}], "kind": "let"}
+{"nodeKind": "IfStatement", "test": {"type": "Identifier"}, "consequent": {"type": "BlockStatement"}, "alternate": null}
+{"nodeKind": "IfStatement", "test": {"type": "BinaryExpression"}, "consequent": {"type": "BlockStatement"}, "alternate": {"type": "IfStatement"}}
+{"nodeKind": "ReturnStatement", "argument": {"type": "Literal", "value": 1822}}
+{"nodeKind": "ReturnStatement", "argument": null}
+{"nodeKind": "BinaryExpression", "operator": "+", "left": {"type": "Identifier"}, "right": {"type": "Literal"}}
+{"nodeKind": "Program", "body": [1811, 1812, 1813], "sourceType": "module"}
+{"nodeKind": "FunctionDeclaration", "id": {"name": "foo-0182"}, "params": [], "body": {"type": "BlockStatement"}, "async": false}
+{"nodeKind": "FunctionDeclaration", "id": {"name": "bar-0183"}, "params": [{"name": "x-0183"}], "body": {"type": "BlockStatement"}, "async": true, "generator": true}
+{"nodeKind": "VariableDeclaration", "declarations": [{"id": "x-0184", "init": 1882}], "kind": "const"}
+{"nodeKind": "VariableDeclaration", "declarations": [{"id": "y-0185", "init": "hello-0185"}], "kind": "let"}
+{"nodeKind": "IfStatement", "test": {"type": "Identifier"}, "consequent": {"type": "BlockStatement"}, "alternate": null}
+{"nodeKind": "IfStatement", "test": {"type": "BinaryExpression"}, "consequent": {"type": "BlockStatement"}, "alternate": {"type": "IfStatement"}}
+{"nodeKind": "ReturnStatement", "argument": {"type": "Literal", "value": 1922}}
+{"nodeKind": "ReturnStatement", "argument": null}
+{"nodeKind": "BinaryExpression", "operator": "+", "left": {"type": "Identifier"}, "right": {"type": "Literal"}}
+{"nodeKind": "Program", "body": [1911, 1912, 1913], "sourceType": "module"}
+{"nodeKind": "FunctionDeclaration", "id": {"name": "foo-0192"}, "params": [], "body": {"type": "BlockStatement"}, "async": false}
+{"nodeKind": "FunctionDeclaration", "id": {"name": "bar-0193"}, "params": [{"name": "x-0193"}], "body": {"type": "BlockStatement"}, "async": true, "generator": true}
+{"nodeKind": "VariableDeclaration", "declarations": [{"id": "x-0194", "init": 1982}], "kind": "const"}
+{"nodeKind": "VariableDeclaration", "declarations": [{"id": "y-0195", "init": "hello-0195"}], "kind": "let"}
+{"nodeKind": "IfStatement", "test": {"type": "Identifier"}, "consequent": {"type": "BlockStatement"}, "alternate": null}
+{"nodeKind": "IfStatement", "test": {"type": "BinaryExpression"}, "consequent": {"type": "BlockStatement"}, "alternate": {"type": "IfStatement"}}
+{"nodeKind": "ReturnStatement", "argument": {"type": "Literal", "value": 2022}}
+{"nodeKind": "ReturnStatement", "argument": null}
+{"nodeKind": "BinaryExpression", "operator": "+", "left": {"type": "Identifier"}, "right": {"type": "Literal"}}

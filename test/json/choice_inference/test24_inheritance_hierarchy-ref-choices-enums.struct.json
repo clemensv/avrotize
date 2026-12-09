@@ -1,0 +1,185 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "choice",
+  "$extends": "#/definitions/DocumentBase",
+  "selector": "entityType",
+  "choices": {
+    "car": {
+      "type": {
+        "$ref": "#/definitions/car"
+      }
+    },
+    "motorcycle": {
+      "type": {
+        "$ref": "#/definitions/motorcycle"
+      }
+    },
+    "truck": {
+      "type": {
+        "$ref": "#/definitions/truck"
+      }
+    },
+    "vehicle": {
+      "type": {
+        "$ref": "#/definitions/vehicle"
+      }
+    }
+  },
+  "definitions": {
+    "DocumentBase": {
+      "abstract": true,
+      "type": "object",
+      "name": "DocumentBase",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "year": {
+          "type": "integer"
+        },
+        "entityType": {
+          "type": "string",
+          "enum": [
+            "car",
+            "motorcycle",
+            "truck",
+            "vehicle"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "year"
+      ]
+    },
+    "car": {
+      "type": "object",
+      "name": "car",
+      "properties": {
+        "bodyType": {
+          "type": "string",
+          "enum": [
+            "coupe",
+            "sedan"
+          ]
+        },
+        "doors": {
+          "type": "integer"
+        },
+        "make": {
+          "type": "string",
+          "enum": [
+            "Ford",
+            "Honda"
+          ]
+        },
+        "model": {
+          "type": "string",
+          "enum": [
+            "Civic",
+            "Mustang"
+          ]
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "bodyType",
+        "doors",
+        "make",
+        "model"
+      ]
+    },
+    "motorcycle": {
+      "type": "object",
+      "name": "motorcycle",
+      "properties": {
+        "engineCC": {
+          "type": "integer"
+        },
+        "make": {
+          "type": "string",
+          "enum": [
+            "Harley",
+            "Kawasaki"
+          ]
+        },
+        "model": {
+          "type": "string",
+          "enum": [
+            "Ninja",
+            "Sportster"
+          ]
+        },
+        "type": {
+          "type": "string",
+          "enum": [
+            "cruiser",
+            "sport"
+          ]
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "engineCC",
+        "make",
+        "model",
+        "type"
+      ]
+    },
+    "truck": {
+      "type": "object",
+      "name": "truck",
+      "properties": {
+        "bedLength": {
+          "type": "double"
+        },
+        "crewCab": {
+          "type": "boolean"
+        },
+        "make": {
+          "type": "string",
+          "enum": [
+            "Chevy",
+            "Ford"
+          ]
+        },
+        "model": {
+          "type": "string",
+          "enum": [
+            "F-150",
+            "Silverado"
+          ]
+        },
+        "towingCapacity": {
+          "type": "integer"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "bedLength",
+        "make",
+        "model",
+        "towingCapacity"
+      ]
+    },
+    "vehicle": {
+      "type": "object",
+      "name": "vehicle",
+      "properties": {
+        "make": {
+          "type": "string"
+        },
+        "model": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "make",
+        "model"
+      ]
+    }
+  }
+}

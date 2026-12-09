@@ -5,3 +5,196 @@
 {"__typename": "Subscription", "operation": "onUserCreated", "channel": "users", "filter": {"role": "admin"}}
 {"__typename": "Subscription", "operation": "onMessage", "channel": "chat"}
 {"__typename": "Fragment", "name": "UserFields", "on": "User", "fields": ["id", "name", "email"]}
+{"__typename": "Query", "operation": "getUser", "variables": {"id": 81}}
+{"__typename": "Query", "operation": "listUsers", "variables": {"limit": 100, "offset": 90}}
+{"__typename": "Mutation", "operation": "createUser", "variables": {"name": "Alice-0010"}, "optimistic": true}
+{"__typename": "Mutation", "operation": "deleteUser", "variables": {"id": 111}}
+{"__typename": "Subscription", "operation": "onUserCreated", "channel": "users", "filter": {"role": "admin"}}
+{"__typename": "Subscription", "operation": "onMessage", "channel": "chat"}
+{"__typename": "Fragment", "name": "UserFields-0014", "on": "User", "fields": ["id", "name", "email"]}
+{"__typename": "Query", "operation": "getUser", "variables": {"id": 151}}
+{"__typename": "Query", "operation": "listUsers", "variables": {"limit": 170, "offset": 160}}
+{"__typename": "Mutation", "operation": "createUser", "variables": {"name": "Alice-0017"}, "optimistic": true}
+{"__typename": "Mutation", "operation": "deleteUser", "variables": {"id": 181}}
+{"__typename": "Subscription", "operation": "onUserCreated", "channel": "users", "filter": {"role": "admin"}}
+{"__typename": "Subscription", "operation": "onMessage", "channel": "chat"}
+{"__typename": "Fragment", "name": "UserFields-0021", "on": "User", "fields": ["id", "name", "email"]}
+{"__typename": "Query", "operation": "getUser", "variables": {"id": 221}}
+{"__typename": "Query", "operation": "listUsers", "variables": {"limit": 240, "offset": 230}}
+{"__typename": "Mutation", "operation": "createUser", "variables": {"name": "Alice-0024"}, "optimistic": true}
+{"__typename": "Mutation", "operation": "deleteUser", "variables": {"id": 251}}
+{"__typename": "Subscription", "operation": "onUserCreated", "channel": "users", "filter": {"role": "admin"}}
+{"__typename": "Subscription", "operation": "onMessage", "channel": "chat"}
+{"__typename": "Fragment", "name": "UserFields-0028", "on": "User", "fields": ["id", "name", "email"]}
+{"__typename": "Query", "operation": "getUser", "variables": {"id": 291}}
+{"__typename": "Query", "operation": "listUsers", "variables": {"limit": 310, "offset": 300}}
+{"__typename": "Mutation", "operation": "createUser", "variables": {"name": "Alice-0031"}, "optimistic": true}
+{"__typename": "Mutation", "operation": "deleteUser", "variables": {"id": 321}}
+{"__typename": "Subscription", "operation": "onUserCreated", "channel": "users", "filter": {"role": "admin"}}
+{"__typename": "Subscription", "operation": "onMessage", "channel": "chat"}
+{"__typename": "Fragment", "name": "UserFields-0035", "on": "User", "fields": ["id", "name", "email"]}
+{"__typename": "Query", "operation": "getUser", "variables": {"id": 361}}
+{"__typename": "Query", "operation": "listUsers", "variables": {"limit": 380, "offset": 370}}
+{"__typename": "Mutation", "operation": "createUser", "variables": {"name": "Alice-0038"}, "optimistic": true}
+{"__typename": "Mutation", "operation": "deleteUser", "variables": {"id": 391}}
+{"__typename": "Subscription", "operation": "onUserCreated", "channel": "users", "filter": {"role": "admin"}}
+{"__typename": "Subscription", "operation": "onMessage", "channel": "chat"}
+{"__typename": "Fragment", "name": "UserFields-0042", "on": "User", "fields": ["id", "name", "email"]}
+{"__typename": "Query", "operation": "getUser", "variables": {"id": 431}}
+{"__typename": "Query", "operation": "listUsers", "variables": {"limit": 450, "offset": 440}}
+{"__typename": "Mutation", "operation": "createUser", "variables": {"name": "Alice-0045"}, "optimistic": true}
+{"__typename": "Mutation", "operation": "deleteUser", "variables": {"id": 461}}
+{"__typename": "Subscription", "operation": "onUserCreated", "channel": "users", "filter": {"role": "admin"}}
+{"__typename": "Subscription", "operation": "onMessage", "channel": "chat"}
+{"__typename": "Fragment", "name": "UserFields-0049", "on": "User", "fields": ["id", "name", "email"]}
+{"__typename": "Query", "operation": "getUser", "variables": {"id": 501}}
+{"__typename": "Query", "operation": "listUsers", "variables": {"limit": 520, "offset": 510}}
+{"__typename": "Mutation", "operation": "createUser", "variables": {"name": "Alice-0052"}, "optimistic": true}
+{"__typename": "Mutation", "operation": "deleteUser", "variables": {"id": 531}}
+{"__typename": "Subscription", "operation": "onUserCreated", "channel": "users", "filter": {"role": "admin"}}
+{"__typename": "Subscription", "operation": "onMessage", "channel": "chat"}
+{"__typename": "Fragment", "name": "UserFields-0056", "on": "User", "fields": ["id", "name", "email"]}
+{"__typename": "Query", "operation": "getUser", "variables": {"id": 571}}
+{"__typename": "Query", "operation": "listUsers", "variables": {"limit": 590, "offset": 580}}
+{"__typename": "Mutation", "operation": "createUser", "variables": {"name": "Alice-0059"}, "optimistic": true}
+{"__typename": "Mutation", "operation": "deleteUser", "variables": {"id": 601}}
+{"__typename": "Subscription", "operation": "onUserCreated", "channel": "users", "filter": {"role": "admin"}}
+{"__typename": "Subscription", "operation": "onMessage", "channel": "chat"}
+{"__typename": "Fragment", "name": "UserFields-0063", "on": "User", "fields": ["id", "name", "email"]}
+{"__typename": "Query", "operation": "getUser", "variables": {"id": 641}}
+{"__typename": "Query", "operation": "listUsers", "variables": {"limit": 660, "offset": 650}}
+{"__typename": "Mutation", "operation": "createUser", "variables": {"name": "Alice-0066"}, "optimistic": true}
+{"__typename": "Mutation", "operation": "deleteUser", "variables": {"id": 671}}
+{"__typename": "Subscription", "operation": "onUserCreated", "channel": "users", "filter": {"role": "admin"}}
+{"__typename": "Subscription", "operation": "onMessage", "channel": "chat"}
+{"__typename": "Fragment", "name": "UserFields-0070", "on": "User", "fields": ["id", "name", "email"]}
+{"__typename": "Query", "operation": "getUser", "variables": {"id": 711}}
+{"__typename": "Query", "operation": "listUsers", "variables": {"limit": 730, "offset": 720}}
+{"__typename": "Mutation", "operation": "createUser", "variables": {"name": "Alice-0073"}, "optimistic": true}
+{"__typename": "Mutation", "operation": "deleteUser", "variables": {"id": 741}}
+{"__typename": "Subscription", "operation": "onUserCreated", "channel": "users", "filter": {"role": "admin"}}
+{"__typename": "Subscription", "operation": "onMessage", "channel": "chat"}
+{"__typename": "Fragment", "name": "UserFields-0077", "on": "User", "fields": ["id", "name", "email"]}
+{"__typename": "Query", "operation": "getUser", "variables": {"id": 781}}
+{"__typename": "Query", "operation": "listUsers", "variables": {"limit": 800, "offset": 790}}
+{"__typename": "Mutation", "operation": "createUser", "variables": {"name": "Alice-0080"}, "optimistic": true}
+{"__typename": "Mutation", "operation": "deleteUser", "variables": {"id": 811}}
+{"__typename": "Subscription", "operation": "onUserCreated", "channel": "users", "filter": {"role": "admin"}}
+{"__typename": "Subscription", "operation": "onMessage", "channel": "chat"}
+{"__typename": "Fragment", "name": "UserFields-0084", "on": "User", "fields": ["id", "name", "email"]}
+{"__typename": "Query", "operation": "getUser", "variables": {"id": 851}}
+{"__typename": "Query", "operation": "listUsers", "variables": {"limit": 870, "offset": 860}}
+{"__typename": "Mutation", "operation": "createUser", "variables": {"name": "Alice-0087"}, "optimistic": true}
+{"__typename": "Mutation", "operation": "deleteUser", "variables": {"id": 881}}
+{"__typename": "Subscription", "operation": "onUserCreated", "channel": "users", "filter": {"role": "admin"}}
+{"__typename": "Subscription", "operation": "onMessage", "channel": "chat"}
+{"__typename": "Fragment", "name": "UserFields-0091", "on": "User", "fields": ["id", "name", "email"]}
+{"__typename": "Query", "operation": "getUser", "variables": {"id": 921}}
+{"__typename": "Query", "operation": "listUsers", "variables": {"limit": 940, "offset": 930}}
+{"__typename": "Mutation", "operation": "createUser", "variables": {"name": "Alice-0094"}, "optimistic": true}
+{"__typename": "Mutation", "operation": "deleteUser", "variables": {"id": 951}}
+{"__typename": "Subscription", "operation": "onUserCreated", "channel": "users", "filter": {"role": "admin"}}
+{"__typename": "Subscription", "operation": "onMessage", "channel": "chat"}
+{"__typename": "Fragment", "name": "UserFields-0098", "on": "User", "fields": ["id", "name", "email"]}
+{"__typename": "Query", "operation": "getUser", "variables": {"id": 991}}
+{"__typename": "Query", "operation": "listUsers", "variables": {"limit": 1010, "offset": 1000}}
+{"__typename": "Mutation", "operation": "createUser", "variables": {"name": "Alice-0101"}, "optimistic": true}
+{"__typename": "Mutation", "operation": "deleteUser", "variables": {"id": 1021}}
+{"__typename": "Subscription", "operation": "onUserCreated", "channel": "users", "filter": {"role": "admin"}}
+{"__typename": "Subscription", "operation": "onMessage", "channel": "chat"}
+{"__typename": "Fragment", "name": "UserFields-0105", "on": "User", "fields": ["id", "name", "email"]}
+{"__typename": "Query", "operation": "getUser", "variables": {"id": 1061}}
+{"__typename": "Query", "operation": "listUsers", "variables": {"limit": 1080, "offset": 1070}}
+{"__typename": "Mutation", "operation": "createUser", "variables": {"name": "Alice-0108"}, "optimistic": true}
+{"__typename": "Mutation", "operation": "deleteUser", "variables": {"id": 1091}}
+{"__typename": "Subscription", "operation": "onUserCreated", "channel": "users", "filter": {"role": "admin"}}
+{"__typename": "Subscription", "operation": "onMessage", "channel": "chat"}
+{"__typename": "Fragment", "name": "UserFields-0112", "on": "User", "fields": ["id", "name", "email"]}
+{"__typename": "Query", "operation": "getUser", "variables": {"id": 1131}}
+{"__typename": "Query", "operation": "listUsers", "variables": {"limit": 1150, "offset": 1140}}
+{"__typename": "Mutation", "operation": "createUser", "variables": {"name": "Alice-0115"}, "optimistic": true}
+{"__typename": "Mutation", "operation": "deleteUser", "variables": {"id": 1161}}
+{"__typename": "Subscription", "operation": "onUserCreated", "channel": "users", "filter": {"role": "admin"}}
+{"__typename": "Subscription", "operation": "onMessage", "channel": "chat"}
+{"__typename": "Fragment", "name": "UserFields-0119", "on": "User", "fields": ["id", "name", "email"]}
+{"__typename": "Query", "operation": "getUser", "variables": {"id": 1201}}
+{"__typename": "Query", "operation": "listUsers", "variables": {"limit": 1220, "offset": 1210}}
+{"__typename": "Mutation", "operation": "createUser", "variables": {"name": "Alice-0122"}, "optimistic": true}
+{"__typename": "Mutation", "operation": "deleteUser", "variables": {"id": 1231}}
+{"__typename": "Subscription", "operation": "onUserCreated", "channel": "users", "filter": {"role": "admin"}}
+{"__typename": "Subscription", "operation": "onMessage", "channel": "chat"}
+{"__typename": "Fragment", "name": "UserFields-0126", "on": "User", "fields": ["id", "name", "email"]}
+{"__typename": "Query", "operation": "getUser", "variables": {"id": 1271}}
+{"__typename": "Query", "operation": "listUsers", "variables": {"limit": 1290, "offset": 1280}}
+{"__typename": "Mutation", "operation": "createUser", "variables": {"name": "Alice-0129"}, "optimistic": true}
+{"__typename": "Mutation", "operation": "deleteUser", "variables": {"id": 1301}}
+{"__typename": "Subscription", "operation": "onUserCreated", "channel": "users", "filter": {"role": "admin"}}
+{"__typename": "Subscription", "operation": "onMessage", "channel": "chat"}
+{"__typename": "Fragment", "name": "UserFields-0133", "on": "User", "fields": ["id", "name", "email"]}
+{"__typename": "Query", "operation": "getUser", "variables": {"id": 1341}}
+{"__typename": "Query", "operation": "listUsers", "variables": {"limit": 1360, "offset": 1350}}
+{"__typename": "Mutation", "operation": "createUser", "variables": {"name": "Alice-0136"}, "optimistic": true}
+{"__typename": "Mutation", "operation": "deleteUser", "variables": {"id": 1371}}
+{"__typename": "Subscription", "operation": "onUserCreated", "channel": "users", "filter": {"role": "admin"}}
+{"__typename": "Subscription", "operation": "onMessage", "channel": "chat"}
+{"__typename": "Fragment", "name": "UserFields-0140", "on": "User", "fields": ["id", "name", "email"]}
+{"__typename": "Query", "operation": "getUser", "variables": {"id": 1411}}
+{"__typename": "Query", "operation": "listUsers", "variables": {"limit": 1430, "offset": 1420}}
+{"__typename": "Mutation", "operation": "createUser", "variables": {"name": "Alice-0143"}, "optimistic": true}
+{"__typename": "Mutation", "operation": "deleteUser", "variables": {"id": 1441}}
+{"__typename": "Subscription", "operation": "onUserCreated", "channel": "users", "filter": {"role": "admin"}}
+{"__typename": "Subscription", "operation": "onMessage", "channel": "chat"}
+{"__typename": "Fragment", "name": "UserFields-0147", "on": "User", "fields": ["id", "name", "email"]}
+{"__typename": "Query", "operation": "getUser", "variables": {"id": 1481}}
+{"__typename": "Query", "operation": "listUsers", "variables": {"limit": 1500, "offset": 1490}}
+{"__typename": "Mutation", "operation": "createUser", "variables": {"name": "Alice-0150"}, "optimistic": true}
+{"__typename": "Mutation", "operation": "deleteUser", "variables": {"id": 1511}}
+{"__typename": "Subscription", "operation": "onUserCreated", "channel": "users", "filter": {"role": "admin"}}
+{"__typename": "Subscription", "operation": "onMessage", "channel": "chat"}
+{"__typename": "Fragment", "name": "UserFields-0154", "on": "User", "fields": ["id", "name", "email"]}
+{"__typename": "Query", "operation": "getUser", "variables": {"id": 1551}}
+{"__typename": "Query", "operation": "listUsers", "variables": {"limit": 1570, "offset": 1560}}
+{"__typename": "Mutation", "operation": "createUser", "variables": {"name": "Alice-0157"}, "optimistic": true}
+{"__typename": "Mutation", "operation": "deleteUser", "variables": {"id": 1581}}
+{"__typename": "Subscription", "operation": "onUserCreated", "channel": "users", "filter": {"role": "admin"}}
+{"__typename": "Subscription", "operation": "onMessage", "channel": "chat"}
+{"__typename": "Fragment", "name": "UserFields-0161", "on": "User", "fields": ["id", "name", "email"]}
+{"__typename": "Query", "operation": "getUser", "variables": {"id": 1621}}
+{"__typename": "Query", "operation": "listUsers", "variables": {"limit": 1640, "offset": 1630}}
+{"__typename": "Mutation", "operation": "createUser", "variables": {"name": "Alice-0164"}, "optimistic": true}
+{"__typename": "Mutation", "operation": "deleteUser", "variables": {"id": 1651}}
+{"__typename": "Subscription", "operation": "onUserCreated", "channel": "users", "filter": {"role": "admin"}}
+{"__typename": "Subscription", "operation": "onMessage", "channel": "chat"}
+{"__typename": "Fragment", "name": "UserFields-0168", "on": "User", "fields": ["id", "name", "email"]}
+{"__typename": "Query", "operation": "getUser", "variables": {"id": 1691}}
+{"__typename": "Query", "operation": "listUsers", "variables": {"limit": 1710, "offset": 1700}}
+{"__typename": "Mutation", "operation": "createUser", "variables": {"name": "Alice-0171"}, "optimistic": true}
+{"__typename": "Mutation", "operation": "deleteUser", "variables": {"id": 1721}}
+{"__typename": "Subscription", "operation": "onUserCreated", "channel": "users", "filter": {"role": "admin"}}
+{"__typename": "Subscription", "operation": "onMessage", "channel": "chat"}
+{"__typename": "Fragment", "name": "UserFields-0175", "on": "User", "fields": ["id", "name", "email"]}
+{"__typename": "Query", "operation": "getUser", "variables": {"id": 1761}}
+{"__typename": "Query", "operation": "listUsers", "variables": {"limit": 1780, "offset": 1770}}
+{"__typename": "Mutation", "operation": "createUser", "variables": {"name": "Alice-0178"}, "optimistic": true}
+{"__typename": "Mutation", "operation": "deleteUser", "variables": {"id": 1791}}
+{"__typename": "Subscription", "operation": "onUserCreated", "channel": "users", "filter": {"role": "admin"}}
+{"__typename": "Subscription", "operation": "onMessage", "channel": "chat"}
+{"__typename": "Fragment", "name": "UserFields-0182", "on": "User", "fields": ["id", "name", "email"]}
+{"__typename": "Query", "operation": "getUser", "variables": {"id": 1831}}
+{"__typename": "Query", "operation": "listUsers", "variables": {"limit": 1850, "offset": 1840}}
+{"__typename": "Mutation", "operation": "createUser", "variables": {"name": "Alice-0185"}, "optimistic": true}
+{"__typename": "Mutation", "operation": "deleteUser", "variables": {"id": 1861}}
+{"__typename": "Subscription", "operation": "onUserCreated", "channel": "users", "filter": {"role": "admin"}}
+{"__typename": "Subscription", "operation": "onMessage", "channel": "chat"}
+{"__typename": "Fragment", "name": "UserFields-0189", "on": "User", "fields": ["id", "name", "email"]}
+{"__typename": "Query", "operation": "getUser", "variables": {"id": 1901}}
+{"__typename": "Query", "operation": "listUsers", "variables": {"limit": 1920, "offset": 1910}}
+{"__typename": "Mutation", "operation": "createUser", "variables": {"name": "Alice-0192"}, "optimistic": true}
+{"__typename": "Mutation", "operation": "deleteUser", "variables": {"id": 1931}}
+{"__typename": "Subscription", "operation": "onUserCreated", "channel": "users", "filter": {"role": "admin"}}
+{"__typename": "Subscription", "operation": "onMessage", "channel": "chat"}
+{"__typename": "Fragment", "name": "UserFields-0196", "on": "User", "fields": ["id", "name", "email"]}
+{"__typename": "Query", "operation": "getUser", "variables": {"id": 1971}}
+{"__typename": "Query", "operation": "listUsers", "variables": {"limit": 1990, "offset": 1980}}
+{"__typename": "Mutation", "operation": "createUser", "variables": {"name": "Alice-0199"}, "optimistic": true}
+{"__typename": "Mutation", "operation": "deleteUser", "variables": {"id": 2001}}

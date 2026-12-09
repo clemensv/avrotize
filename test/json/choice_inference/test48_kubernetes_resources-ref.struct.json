@@ -1,0 +1,143 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "apiVersion": {
+      "type": "string"
+    },
+    "data": {
+      "type": "object",
+      "name": "Document_data",
+      "properties": {
+        "key": {
+          "type": "string"
+        },
+        "password": {
+          "type": "string"
+        }
+      }
+    },
+    "kind": {
+      "type": "string"
+    },
+    "metadata": {
+      "type": "object",
+      "name": "Document_metadata",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "namespace": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "name"
+      ]
+    },
+    "spec": {
+      "type": "object",
+      "name": "Document_spec",
+      "properties": {
+        "containers": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "name": "Document_spec_containers",
+            "properties": {
+              "image": {
+                "type": "string"
+              },
+              "name": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "image",
+              "name"
+            ]
+          }
+        },
+        "ports": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "name": "Document_spec_ports",
+            "properties": {
+              "port": {
+                "type": "integer"
+              }
+            },
+            "required": [
+              "port"
+            ]
+          }
+        },
+        "replicas": {
+          "type": "integer"
+        },
+        "rules": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "name": "Document_spec_rules",
+            "properties": {
+              "host": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "host"
+            ]
+          }
+        },
+        "selector": {
+          "type": "object",
+          "name": "Document_spec_selector",
+          "properties": {
+            "app": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "app"
+          ]
+        },
+        "template": {
+          "type": "object",
+          "name": "Document_spec_template",
+          "properties": {
+            "spec": {
+              "type": "object",
+              "name": "Document_spec_template_spec",
+              "properties": {
+                "containers": {
+                  "type": "array",
+                  "items": {
+                    "type": "any"
+                  }
+                }
+              },
+              "required": [
+                "containers"
+              ]
+            }
+          },
+          "required": [
+            "spec"
+          ]
+        }
+      }
+    },
+    "type": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "apiVersion",
+    "kind",
+    "metadata"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "carrier": {
+      "type": "string"
+    },
+    "cost": {
+      "type": "double"
+    },
+    "customsValue": {
+      "type": "double"
+    },
+    "destination": {
+      "type": "string"
+    },
+    "dutiesPaid": {
+      "type": "boolean"
+    },
+    "hsCode": {
+      "type": "string"
+    },
+    "id": {
+      "type": "integer"
+    },
+    "insurance": {
+      "type": "boolean"
+    },
+    "origin": {
+      "type": "string"
+    },
+    "type": {
+      "type": "string"
+    },
+    "weight": {
+      "type": "double"
+    }
+  },
+  "required": [
+    "carrier",
+    "cost",
+    "destination",
+    "id",
+    "origin",
+    "type",
+    "weight"
+  ]
+}

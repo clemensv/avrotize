@@ -14,3 +14,187 @@
 {"shape": "line", "x1": 10, "y1": 20, "x2": 50, "y2": 80, "strokeWidth": 2}
 {"shape": "arc", "cx": 50, "cy": 50, "radius": 30, "startAngle": 0, "endAngle": 90}
 {"shape": "bezier", "points": [[0,0], [50,100], [100,0]], "tension": 0.5}
+{"shape": "circle", "radius": 180}
+{"shape": "circle", "radius": 205, "filled": true}
+{"shape": "square", "side": 205}
+{"shape": "square", "side": 230, "rotation": 245}
+{"shape": "rectangle", "width": 220, "height": 230}
+{"shape": "rectangle", "width": 270, "height": 250, "cornerRadius": 225}
+{"shape": "triangle", "base": 240, "height": 245}
+{"shape": "triangle", "base": 260, "height": 265, "type": "isoceles"}
+{"shape": "ellipse", "rx": 260, "ry": 270}
+{"shape": "ellipse", "rx": 290, "ry": 275, "rotation": 290}
+{"shape": "polygon", "sides": 275, "radius": 290}
+{"shape": "polygon", "sides": 286, "radius": 295, "rotation": 295}
+{"shape": "line", "x1": 290, "y1": 290, "x2": 390, "y2": 390}
+{"shape": "line", "x1": 310, "y1": 320, "x2": 350, "y2": 380, "strokeWidth": 302}
+{"shape": "arc", "cx": 360, "cy": 360, "radius": 340, "startAngle": 310, "endAngle": 400}
+{"shape": "bezier", "points": [[320, 320], [370, 420], [420, 320]], "tension": 4.5}
+{"shape": "circle", "radius": 340}
+{"shape": "circle", "radius": 365, "filled": true}
+{"shape": "square", "side": 365}
+{"shape": "square", "side": 390, "rotation": 405}
+{"shape": "rectangle", "width": 380, "height": 390}
+{"shape": "rectangle", "width": 430, "height": 410, "cornerRadius": 385}
+{"shape": "triangle", "base": 400, "height": 405}
+{"shape": "triangle", "base": 420, "height": 425, "type": "isoceles"}
+{"shape": "ellipse", "rx": 420, "ry": 430}
+{"shape": "ellipse", "rx": 450, "ry": 435, "rotation": 450}
+{"shape": "polygon", "sides": 435, "radius": 450}
+{"shape": "polygon", "sides": 446, "radius": 455, "rotation": 455}
+{"shape": "line", "x1": 450, "y1": 450, "x2": 550, "y2": 550}
+{"shape": "line", "x1": 470, "y1": 480, "x2": 510, "y2": 540, "strokeWidth": 462}
+{"shape": "arc", "cx": 520, "cy": 520, "radius": 500, "startAngle": 470, "endAngle": 560}
+{"shape": "bezier", "points": [[480, 480], [530, 580], [580, 480]], "tension": 6.5}
+{"shape": "circle", "radius": 500}
+{"shape": "circle", "radius": 525, "filled": true}
+{"shape": "square", "side": 525}
+{"shape": "square", "side": 550, "rotation": 565}
+{"shape": "rectangle", "width": 540, "height": 550}
+{"shape": "rectangle", "width": 590, "height": 570, "cornerRadius": 545}
+{"shape": "triangle", "base": 560, "height": 565}
+{"shape": "triangle", "base": 580, "height": 585, "type": "isoceles"}
+{"shape": "ellipse", "rx": 580, "ry": 590}
+{"shape": "ellipse", "rx": 610, "ry": 595, "rotation": 610}
+{"shape": "polygon", "sides": 595, "radius": 610}
+{"shape": "polygon", "sides": 606, "radius": 615, "rotation": 615}
+{"shape": "line", "x1": 610, "y1": 610, "x2": 710, "y2": 710}
+{"shape": "line", "x1": 630, "y1": 640, "x2": 670, "y2": 700, "strokeWidth": 622}
+{"shape": "arc", "cx": 680, "cy": 680, "radius": 660, "startAngle": 630, "endAngle": 720}
+{"shape": "bezier", "points": [[640, 640], [690, 740], [740, 640]], "tension": 8.5}
+{"shape": "circle", "radius": 660}
+{"shape": "circle", "radius": 685, "filled": true}
+{"shape": "square", "side": 685}
+{"shape": "square", "side": 710, "rotation": 725}
+{"shape": "rectangle", "width": 700, "height": 710}
+{"shape": "rectangle", "width": 750, "height": 730, "cornerRadius": 705}
+{"shape": "triangle", "base": 720, "height": 725}
+{"shape": "triangle", "base": 740, "height": 745, "type": "isoceles"}
+{"shape": "ellipse", "rx": 740, "ry": 750}
+{"shape": "ellipse", "rx": 770, "ry": 755, "rotation": 770}
+{"shape": "polygon", "sides": 755, "radius": 770}
+{"shape": "polygon", "sides": 766, "radius": 775, "rotation": 775}
+{"shape": "line", "x1": 770, "y1": 770, "x2": 870, "y2": 870}
+{"shape": "line", "x1": 790, "y1": 800, "x2": 830, "y2": 860, "strokeWidth": 782}
+{"shape": "arc", "cx": 840, "cy": 840, "radius": 820, "startAngle": 790, "endAngle": 880}
+{"shape": "bezier", "points": [[800, 800], [850, 900], [900, 800]], "tension": 10.5}
+{"shape": "circle", "radius": 820}
+{"shape": "circle", "radius": 845, "filled": true}
+{"shape": "square", "side": 845}
+{"shape": "square", "side": 870, "rotation": 885}
+{"shape": "rectangle", "width": 860, "height": 870}
+{"shape": "rectangle", "width": 910, "height": 890, "cornerRadius": 865}
+{"shape": "triangle", "base": 880, "height": 885}
+{"shape": "triangle", "base": 900, "height": 905, "type": "isoceles"}
+{"shape": "ellipse", "rx": 900, "ry": 910}
+{"shape": "ellipse", "rx": 930, "ry": 915, "rotation": 930}
+{"shape": "polygon", "sides": 915, "radius": 930}
+{"shape": "polygon", "sides": 926, "radius": 935, "rotation": 935}
+{"shape": "line", "x1": 930, "y1": 930, "x2": 1030, "y2": 1030}
+{"shape": "line", "x1": 950, "y1": 960, "x2": 990, "y2": 1020, "strokeWidth": 942}
+{"shape": "arc", "cx": 1000, "cy": 1000, "radius": 980, "startAngle": 950, "endAngle": 1040}
+{"shape": "bezier", "points": [[960, 960], [1010, 1060], [1060, 960]], "tension": 12.5}
+{"shape": "circle", "radius": 980}
+{"shape": "circle", "radius": 1005, "filled": true}
+{"shape": "square", "side": 1005}
+{"shape": "square", "side": 1030, "rotation": 1045}
+{"shape": "rectangle", "width": 1020, "height": 1030}
+{"shape": "rectangle", "width": 1070, "height": 1050, "cornerRadius": 1025}
+{"shape": "triangle", "base": 1040, "height": 1045}
+{"shape": "triangle", "base": 1060, "height": 1065, "type": "isoceles"}
+{"shape": "ellipse", "rx": 1060, "ry": 1070}
+{"shape": "ellipse", "rx": 1090, "ry": 1075, "rotation": 1090}
+{"shape": "polygon", "sides": 1075, "radius": 1090}
+{"shape": "polygon", "sides": 1086, "radius": 1095, "rotation": 1095}
+{"shape": "line", "x1": 1090, "y1": 1090, "x2": 1190, "y2": 1190}
+{"shape": "line", "x1": 1110, "y1": 1120, "x2": 1150, "y2": 1180, "strokeWidth": 1102}
+{"shape": "arc", "cx": 1160, "cy": 1160, "radius": 1140, "startAngle": 1110, "endAngle": 1200}
+{"shape": "bezier", "points": [[1120, 1120], [1170, 1220], [1220, 1120]], "tension": 14.5}
+{"shape": "circle", "radius": 1140}
+{"shape": "circle", "radius": 1165, "filled": true}
+{"shape": "square", "side": 1165}
+{"shape": "square", "side": 1190, "rotation": 1205}
+{"shape": "rectangle", "width": 1180, "height": 1190}
+{"shape": "rectangle", "width": 1230, "height": 1210, "cornerRadius": 1185}
+{"shape": "triangle", "base": 1200, "height": 1205}
+{"shape": "triangle", "base": 1220, "height": 1225, "type": "isoceles"}
+{"shape": "ellipse", "rx": 1220, "ry": 1230}
+{"shape": "ellipse", "rx": 1250, "ry": 1235, "rotation": 1250}
+{"shape": "polygon", "sides": 1235, "radius": 1250}
+{"shape": "polygon", "sides": 1246, "radius": 1255, "rotation": 1255}
+{"shape": "line", "x1": 1250, "y1": 1250, "x2": 1350, "y2": 1350}
+{"shape": "line", "x1": 1270, "y1": 1280, "x2": 1310, "y2": 1340, "strokeWidth": 1262}
+{"shape": "arc", "cx": 1320, "cy": 1320, "radius": 1300, "startAngle": 1270, "endAngle": 1360}
+{"shape": "bezier", "points": [[1280, 1280], [1330, 1380], [1380, 1280]], "tension": 16.5}
+{"shape": "circle", "radius": 1300}
+{"shape": "circle", "radius": 1325, "filled": true}
+{"shape": "square", "side": 1325}
+{"shape": "square", "side": 1350, "rotation": 1365}
+{"shape": "rectangle", "width": 1340, "height": 1350}
+{"shape": "rectangle", "width": 1390, "height": 1370, "cornerRadius": 1345}
+{"shape": "triangle", "base": 1360, "height": 1365}
+{"shape": "triangle", "base": 1380, "height": 1385, "type": "isoceles"}
+{"shape": "ellipse", "rx": 1380, "ry": 1390}
+{"shape": "ellipse", "rx": 1410, "ry": 1395, "rotation": 1410}
+{"shape": "polygon", "sides": 1395, "radius": 1410}
+{"shape": "polygon", "sides": 1406, "radius": 1415, "rotation": 1415}
+{"shape": "line", "x1": 1410, "y1": 1410, "x2": 1510, "y2": 1510}
+{"shape": "line", "x1": 1430, "y1": 1440, "x2": 1470, "y2": 1500, "strokeWidth": 1422}
+{"shape": "arc", "cx": 1480, "cy": 1480, "radius": 1460, "startAngle": 1430, "endAngle": 1520}
+{"shape": "bezier", "points": [[1440, 1440], [1490, 1540], [1540, 1440]], "tension": 18.5}
+{"shape": "circle", "radius": 1460}
+{"shape": "circle", "radius": 1485, "filled": true}
+{"shape": "square", "side": 1485}
+{"shape": "square", "side": 1510, "rotation": 1525}
+{"shape": "rectangle", "width": 1500, "height": 1510}
+{"shape": "rectangle", "width": 1550, "height": 1530, "cornerRadius": 1505}
+{"shape": "triangle", "base": 1520, "height": 1525}
+{"shape": "triangle", "base": 1540, "height": 1545, "type": "isoceles"}
+{"shape": "ellipse", "rx": 1540, "ry": 1550}
+{"shape": "ellipse", "rx": 1570, "ry": 1555, "rotation": 1570}
+{"shape": "polygon", "sides": 1555, "radius": 1570}
+{"shape": "polygon", "sides": 1566, "radius": 1575, "rotation": 1575}
+{"shape": "line", "x1": 1570, "y1": 1570, "x2": 1670, "y2": 1670}
+{"shape": "line", "x1": 1590, "y1": 1600, "x2": 1630, "y2": 1660, "strokeWidth": 1582}
+{"shape": "arc", "cx": 1640, "cy": 1640, "radius": 1620, "startAngle": 1590, "endAngle": 1680}
+{"shape": "bezier", "points": [[1600, 1600], [1650, 1700], [1700, 1600]], "tension": 20.5}
+{"shape": "circle", "radius": 1620}
+{"shape": "circle", "radius": 1645, "filled": true}
+{"shape": "square", "side": 1645}
+{"shape": "square", "side": 1670, "rotation": 1685}
+{"shape": "rectangle", "width": 1660, "height": 1670}
+{"shape": "rectangle", "width": 1710, "height": 1690, "cornerRadius": 1665}
+{"shape": "triangle", "base": 1680, "height": 1685}
+{"shape": "triangle", "base": 1700, "height": 1705, "type": "isoceles"}
+{"shape": "ellipse", "rx": 1700, "ry": 1710}
+{"shape": "ellipse", "rx": 1730, "ry": 1715, "rotation": 1730}
+{"shape": "polygon", "sides": 1715, "radius": 1730}
+{"shape": "polygon", "sides": 1726, "radius": 1735, "rotation": 1735}
+{"shape": "line", "x1": 1730, "y1": 1730, "x2": 1830, "y2": 1830}
+{"shape": "line", "x1": 1750, "y1": 1760, "x2": 1790, "y2": 1820, "strokeWidth": 1742}
+{"shape": "arc", "cx": 1800, "cy": 1800, "radius": 1780, "startAngle": 1750, "endAngle": 1840}
+{"shape": "bezier", "points": [[1760, 1760], [1810, 1860], [1860, 1760]], "tension": 22.5}
+{"shape": "circle", "radius": 1780}
+{"shape": "circle", "radius": 1805, "filled": true}
+{"shape": "square", "side": 1805}
+{"shape": "square", "side": 1830, "rotation": 1845}
+{"shape": "rectangle", "width": 1820, "height": 1830}
+{"shape": "rectangle", "width": 1870, "height": 1850, "cornerRadius": 1825}
+{"shape": "triangle", "base": 1840, "height": 1845}
+{"shape": "triangle", "base": 1860, "height": 1865, "type": "isoceles"}
+{"shape": "ellipse", "rx": 1860, "ry": 1870}
+{"shape": "ellipse", "rx": 1890, "ry": 1875, "rotation": 1890}
+{"shape": "polygon", "sides": 1875, "radius": 1890}
+{"shape": "polygon", "sides": 1886, "radius": 1895, "rotation": 1895}
+{"shape": "line", "x1": 1890, "y1": 1890, "x2": 1990, "y2": 1990}
+{"shape": "line", "x1": 1910, "y1": 1920, "x2": 1950, "y2": 1980, "strokeWidth": 1902}
+{"shape": "arc", "cx": 1960, "cy": 1960, "radius": 1940, "startAngle": 1910, "endAngle": 2000}
+{"shape": "bezier", "points": [[1920, 1920], [1970, 2020], [2020, 1920]], "tension": 24.5}
+{"shape": "circle", "radius": 1940}
+{"shape": "circle", "radius": 1965, "filled": true}
+{"shape": "square", "side": 1965}
+{"shape": "square", "side": 1990, "rotation": 2005}
+{"shape": "rectangle", "width": 1980, "height": 1990}
+{"shape": "rectangle", "width": 2030, "height": 2010, "cornerRadius": 1985}
+{"shape": "triangle", "base": 2000, "height": 2005}
+{"shape": "triangle", "base": 2020, "height": 2025, "type": "isoceles"}

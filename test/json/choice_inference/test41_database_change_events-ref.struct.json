@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "after": {
+      "type": [
+        {
+          "$ref": "#/definitions/Document_after"
+        },
+        "null"
+      ]
+    },
+    "before": {
+      "type": [
+        {
+          "$ref": "#/definitions/Document_before"
+        },
+        "null"
+      ]
+    },
+    "op": {
+      "type": "string"
+    },
+    "source": {
+      "type": "object",
+      "name": "Document_source",
+      "properties": {
+        "connector": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "connector"
+      ]
+    },
+    "table": {
+      "type": "string"
+    },
+    "ts_ms": {
+      "type": "double"
+    }
+  },
+  "required": [
+    "after",
+    "before",
+    "op",
+    "table",
+    "ts_ms"
+  ],
+  "definitions": {
+    "Document_after": {
+      "type": "object",
+      "name": "Document_after",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "name": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id"
+      ]
+    },
+    "Document_before": {
+      "type": "object",
+      "name": "Document_before",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "name": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id"
+      ]
+    }
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "choice",
+  "$extends": "#/definitions/DocumentBase",
+  "selector": "action",
+  "choices": {
+    "click": {
+      "type": {
+        "$ref": "#/definitions/click"
+      }
+    },
+    "drag": {
+      "type": {
+        "$ref": "#/definitions/drag"
+      }
+    },
+    "hover": {
+      "type": {
+        "$ref": "#/definitions/hover"
+      }
+    },
+    "scroll": {
+      "type": {
+        "$ref": "#/definitions/scroll"
+      }
+    },
+    "submit": {
+      "type": {
+        "$ref": "#/definitions/submit"
+      }
+    },
+    "type": {
+      "type": {
+        "$ref": "#/definitions/type"
+      }
+    }
+  },
+  "definitions": {
+    "DocumentBase": {
+      "abstract": true,
+      "type": "object",
+      "name": "DocumentBase",
+      "properties": {
+        "action": {
+          "type": "string"
+        }
+      }
+    },
+    "click": {
+      "type": "object",
+      "name": "click",
+      "properties": {
+        "checked": {
+          "type": "boolean"
+        },
+        "href": {
+          "type": "string"
+        },
+        "target": {
+          "type": "string"
+        },
+        "x": {
+          "type": "integer"
+        },
+        "y": {
+          "type": "integer"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "target",
+        "x",
+        "y"
+      ]
+    },
+    "drag": {
+      "type": "object",
+      "name": "drag",
+      "properties": {
+        "from": {
+          "type": "object",
+          "name": "drag_from",
+          "properties": {
+            "x": {
+              "type": "integer"
+            },
+            "y": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "x",
+            "y"
+          ]
+        },
+        "target": {
+          "type": "string"
+        },
+        "to": {
+          "type": "object",
+          "name": "drag_to",
+          "properties": {
+            "x": {
+              "type": "integer"
+            },
+            "y": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "x",
+            "y"
+          ]
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "from",
+        "target",
+        "to"
+      ]
+    },
+    "hover": {
+      "type": "object",
+      "name": "hover",
+      "properties": {
+        "target": {
+          "type": "string"
+        },
+        "x": {
+          "type": "integer"
+        },
+        "y": {
+          "type": "integer"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "target",
+        "x",
+        "y"
+      ]
+    },
+    "scroll": {
+      "type": "object",
+      "name": "scroll",
+      "properties": {
+        "amount": {
+          "type": "integer"
+        },
+        "direction": {
+          "type": "string"
+        },
+        "smooth": {
+          "type": "boolean"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "amount",
+        "direction"
+      ]
+    },
+    "submit": {
+      "type": "object",
+      "name": "submit",
+      "properties": {
+        "formId": {
+          "type": "string"
+        },
+        "target": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "formId",
+        "target"
+      ]
+    },
+    "type": {
+      "type": "object",
+      "name": "type",
+      "properties": {
+        "append": {
+          "type": "boolean"
+        },
+        "field": {
+          "type": "string"
+        },
+        "target": {
+          "type": "string"
+        },
+        "text": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "field",
+        "target",
+        "text"
+      ]
+    }
+  }
+}

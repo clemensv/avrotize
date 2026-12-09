@@ -4,3 +4,197 @@
 {"type": "international", "id": 4, "origin": "NYC", "destination": "LON", "weight": 10.5, "cost": 75.0, "carrier": "DHL", "customsValue": 500.0, "hsCode": "8471.30"}
 {"type": "international", "id": 5, "origin": "LA", "destination": "TYO", "weight": 15.0, "cost": 95.0, "carrier": "FedEx", "customsValue": 1000.0, "hsCode": "6403.99", "dutiesPaid": true}
 {"type": "international", "id": 6, "origin": "MIA", "destination": "PAR", "weight": 8.0, "cost": 65.0, "carrier": "UPS", "customsValue": 200.0, "hsCode": "9503.00"}
+{"type": "domestic", "id": 71, "origin": "NYC", "destination": "LA", "weight": 11.375, "cost": 25.875, "carrier": "UPS"}
+{"type": "domestic", "id": 82, "origin": "CHI", "destination": "MIA", "weight": 6.0, "cost": 16.0, "carrier": "FedEx"}
+{"type": "domestic", "id": 93, "origin": "SEA", "destination": "DEN", "weight": 21.125, "cost": 36.125, "carrier": "USPS", "insurance": true}
+{"type": "international", "id": 104, "origin": "NYC", "destination": "LON", "weight": 11.75, "cost": 76.25, "carrier": "DHL", "customsValue": 501.25, "hsCode": "8471.30"}
+{"type": "international", "id": 115, "origin": "LA", "destination": "TYO", "weight": 16.375, "cost": 96.375, "carrier": "FedEx", "customsValue": 1001.375, "hsCode": "6403.99", "dutiesPaid": true}
+{"type": "international", "id": 126, "origin": "MIA", "destination": "PAR", "weight": 9.5, "cost": 66.5, "carrier": "UPS", "customsValue": 201.5, "hsCode": "9503.00"}
+{"type": "domestic", "id": 131, "origin": "NYC", "destination": "LA", "weight": 12.125, "cost": 26.625, "carrier": "UPS"}
+{"type": "domestic", "id": 142, "origin": "CHI", "destination": "MIA", "weight": 6.75, "cost": 16.75, "carrier": "FedEx"}
+{"type": "domestic", "id": 153, "origin": "SEA", "destination": "DEN", "weight": 21.875, "cost": 36.875, "carrier": "USPS", "insurance": true}
+{"type": "international", "id": 164, "origin": "NYC", "destination": "LON", "weight": 12.5, "cost": 77.0, "carrier": "DHL", "customsValue": 502.0, "hsCode": "8471.30"}
+{"type": "international", "id": 175, "origin": "LA", "destination": "TYO", "weight": 17.125, "cost": 97.125, "carrier": "FedEx", "customsValue": 1002.125, "hsCode": "6403.99", "dutiesPaid": true}
+{"type": "international", "id": 186, "origin": "MIA", "destination": "PAR", "weight": 10.25, "cost": 67.25, "carrier": "UPS", "customsValue": 202.25, "hsCode": "9503.00"}
+{"type": "domestic", "id": 191, "origin": "NYC", "destination": "LA", "weight": 12.875, "cost": 27.375, "carrier": "UPS"}
+{"type": "domestic", "id": 202, "origin": "CHI", "destination": "MIA", "weight": 7.5, "cost": 17.5, "carrier": "FedEx"}
+{"type": "domestic", "id": 213, "origin": "SEA", "destination": "DEN", "weight": 22.625, "cost": 37.625, "carrier": "USPS", "insurance": true}
+{"type": "international", "id": 224, "origin": "NYC", "destination": "LON", "weight": 13.25, "cost": 77.75, "carrier": "DHL", "customsValue": 502.75, "hsCode": "8471.30"}
+{"type": "international", "id": 235, "origin": "LA", "destination": "TYO", "weight": 17.875, "cost": 97.875, "carrier": "FedEx", "customsValue": 1002.875, "hsCode": "6403.99", "dutiesPaid": true}
+{"type": "international", "id": 246, "origin": "MIA", "destination": "PAR", "weight": 11.0, "cost": 68.0, "carrier": "UPS", "customsValue": 203.0, "hsCode": "9503.00"}
+{"type": "domestic", "id": 251, "origin": "NYC", "destination": "LA", "weight": 13.625, "cost": 28.125, "carrier": "UPS"}
+{"type": "domestic", "id": 262, "origin": "CHI", "destination": "MIA", "weight": 8.25, "cost": 18.25, "carrier": "FedEx"}
+{"type": "domestic", "id": 273, "origin": "SEA", "destination": "DEN", "weight": 23.375, "cost": 38.375, "carrier": "USPS", "insurance": true}
+{"type": "international", "id": 284, "origin": "NYC", "destination": "LON", "weight": 14.0, "cost": 78.5, "carrier": "DHL", "customsValue": 503.5, "hsCode": "8471.30"}
+{"type": "international", "id": 295, "origin": "LA", "destination": "TYO", "weight": 18.625, "cost": 98.625, "carrier": "FedEx", "customsValue": 1003.625, "hsCode": "6403.99", "dutiesPaid": true}
+{"type": "international", "id": 306, "origin": "MIA", "destination": "PAR", "weight": 11.75, "cost": 68.75, "carrier": "UPS", "customsValue": 203.75, "hsCode": "9503.00"}
+{"type": "domestic", "id": 311, "origin": "NYC", "destination": "LA", "weight": 14.375, "cost": 28.875, "carrier": "UPS"}
+{"type": "domestic", "id": 322, "origin": "CHI", "destination": "MIA", "weight": 9.0, "cost": 19.0, "carrier": "FedEx"}
+{"type": "domestic", "id": 333, "origin": "SEA", "destination": "DEN", "weight": 24.125, "cost": 39.125, "carrier": "USPS", "insurance": true}
+{"type": "international", "id": 344, "origin": "NYC", "destination": "LON", "weight": 14.75, "cost": 79.25, "carrier": "DHL", "customsValue": 504.25, "hsCode": "8471.30"}
+{"type": "international", "id": 355, "origin": "LA", "destination": "TYO", "weight": 19.375, "cost": 99.375, "carrier": "FedEx", "customsValue": 1004.375, "hsCode": "6403.99", "dutiesPaid": true}
+{"type": "international", "id": 366, "origin": "MIA", "destination": "PAR", "weight": 12.5, "cost": 69.5, "carrier": "UPS", "customsValue": 204.5, "hsCode": "9503.00"}
+{"type": "domestic", "id": 371, "origin": "NYC", "destination": "LA", "weight": 15.125, "cost": 29.625, "carrier": "UPS"}
+{"type": "domestic", "id": 382, "origin": "CHI", "destination": "MIA", "weight": 9.75, "cost": 19.75, "carrier": "FedEx"}
+{"type": "domestic", "id": 393, "origin": "SEA", "destination": "DEN", "weight": 24.875, "cost": 39.875, "carrier": "USPS", "insurance": true}
+{"type": "international", "id": 404, "origin": "NYC", "destination": "LON", "weight": 15.5, "cost": 80.0, "carrier": "DHL", "customsValue": 505.0, "hsCode": "8471.30"}
+{"type": "international", "id": 415, "origin": "LA", "destination": "TYO", "weight": 20.125, "cost": 100.125, "carrier": "FedEx", "customsValue": 1005.125, "hsCode": "6403.99", "dutiesPaid": true}
+{"type": "international", "id": 426, "origin": "MIA", "destination": "PAR", "weight": 13.25, "cost": 70.25, "carrier": "UPS", "customsValue": 205.25, "hsCode": "9503.00"}
+{"type": "domestic", "id": 431, "origin": "NYC", "destination": "LA", "weight": 15.875, "cost": 30.375, "carrier": "UPS"}
+{"type": "domestic", "id": 442, "origin": "CHI", "destination": "MIA", "weight": 10.5, "cost": 20.5, "carrier": "FedEx"}
+{"type": "domestic", "id": 453, "origin": "SEA", "destination": "DEN", "weight": 25.625, "cost": 40.625, "carrier": "USPS", "insurance": true}
+{"type": "international", "id": 464, "origin": "NYC", "destination": "LON", "weight": 16.25, "cost": 80.75, "carrier": "DHL", "customsValue": 505.75, "hsCode": "8471.30"}
+{"type": "international", "id": 475, "origin": "LA", "destination": "TYO", "weight": 20.875, "cost": 100.875, "carrier": "FedEx", "customsValue": 1005.875, "hsCode": "6403.99", "dutiesPaid": true}
+{"type": "international", "id": 486, "origin": "MIA", "destination": "PAR", "weight": 14.0, "cost": 71.0, "carrier": "UPS", "customsValue": 206.0, "hsCode": "9503.00"}
+{"type": "domestic", "id": 491, "origin": "NYC", "destination": "LA", "weight": 16.625, "cost": 31.125, "carrier": "UPS"}
+{"type": "domestic", "id": 502, "origin": "CHI", "destination": "MIA", "weight": 11.25, "cost": 21.25, "carrier": "FedEx"}
+{"type": "domestic", "id": 513, "origin": "SEA", "destination": "DEN", "weight": 26.375, "cost": 41.375, "carrier": "USPS", "insurance": true}
+{"type": "international", "id": 524, "origin": "NYC", "destination": "LON", "weight": 17.0, "cost": 81.5, "carrier": "DHL", "customsValue": 506.5, "hsCode": "8471.30"}
+{"type": "international", "id": 535, "origin": "LA", "destination": "TYO", "weight": 21.625, "cost": 101.625, "carrier": "FedEx", "customsValue": 1006.625, "hsCode": "6403.99", "dutiesPaid": true}
+{"type": "international", "id": 546, "origin": "MIA", "destination": "PAR", "weight": 14.75, "cost": 71.75, "carrier": "UPS", "customsValue": 206.75, "hsCode": "9503.00"}
+{"type": "domestic", "id": 551, "origin": "NYC", "destination": "LA", "weight": 17.375, "cost": 31.875, "carrier": "UPS"}
+{"type": "domestic", "id": 562, "origin": "CHI", "destination": "MIA", "weight": 12.0, "cost": 22.0, "carrier": "FedEx"}
+{"type": "domestic", "id": 573, "origin": "SEA", "destination": "DEN", "weight": 27.125, "cost": 42.125, "carrier": "USPS", "insurance": true}
+{"type": "international", "id": 584, "origin": "NYC", "destination": "LON", "weight": 17.75, "cost": 82.25, "carrier": "DHL", "customsValue": 507.25, "hsCode": "8471.30"}
+{"type": "international", "id": 595, "origin": "LA", "destination": "TYO", "weight": 22.375, "cost": 102.375, "carrier": "FedEx", "customsValue": 1007.375, "hsCode": "6403.99", "dutiesPaid": true}
+{"type": "international", "id": 606, "origin": "MIA", "destination": "PAR", "weight": 15.5, "cost": 72.5, "carrier": "UPS", "customsValue": 207.5, "hsCode": "9503.00"}
+{"type": "domestic", "id": 611, "origin": "NYC", "destination": "LA", "weight": 18.125, "cost": 32.625, "carrier": "UPS"}
+{"type": "domestic", "id": 622, "origin": "CHI", "destination": "MIA", "weight": 12.75, "cost": 22.75, "carrier": "FedEx"}
+{"type": "domestic", "id": 633, "origin": "SEA", "destination": "DEN", "weight": 27.875, "cost": 42.875, "carrier": "USPS", "insurance": true}
+{"type": "international", "id": 644, "origin": "NYC", "destination": "LON", "weight": 18.5, "cost": 83.0, "carrier": "DHL", "customsValue": 508.0, "hsCode": "8471.30"}
+{"type": "international", "id": 655, "origin": "LA", "destination": "TYO", "weight": 23.125, "cost": 103.125, "carrier": "FedEx", "customsValue": 1008.125, "hsCode": "6403.99", "dutiesPaid": true}
+{"type": "international", "id": 666, "origin": "MIA", "destination": "PAR", "weight": 16.25, "cost": 73.25, "carrier": "UPS", "customsValue": 208.25, "hsCode": "9503.00"}
+{"type": "domestic", "id": 671, "origin": "NYC", "destination": "LA", "weight": 18.875, "cost": 33.375, "carrier": "UPS"}
+{"type": "domestic", "id": 682, "origin": "CHI", "destination": "MIA", "weight": 13.5, "cost": 23.5, "carrier": "FedEx"}
+{"type": "domestic", "id": 693, "origin": "SEA", "destination": "DEN", "weight": 28.625, "cost": 43.625, "carrier": "USPS", "insurance": true}
+{"type": "international", "id": 704, "origin": "NYC", "destination": "LON", "weight": 19.25, "cost": 83.75, "carrier": "DHL", "customsValue": 508.75, "hsCode": "8471.30"}
+{"type": "international", "id": 715, "origin": "LA", "destination": "TYO", "weight": 23.875, "cost": 103.875, "carrier": "FedEx", "customsValue": 1008.875, "hsCode": "6403.99", "dutiesPaid": true}
+{"type": "international", "id": 726, "origin": "MIA", "destination": "PAR", "weight": 17.0, "cost": 74.0, "carrier": "UPS", "customsValue": 209.0, "hsCode": "9503.00"}
+{"type": "domestic", "id": 731, "origin": "NYC", "destination": "LA", "weight": 19.625, "cost": 34.125, "carrier": "UPS"}
+{"type": "domestic", "id": 742, "origin": "CHI", "destination": "MIA", "weight": 14.25, "cost": 24.25, "carrier": "FedEx"}
+{"type": "domestic", "id": 753, "origin": "SEA", "destination": "DEN", "weight": 29.375, "cost": 44.375, "carrier": "USPS", "insurance": true}
+{"type": "international", "id": 764, "origin": "NYC", "destination": "LON", "weight": 20.0, "cost": 84.5, "carrier": "DHL", "customsValue": 509.5, "hsCode": "8471.30"}
+{"type": "international", "id": 775, "origin": "LA", "destination": "TYO", "weight": 24.625, "cost": 104.625, "carrier": "FedEx", "customsValue": 1009.625, "hsCode": "6403.99", "dutiesPaid": true}
+{"type": "international", "id": 786, "origin": "MIA", "destination": "PAR", "weight": 17.75, "cost": 74.75, "carrier": "UPS", "customsValue": 209.75, "hsCode": "9503.00"}
+{"type": "domestic", "id": 791, "origin": "NYC", "destination": "LA", "weight": 20.375, "cost": 34.875, "carrier": "UPS"}
+{"type": "domestic", "id": 802, "origin": "CHI", "destination": "MIA", "weight": 15.0, "cost": 25.0, "carrier": "FedEx"}
+{"type": "domestic", "id": 813, "origin": "SEA", "destination": "DEN", "weight": 30.125, "cost": 45.125, "carrier": "USPS", "insurance": true}
+{"type": "international", "id": 824, "origin": "NYC", "destination": "LON", "weight": 20.75, "cost": 85.25, "carrier": "DHL", "customsValue": 510.25, "hsCode": "8471.30"}
+{"type": "international", "id": 835, "origin": "LA", "destination": "TYO", "weight": 25.375, "cost": 105.375, "carrier": "FedEx", "customsValue": 1010.375, "hsCode": "6403.99", "dutiesPaid": true}
+{"type": "international", "id": 846, "origin": "MIA", "destination": "PAR", "weight": 18.5, "cost": 75.5, "carrier": "UPS", "customsValue": 210.5, "hsCode": "9503.00"}
+{"type": "domestic", "id": 851, "origin": "NYC", "destination": "LA", "weight": 21.125, "cost": 35.625, "carrier": "UPS"}
+{"type": "domestic", "id": 862, "origin": "CHI", "destination": "MIA", "weight": 15.75, "cost": 25.75, "carrier": "FedEx"}
+{"type": "domestic", "id": 873, "origin": "SEA", "destination": "DEN", "weight": 30.875, "cost": 45.875, "carrier": "USPS", "insurance": true}
+{"type": "international", "id": 884, "origin": "NYC", "destination": "LON", "weight": 21.5, "cost": 86.0, "carrier": "DHL", "customsValue": 511.0, "hsCode": "8471.30"}
+{"type": "international", "id": 895, "origin": "LA", "destination": "TYO", "weight": 26.125, "cost": 106.125, "carrier": "FedEx", "customsValue": 1011.125, "hsCode": "6403.99", "dutiesPaid": true}
+{"type": "international", "id": 906, "origin": "MIA", "destination": "PAR", "weight": 19.25, "cost": 76.25, "carrier": "UPS", "customsValue": 211.25, "hsCode": "9503.00"}
+{"type": "domestic", "id": 911, "origin": "NYC", "destination": "LA", "weight": 21.875, "cost": 36.375, "carrier": "UPS"}
+{"type": "domestic", "id": 922, "origin": "CHI", "destination": "MIA", "weight": 16.5, "cost": 26.5, "carrier": "FedEx"}
+{"type": "domestic", "id": 933, "origin": "SEA", "destination": "DEN", "weight": 31.625, "cost": 46.625, "carrier": "USPS", "insurance": true}
+{"type": "international", "id": 944, "origin": "NYC", "destination": "LON", "weight": 22.25, "cost": 86.75, "carrier": "DHL", "customsValue": 511.75, "hsCode": "8471.30"}
+{"type": "international", "id": 955, "origin": "LA", "destination": "TYO", "weight": 26.875, "cost": 106.875, "carrier": "FedEx", "customsValue": 1011.875, "hsCode": "6403.99", "dutiesPaid": true}
+{"type": "international", "id": 966, "origin": "MIA", "destination": "PAR", "weight": 20.0, "cost": 77.0, "carrier": "UPS", "customsValue": 212.0, "hsCode": "9503.00"}
+{"type": "domestic", "id": 971, "origin": "NYC", "destination": "LA", "weight": 22.625, "cost": 37.125, "carrier": "UPS"}
+{"type": "domestic", "id": 982, "origin": "CHI", "destination": "MIA", "weight": 17.25, "cost": 27.25, "carrier": "FedEx"}
+{"type": "domestic", "id": 993, "origin": "SEA", "destination": "DEN", "weight": 32.375, "cost": 47.375, "carrier": "USPS", "insurance": true}
+{"type": "international", "id": 1004, "origin": "NYC", "destination": "LON", "weight": 23.0, "cost": 87.5, "carrier": "DHL", "customsValue": 512.5, "hsCode": "8471.30"}
+{"type": "international", "id": 1015, "origin": "LA", "destination": "TYO", "weight": 27.625, "cost": 107.625, "carrier": "FedEx", "customsValue": 1012.625, "hsCode": "6403.99", "dutiesPaid": true}
+{"type": "international", "id": 1026, "origin": "MIA", "destination": "PAR", "weight": 20.75, "cost": 77.75, "carrier": "UPS", "customsValue": 212.75, "hsCode": "9503.00"}
+{"type": "domestic", "id": 1031, "origin": "NYC", "destination": "LA", "weight": 23.375, "cost": 37.875, "carrier": "UPS"}
+{"type": "domestic", "id": 1042, "origin": "CHI", "destination": "MIA", "weight": 18.0, "cost": 28.0, "carrier": "FedEx"}
+{"type": "domestic", "id": 1053, "origin": "SEA", "destination": "DEN", "weight": 33.125, "cost": 48.125, "carrier": "USPS", "insurance": true}
+{"type": "international", "id": 1064, "origin": "NYC", "destination": "LON", "weight": 23.75, "cost": 88.25, "carrier": "DHL", "customsValue": 513.25, "hsCode": "8471.30"}
+{"type": "international", "id": 1075, "origin": "LA", "destination": "TYO", "weight": 28.375, "cost": 108.375, "carrier": "FedEx", "customsValue": 1013.375, "hsCode": "6403.99", "dutiesPaid": true}
+{"type": "international", "id": 1086, "origin": "MIA", "destination": "PAR", "weight": 21.5, "cost": 78.5, "carrier": "UPS", "customsValue": 213.5, "hsCode": "9503.00"}
+{"type": "domestic", "id": 1091, "origin": "NYC", "destination": "LA", "weight": 24.125, "cost": 38.625, "carrier": "UPS"}
+{"type": "domestic", "id": 1102, "origin": "CHI", "destination": "MIA", "weight": 18.75, "cost": 28.75, "carrier": "FedEx"}
+{"type": "domestic", "id": 1113, "origin": "SEA", "destination": "DEN", "weight": 33.875, "cost": 48.875, "carrier": "USPS", "insurance": true}
+{"type": "international", "id": 1124, "origin": "NYC", "destination": "LON", "weight": 24.5, "cost": 89.0, "carrier": "DHL", "customsValue": 514.0, "hsCode": "8471.30"}
+{"type": "international", "id": 1135, "origin": "LA", "destination": "TYO", "weight": 29.125, "cost": 109.125, "carrier": "FedEx", "customsValue": 1014.125, "hsCode": "6403.99", "dutiesPaid": true}
+{"type": "international", "id": 1146, "origin": "MIA", "destination": "PAR", "weight": 22.25, "cost": 79.25, "carrier": "UPS", "customsValue": 214.25, "hsCode": "9503.00"}
+{"type": "domestic", "id": 1151, "origin": "NYC", "destination": "LA", "weight": 24.875, "cost": 39.375, "carrier": "UPS"}
+{"type": "domestic", "id": 1162, "origin": "CHI", "destination": "MIA", "weight": 19.5, "cost": 29.5, "carrier": "FedEx"}
+{"type": "domestic", "id": 1173, "origin": "SEA", "destination": "DEN", "weight": 34.625, "cost": 49.625, "carrier": "USPS", "insurance": true}
+{"type": "international", "id": 1184, "origin": "NYC", "destination": "LON", "weight": 25.25, "cost": 89.75, "carrier": "DHL", "customsValue": 514.75, "hsCode": "8471.30"}
+{"type": "international", "id": 1195, "origin": "LA", "destination": "TYO", "weight": 29.875, "cost": 109.875, "carrier": "FedEx", "customsValue": 1014.875, "hsCode": "6403.99", "dutiesPaid": true}
+{"type": "international", "id": 1206, "origin": "MIA", "destination": "PAR", "weight": 23.0, "cost": 80.0, "carrier": "UPS", "customsValue": 215.0, "hsCode": "9503.00"}
+{"type": "domestic", "id": 1211, "origin": "NYC", "destination": "LA", "weight": 25.625, "cost": 40.125, "carrier": "UPS"}
+{"type": "domestic", "id": 1222, "origin": "CHI", "destination": "MIA", "weight": 20.25, "cost": 30.25, "carrier": "FedEx"}
+{"type": "domestic", "id": 1233, "origin": "SEA", "destination": "DEN", "weight": 35.375, "cost": 50.375, "carrier": "USPS", "insurance": true}
+{"type": "international", "id": 1244, "origin": "NYC", "destination": "LON", "weight": 26.0, "cost": 90.5, "carrier": "DHL", "customsValue": 515.5, "hsCode": "8471.30"}
+{"type": "international", "id": 1255, "origin": "LA", "destination": "TYO", "weight": 30.625, "cost": 110.625, "carrier": "FedEx", "customsValue": 1015.625, "hsCode": "6403.99", "dutiesPaid": true}
+{"type": "international", "id": 1266, "origin": "MIA", "destination": "PAR", "weight": 23.75, "cost": 80.75, "carrier": "UPS", "customsValue": 215.75, "hsCode": "9503.00"}
+{"type": "domestic", "id": 1271, "origin": "NYC", "destination": "LA", "weight": 26.375, "cost": 40.875, "carrier": "UPS"}
+{"type": "domestic", "id": 1282, "origin": "CHI", "destination": "MIA", "weight": 21.0, "cost": 31.0, "carrier": "FedEx"}
+{"type": "domestic", "id": 1293, "origin": "SEA", "destination": "DEN", "weight": 36.125, "cost": 51.125, "carrier": "USPS", "insurance": true}
+{"type": "international", "id": 1304, "origin": "NYC", "destination": "LON", "weight": 26.75, "cost": 91.25, "carrier": "DHL", "customsValue": 516.25, "hsCode": "8471.30"}
+{"type": "international", "id": 1315, "origin": "LA", "destination": "TYO", "weight": 31.375, "cost": 111.375, "carrier": "FedEx", "customsValue": 1016.375, "hsCode": "6403.99", "dutiesPaid": true}
+{"type": "international", "id": 1326, "origin": "MIA", "destination": "PAR", "weight": 24.5, "cost": 81.5, "carrier": "UPS", "customsValue": 216.5, "hsCode": "9503.00"}
+{"type": "domestic", "id": 1331, "origin": "NYC", "destination": "LA", "weight": 27.125, "cost": 41.625, "carrier": "UPS"}
+{"type": "domestic", "id": 1342, "origin": "CHI", "destination": "MIA", "weight": 21.75, "cost": 31.75, "carrier": "FedEx"}
+{"type": "domestic", "id": 1353, "origin": "SEA", "destination": "DEN", "weight": 36.875, "cost": 51.875, "carrier": "USPS", "insurance": true}
+{"type": "international", "id": 1364, "origin": "NYC", "destination": "LON", "weight": 27.5, "cost": 92.0, "carrier": "DHL", "customsValue": 517.0, "hsCode": "8471.30"}
+{"type": "international", "id": 1375, "origin": "LA", "destination": "TYO", "weight": 32.125, "cost": 112.125, "carrier": "FedEx", "customsValue": 1017.125, "hsCode": "6403.99", "dutiesPaid": true}
+{"type": "international", "id": 1386, "origin": "MIA", "destination": "PAR", "weight": 25.25, "cost": 82.25, "carrier": "UPS", "customsValue": 217.25, "hsCode": "9503.00"}
+{"type": "domestic", "id": 1391, "origin": "NYC", "destination": "LA", "weight": 27.875, "cost": 42.375, "carrier": "UPS"}
+{"type": "domestic", "id": 1402, "origin": "CHI", "destination": "MIA", "weight": 22.5, "cost": 32.5, "carrier": "FedEx"}
+{"type": "domestic", "id": 1413, "origin": "SEA", "destination": "DEN", "weight": 37.625, "cost": 52.625, "carrier": "USPS", "insurance": true}
+{"type": "international", "id": 1424, "origin": "NYC", "destination": "LON", "weight": 28.25, "cost": 92.75, "carrier": "DHL", "customsValue": 517.75, "hsCode": "8471.30"}
+{"type": "international", "id": 1435, "origin": "LA", "destination": "TYO", "weight": 32.875, "cost": 112.875, "carrier": "FedEx", "customsValue": 1017.875, "hsCode": "6403.99", "dutiesPaid": true}
+{"type": "international", "id": 1446, "origin": "MIA", "destination": "PAR", "weight": 26.0, "cost": 83.0, "carrier": "UPS", "customsValue": 218.0, "hsCode": "9503.00"}
+{"type": "domestic", "id": 1451, "origin": "NYC", "destination": "LA", "weight": 28.625, "cost": 43.125, "carrier": "UPS"}
+{"type": "domestic", "id": 1462, "origin": "CHI", "destination": "MIA", "weight": 23.25, "cost": 33.25, "carrier": "FedEx"}
+{"type": "domestic", "id": 1473, "origin": "SEA", "destination": "DEN", "weight": 38.375, "cost": 53.375, "carrier": "USPS", "insurance": true}
+{"type": "international", "id": 1484, "origin": "NYC", "destination": "LON", "weight": 29.0, "cost": 93.5, "carrier": "DHL", "customsValue": 518.5, "hsCode": "8471.30"}
+{"type": "international", "id": 1495, "origin": "LA", "destination": "TYO", "weight": 33.625, "cost": 113.625, "carrier": "FedEx", "customsValue": 1018.625, "hsCode": "6403.99", "dutiesPaid": true}
+{"type": "international", "id": 1506, "origin": "MIA", "destination": "PAR", "weight": 26.75, "cost": 83.75, "carrier": "UPS", "customsValue": 218.75, "hsCode": "9503.00"}
+{"type": "domestic", "id": 1511, "origin": "NYC", "destination": "LA", "weight": 29.375, "cost": 43.875, "carrier": "UPS"}
+{"type": "domestic", "id": 1522, "origin": "CHI", "destination": "MIA", "weight": 24.0, "cost": 34.0, "carrier": "FedEx"}
+{"type": "domestic", "id": 1533, "origin": "SEA", "destination": "DEN", "weight": 39.125, "cost": 54.125, "carrier": "USPS", "insurance": true}
+{"type": "international", "id": 1544, "origin": "NYC", "destination": "LON", "weight": 29.75, "cost": 94.25, "carrier": "DHL", "customsValue": 519.25, "hsCode": "8471.30"}
+{"type": "international", "id": 1555, "origin": "LA", "destination": "TYO", "weight": 34.375, "cost": 114.375, "carrier": "FedEx", "customsValue": 1019.375, "hsCode": "6403.99", "dutiesPaid": true}
+{"type": "international", "id": 1566, "origin": "MIA", "destination": "PAR", "weight": 27.5, "cost": 84.5, "carrier": "UPS", "customsValue": 219.5, "hsCode": "9503.00"}
+{"type": "domestic", "id": 1571, "origin": "NYC", "destination": "LA", "weight": 30.125, "cost": 44.625, "carrier": "UPS"}
+{"type": "domestic", "id": 1582, "origin": "CHI", "destination": "MIA", "weight": 24.75, "cost": 34.75, "carrier": "FedEx"}
+{"type": "domestic", "id": 1593, "origin": "SEA", "destination": "DEN", "weight": 39.875, "cost": 54.875, "carrier": "USPS", "insurance": true}
+{"type": "international", "id": 1604, "origin": "NYC", "destination": "LON", "weight": 30.5, "cost": 95.0, "carrier": "DHL", "customsValue": 520.0, "hsCode": "8471.30"}
+{"type": "international", "id": 1615, "origin": "LA", "destination": "TYO", "weight": 35.125, "cost": 115.125, "carrier": "FedEx", "customsValue": 1020.125, "hsCode": "6403.99", "dutiesPaid": true}
+{"type": "international", "id": 1626, "origin": "MIA", "destination": "PAR", "weight": 28.25, "cost": 85.25, "carrier": "UPS", "customsValue": 220.25, "hsCode": "9503.00"}
+{"type": "domestic", "id": 1631, "origin": "NYC", "destination": "LA", "weight": 30.875, "cost": 45.375, "carrier": "UPS"}
+{"type": "domestic", "id": 1642, "origin": "CHI", "destination": "MIA", "weight": 25.5, "cost": 35.5, "carrier": "FedEx"}
+{"type": "domestic", "id": 1653, "origin": "SEA", "destination": "DEN", "weight": 40.625, "cost": 55.625, "carrier": "USPS", "insurance": true}
+{"type": "international", "id": 1664, "origin": "NYC", "destination": "LON", "weight": 31.25, "cost": 95.75, "carrier": "DHL", "customsValue": 520.75, "hsCode": "8471.30"}
+{"type": "international", "id": 1675, "origin": "LA", "destination": "TYO", "weight": 35.875, "cost": 115.875, "carrier": "FedEx", "customsValue": 1020.875, "hsCode": "6403.99", "dutiesPaid": true}
+{"type": "international", "id": 1686, "origin": "MIA", "destination": "PAR", "weight": 29.0, "cost": 86.0, "carrier": "UPS", "customsValue": 221.0, "hsCode": "9503.00"}
+{"type": "domestic", "id": 1691, "origin": "NYC", "destination": "LA", "weight": 31.625, "cost": 46.125, "carrier": "UPS"}
+{"type": "domestic", "id": 1702, "origin": "CHI", "destination": "MIA", "weight": 26.25, "cost": 36.25, "carrier": "FedEx"}
+{"type": "domestic", "id": 1713, "origin": "SEA", "destination": "DEN", "weight": 41.375, "cost": 56.375, "carrier": "USPS", "insurance": true}
+{"type": "international", "id": 1724, "origin": "NYC", "destination": "LON", "weight": 32.0, "cost": 96.5, "carrier": "DHL", "customsValue": 521.5, "hsCode": "8471.30"}
+{"type": "international", "id": 1735, "origin": "LA", "destination": "TYO", "weight": 36.625, "cost": 116.625, "carrier": "FedEx", "customsValue": 1021.625, "hsCode": "6403.99", "dutiesPaid": true}
+{"type": "international", "id": 1746, "origin": "MIA", "destination": "PAR", "weight": 29.75, "cost": 86.75, "carrier": "UPS", "customsValue": 221.75, "hsCode": "9503.00"}
+{"type": "domestic", "id": 1751, "origin": "NYC", "destination": "LA", "weight": 32.375, "cost": 46.875, "carrier": "UPS"}
+{"type": "domestic", "id": 1762, "origin": "CHI", "destination": "MIA", "weight": 27.0, "cost": 37.0, "carrier": "FedEx"}
+{"type": "domestic", "id": 1773, "origin": "SEA", "destination": "DEN", "weight": 42.125, "cost": 57.125, "carrier": "USPS", "insurance": true}
+{"type": "international", "id": 1784, "origin": "NYC", "destination": "LON", "weight": 32.75, "cost": 97.25, "carrier": "DHL", "customsValue": 522.25, "hsCode": "8471.30"}
+{"type": "international", "id": 1795, "origin": "LA", "destination": "TYO", "weight": 37.375, "cost": 117.375, "carrier": "FedEx", "customsValue": 1022.375, "hsCode": "6403.99", "dutiesPaid": true}
+{"type": "international", "id": 1806, "origin": "MIA", "destination": "PAR", "weight": 30.5, "cost": 87.5, "carrier": "UPS", "customsValue": 222.5, "hsCode": "9503.00"}
+{"type": "domestic", "id": 1811, "origin": "NYC", "destination": "LA", "weight": 33.125, "cost": 47.625, "carrier": "UPS"}
+{"type": "domestic", "id": 1822, "origin": "CHI", "destination": "MIA", "weight": 27.75, "cost": 37.75, "carrier": "FedEx"}
+{"type": "domestic", "id": 1833, "origin": "SEA", "destination": "DEN", "weight": 42.875, "cost": 57.875, "carrier": "USPS", "insurance": true}
+{"type": "international", "id": 1844, "origin": "NYC", "destination": "LON", "weight": 33.5, "cost": 98.0, "carrier": "DHL", "customsValue": 523.0, "hsCode": "8471.30"}
+{"type": "international", "id": 1855, "origin": "LA", "destination": "TYO", "weight": 38.125, "cost": 118.125, "carrier": "FedEx", "customsValue": 1023.125, "hsCode": "6403.99", "dutiesPaid": true}
+{"type": "international", "id": 1866, "origin": "MIA", "destination": "PAR", "weight": 31.25, "cost": 88.25, "carrier": "UPS", "customsValue": 223.25, "hsCode": "9503.00"}
+{"type": "domestic", "id": 1871, "origin": "NYC", "destination": "LA", "weight": 33.875, "cost": 48.375, "carrier": "UPS"}
+{"type": "domestic", "id": 1882, "origin": "CHI", "destination": "MIA", "weight": 28.5, "cost": 38.5, "carrier": "FedEx"}
+{"type": "domestic", "id": 1893, "origin": "SEA", "destination": "DEN", "weight": 43.625, "cost": 58.625, "carrier": "USPS", "insurance": true}
+{"type": "international", "id": 1904, "origin": "NYC", "destination": "LON", "weight": 34.25, "cost": 98.75, "carrier": "DHL", "customsValue": 523.75, "hsCode": "8471.30"}
+{"type": "international", "id": 1915, "origin": "LA", "destination": "TYO", "weight": 38.875, "cost": 118.875, "carrier": "FedEx", "customsValue": 1023.875, "hsCode": "6403.99", "dutiesPaid": true}
+{"type": "international", "id": 1926, "origin": "MIA", "destination": "PAR", "weight": 32.0, "cost": 89.0, "carrier": "UPS", "customsValue": 224.0, "hsCode": "9503.00"}
+{"type": "domestic", "id": 1931, "origin": "NYC", "destination": "LA", "weight": 34.625, "cost": 49.125, "carrier": "UPS"}
+{"type": "domestic", "id": 1942, "origin": "CHI", "destination": "MIA", "weight": 29.25, "cost": 39.25, "carrier": "FedEx"}
+{"type": "domestic", "id": 1953, "origin": "SEA", "destination": "DEN", "weight": 44.375, "cost": 59.375, "carrier": "USPS", "insurance": true}
+{"type": "international", "id": 1964, "origin": "NYC", "destination": "LON", "weight": 35.0, "cost": 99.5, "carrier": "DHL", "customsValue": 524.5, "hsCode": "8471.30"}
+{"type": "international", "id": 1975, "origin": "LA", "destination": "TYO", "weight": 39.625, "cost": 119.625, "carrier": "FedEx", "customsValue": 1024.625, "hsCode": "6403.99", "dutiesPaid": true}
+{"type": "international", "id": 1986, "origin": "MIA", "destination": "PAR", "weight": 32.75, "cost": 89.75, "carrier": "UPS", "customsValue": 224.75, "hsCode": "9503.00"}
+{"type": "domestic", "id": 1991, "origin": "NYC", "destination": "LA", "weight": 35.375, "cost": 49.875, "carrier": "UPS"}
+{"type": "domestic", "id": 2002, "origin": "CHI", "destination": "MIA", "weight": 30.0, "cost": 40.0, "carrier": "FedEx"}

@@ -1,0 +1,84 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "data": {
+      "type": "object",
+      "name": "Document_data",
+      "properties": {
+        "amount": {
+          "type": "double"
+        },
+        "discount": {
+          "type": "integer"
+        },
+        "email": {
+          "type": "string"
+        },
+        "items": {
+          "type": "integer"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "order",
+            "payment",
+            "user"
+          ]
+        },
+        "method": {
+          "type": "string",
+          "enum": [
+            "card",
+            "paypal"
+          ]
+        },
+        "name": {
+          "type": "string"
+        },
+        "orderId": {
+          "type": "integer"
+        },
+        "paymentId": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string"
+        },
+        "total": {
+          "type": "double"
+        },
+        "userId": {
+          "type": "integer"
+        },
+        "verified": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "kind"
+      ]
+    },
+    "id": {
+      "type": "string"
+    },
+    "source": {
+      "type": "string"
+    },
+    "specversion": {
+      "type": "string"
+    },
+    "type": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "data",
+    "id",
+    "source",
+    "specversion",
+    "type"
+  ]
+}

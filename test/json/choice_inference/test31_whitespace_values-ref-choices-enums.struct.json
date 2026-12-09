@@ -1,0 +1,127 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "choice",
+  "$extends": "#/definitions/DocumentBase",
+  "selector": "type",
+  "choices": {
+    " leading space": {
+      "type": {
+        "$ref": "#/definitions/_leading_space"
+      }
+    },
+    "simple value": {
+      "type": {
+        "$ref": "#/definitions/simple_value"
+      }
+    },
+    "trailing space ": {
+      "type": {
+        "$ref": "#/definitions/trailing_space_"
+      }
+    },
+    "value with  spaces": {
+      "type": {
+        "$ref": "#/definitions/value_with__spaces"
+      }
+    }
+  },
+  "definitions": {
+    "DocumentBase": {
+      "abstract": true,
+      "type": "object",
+      "name": "DocumentBase",
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            " leading space",
+            "simple value",
+            "trailing space ",
+            "value with  spaces"
+          ]
+        }
+      }
+    },
+    "_leading_space": {
+      "type": "object",
+      "name": "_leading_space",
+      "properties": {
+        "error": {
+          "type": "string"
+        },
+        "result": {
+          "type": "boolean"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "error",
+        "result"
+      ]
+    },
+    "simple_value": {
+      "type": "object",
+      "name": "simple_value",
+      "properties": {
+        "data": {
+          "type": "object",
+          "name": "simple_value_data",
+          "properties": {
+            "a": {
+              "type": "integer"
+            },
+            "b": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "a"
+          ]
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "data"
+      ]
+    },
+    "trailing_space_": {
+      "type": "object",
+      "name": "trailing_space_",
+      "properties": {
+        "message": {
+          "type": "string"
+        },
+        "result": {
+          "type": "boolean"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "message",
+        "result"
+      ]
+    },
+    "value_with__spaces": {
+      "type": "object",
+      "name": "value_with__spaces",
+      "properties": {
+        "count": {
+          "type": "integer"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          }
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "count",
+        "items"
+      ]
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "base": {
+      "type": "integer"
+    },
+    "cornerRadius": {
+      "type": "integer"
+    },
+    "cx": {
+      "type": "integer"
+    },
+    "cy": {
+      "type": "integer"
+    },
+    "endAngle": {
+      "type": "integer"
+    },
+    "filled": {
+      "type": "boolean"
+    },
+    "height": {
+      "type": "integer"
+    },
+    "points": {
+      "type": "array",
+      "items": {
+        "type": "array",
+        "items": {
+          "type": "integer"
+        }
+      }
+    },
+    "radius": {
+      "type": "integer"
+    },
+    "rotation": {
+      "type": "integer"
+    },
+    "rx": {
+      "type": "integer"
+    },
+    "ry": {
+      "type": "integer"
+    },
+    "shape": {
+      "type": "string",
+      "enum": [
+        "arc",
+        "bezier",
+        "circle",
+        "ellipse",
+        "line",
+        "polygon",
+        "rectangle",
+        "square",
+        "triangle"
+      ]
+    },
+    "side": {
+      "type": "integer"
+    },
+    "sides": {
+      "type": "integer"
+    },
+    "startAngle": {
+      "type": "integer"
+    },
+    "strokeWidth": {
+      "type": "integer"
+    },
+    "tension": {
+      "type": "double"
+    },
+    "type": {
+      "type": "string"
+    },
+    "width": {
+      "type": "integer"
+    },
+    "x1": {
+      "type": "integer"
+    },
+    "x2": {
+      "type": "integer"
+    },
+    "y1": {
+      "type": "integer"
+    },
+    "y2": {
+      "type": "integer"
+    }
+  },
+  "required": [
+    "shape"
+  ]
+}

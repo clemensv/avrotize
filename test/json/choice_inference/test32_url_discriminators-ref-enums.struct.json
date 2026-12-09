@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "_context": {
+      "type": "string",
+      "altnames": {
+        "json": "@context"
+      }
+    },
+    "birthDate": {
+      "type": "date"
+    },
+    "brand": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string"
+    },
+    "employees": {
+      "type": "integer"
+    },
+    "location": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "price": {
+      "type": "double"
+    },
+    "sku": {
+      "type": "string"
+    },
+    "startDate": {
+      "type": "date"
+    },
+    "url": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "_context",
+    "name"
+  ]
+}

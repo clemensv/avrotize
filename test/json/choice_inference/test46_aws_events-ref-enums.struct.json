@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "account": {
+      "type": "string"
+    },
+    "detail": {
+      "type": "object",
+      "name": "Document_detail",
+      "properties": {
+        "amount": {
+          "type": "double"
+        },
+        "bucket": {
+          "type": "string"
+        },
+        "duration": {
+          "type": "integer"
+        },
+        "functionName": {
+          "type": "string"
+        },
+        "instance_id": {
+          "type": "string",
+          "altnames": {
+            "json": "instance-id"
+          }
+        },
+        "key": {
+          "type": "string"
+        },
+        "orderId": {
+          "type": "integer"
+        },
+        "size": {
+          "type": "integer"
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "running",
+            "stopped"
+          ]
+        },
+        "success": {
+          "type": "boolean"
+        }
+      }
+    },
+    "detail_type": {
+      "type": "string",
+      "enum": [
+        "EC2 Instance State-change Notification",
+        "Lambda Function Invocation Result",
+        "Object Created",
+        "Object Deleted",
+        "OrderPlaced"
+      ],
+      "altnames": {
+        "json": "detail-type"
+      }
+    },
+    "region": {
+      "type": "string",
+      "enum": [
+        "eu-west-1",
+        "us-east-1",
+        "us-west-2"
+      ]
+    },
+    "source": {
+      "type": "string",
+      "enum": [
+        "aws.ec2",
+        "aws.lambda",
+        "aws.s3",
+        "custom.app"
+      ]
+    },
+    "time": {
+      "type": "datetime"
+    }
+  },
+  "required": [
+    "detail",
+    "detail_type",
+    "region",
+    "source",
+    "time"
+  ]
+}

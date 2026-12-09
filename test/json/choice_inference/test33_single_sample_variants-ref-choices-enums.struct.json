@@ -1,0 +1,184 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "choice",
+  "$extends": "#/definitions/DocumentBase",
+  "selector": "recordType",
+  "choices": {
+    "credit": {
+      "type": {
+        "$ref": "#/definitions/credit"
+      }
+    },
+    "invoice": {
+      "type": {
+        "$ref": "#/definitions/invoice"
+      }
+    },
+    "order": {
+      "type": {
+        "$ref": "#/definitions/order"
+      }
+    },
+    "quote": {
+      "type": {
+        "$ref": "#/definitions/quote"
+      }
+    },
+    "receipt": {
+      "type": {
+        "$ref": "#/definitions/receipt"
+      }
+    },
+    "refund": {
+      "type": {
+        "$ref": "#/definitions/refund"
+      }
+    }
+  },
+  "definitions": {
+    "DocumentBase": {
+      "abstract": true,
+      "type": "object",
+      "name": "DocumentBase",
+      "properties": {
+        "amount": {
+          "type": "double"
+        },
+        "recordType": {
+          "type": "string",
+          "enum": [
+            "credit",
+            "invoice",
+            "order",
+            "quote",
+            "receipt",
+            "refund"
+          ]
+        }
+      },
+      "required": [
+        "amount"
+      ]
+    },
+    "credit": {
+      "type": "object",
+      "name": "credit",
+      "properties": {
+        "creditNumber": {
+          "type": "string"
+        },
+        "expiresAt": {
+          "type": "date"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "creditNumber",
+        "expiresAt"
+      ]
+    },
+    "invoice": {
+      "type": "object",
+      "name": "invoice",
+      "properties": {
+        "dueDate": {
+          "type": "date"
+        },
+        "invoiceNumber": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "dueDate",
+        "invoiceNumber"
+      ]
+    },
+    "order": {
+      "type": "object",
+      "name": "order",
+      "properties": {
+        "items": {
+          "type": "integer"
+        },
+        "orderNumber": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "items",
+        "orderNumber",
+        "status"
+      ]
+    },
+    "quote": {
+      "type": "object",
+      "name": "quote",
+      "properties": {
+        "items": {
+          "type": "integer"
+        },
+        "quoteNumber": {
+          "type": "string"
+        },
+        "validUntil": {
+          "type": "date"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "items",
+        "quoteNumber",
+        "validUntil"
+      ]
+    },
+    "receipt": {
+      "type": "object",
+      "name": "receipt",
+      "properties": {
+        "method": {
+          "type": "string"
+        },
+        "paidDate": {
+          "type": "date"
+        },
+        "receiptNumber": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "method",
+        "paidDate",
+        "receiptNumber"
+      ]
+    },
+    "refund": {
+      "type": "object",
+      "name": "refund",
+      "properties": {
+        "originalInvoice": {
+          "type": "string"
+        },
+        "reason": {
+          "type": "string"
+        },
+        "refundNumber": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "originalInvoice",
+        "reason",
+        "refundNumber"
+      ]
+    }
+  }
+}

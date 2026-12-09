@@ -1,0 +1,157 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "choice",
+  "$extends": "#/definitions/DocumentBase",
+  "selector": "type",
+  "choices": {
+    "premium": {
+      "type": {
+        "$ref": "#/definitions/premium"
+      }
+    },
+    "standard": {
+      "type": {
+        "$ref": "#/definitions/standard"
+      }
+    },
+    "trial": {
+      "type": {
+        "$ref": "#/definitions/trial"
+      }
+    }
+  },
+  "definitions": {
+    "DocumentBase": {
+      "abstract": true,
+      "type": "object",
+      "name": "DocumentBase",
+      "properties": {
+        "sku": {
+          "type": "string"
+        },
+        "vat": {
+          "type": "integer"
+        },
+        "type": {
+          "type": "string",
+          "enum": [
+            "premium",
+            "standard",
+            "trial"
+          ]
+        }
+      },
+      "required": [
+        "sku"
+      ]
+    },
+    "premium": {
+      "type": "object",
+      "name": "premium",
+      "properties": {
+        "currency": {
+          "type": "string",
+          "enum": [
+            "EUR",
+            "JPY",
+            "USD"
+          ]
+        },
+        "features": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "fast",
+              "support"
+            ]
+          }
+        },
+        "price": {
+          "type": "double"
+        },
+        "region": {
+          "type": "string",
+          "enum": [
+            "asia",
+            "eu",
+            "us"
+          ]
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "currency",
+        "features",
+        "price",
+        "region"
+      ]
+    },
+    "standard": {
+      "type": "object",
+      "name": "standard",
+      "properties": {
+        "currency": {
+          "type": "string",
+          "enum": [
+            "EUR",
+            "JPY",
+            "USD"
+          ]
+        },
+        "price": {
+          "type": "double"
+        },
+        "region": {
+          "type": "string",
+          "enum": [
+            "asia",
+            "eu",
+            "us"
+          ]
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "currency",
+        "price",
+        "region"
+      ]
+    },
+    "trial": {
+      "type": "object",
+      "name": "trial",
+      "properties": {
+        "currency": {
+          "type": "string",
+          "enum": [
+            "EUR",
+            "USD"
+          ]
+        },
+        "expires": {
+          "type": "date"
+        },
+        "price": {
+          "type": "integer"
+        },
+        "region": {
+          "type": "string",
+          "enum": [
+            "eu",
+            "us"
+          ]
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "currency",
+        "expires",
+        "price",
+        "region"
+      ]
+    }
+  }
+}

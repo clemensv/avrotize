@@ -1,0 +1,164 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "choice",
+  "$extends": "#/definitions/DocumentBase",
+  "selector": "method",
+  "choices": {
+    "bank_account": {
+      "type": {
+        "$ref": "#/definitions/bank_account"
+      }
+    },
+    "card": {
+      "type": {
+        "$ref": "#/definitions/card"
+      }
+    },
+    "crypto": {
+      "type": {
+        "$ref": "#/definitions/crypto"
+      }
+    },
+    "paypal": {
+      "type": {
+        "$ref": "#/definitions/paypal"
+      }
+    }
+  },
+  "definitions": {
+    "DocumentBase": {
+      "abstract": true,
+      "type": "object",
+      "name": "DocumentBase",
+      "properties": {
+        "method": {
+          "type": "string",
+          "enum": [
+            "bank_account",
+            "card",
+            "crypto",
+            "paypal"
+          ]
+        }
+      }
+    },
+    "bank_account": {
+      "type": "object",
+      "name": "bank_account",
+      "properties": {
+        "accountType": {
+          "type": "string",
+          "enum": [
+            "checking",
+            "savings"
+          ]
+        },
+        "bankName": {
+          "type": "string"
+        },
+        "last4": {
+          "type": "string"
+        },
+        "routingNumber": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "accountType",
+        "bankName",
+        "last4",
+        "routingNumber"
+      ]
+    },
+    "card": {
+      "type": "object",
+      "name": "card",
+      "properties": {
+        "brand": {
+          "type": "string",
+          "enum": [
+            "amex",
+            "mastercard",
+            "visa"
+          ]
+        },
+        "cvcCheck": {
+          "type": "string"
+        },
+        "expMonth": {
+          "type": "integer"
+        },
+        "expYear": {
+          "type": "integer"
+        },
+        "funding": {
+          "type": "string",
+          "enum": [
+            "credit",
+            "debit"
+          ]
+        },
+        "last4": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "brand",
+        "expMonth",
+        "expYear",
+        "funding",
+        "last4"
+      ]
+    },
+    "crypto": {
+      "type": "object",
+      "name": "crypto",
+      "properties": {
+        "address": {
+          "type": "string"
+        },
+        "currency": {
+          "type": "string",
+          "enum": [
+            "BTC",
+            "ETH"
+          ]
+        },
+        "network": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "address",
+        "currency",
+        "network"
+      ]
+    },
+    "paypal": {
+      "type": "object",
+      "name": "paypal",
+      "properties": {
+        "email": {
+          "type": "string"
+        },
+        "payerId": {
+          "type": "string"
+        },
+        "verified": {
+          "type": "boolean"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "email",
+        "payerId",
+        "verified"
+      ]
+    }
+  }
+}

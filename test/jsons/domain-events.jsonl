@@ -4,3 +4,197 @@
 {"event_type": "order_placed", "order_id": "ord-002", "user_id": "u456", "total": 150.0, "items": [{"sku": "B2", "qty": 1}]}
 {"event_type": "payment_received", "payment_id": "pay-001", "order_id": "ord-001", "amount": 99.5, "method": "card"}
 {"event_type": "payment_received", "payment_id": "pay-002", "order_id": "ord-002", "amount": 150.0, "method": "paypal"}
+{"event_type": "user_created", "user_id": "u123-0007", "email": "alice7@example.com", "created_at": "2026-02-08T07:07:00Z"}
+{"event_type": "user_created", "user_id": "u456-0008", "email": "bob8@example.com", "created_at": "2026-02-09T08:08:00Z"}
+{"event_type": "order_placed", "order_id": "ord-001-0009", "user_id": "u123-0009", "total": 100.625, "items": [{"sku": "A1-0009", "qty": 92}]}
+{"event_type": "order_placed", "order_id": "ord-002-0010", "user_id": "u456-0010", "total": 151.25, "items": [{"sku": "B2-0010", "qty": 101}]}
+{"event_type": "payment_received", "payment_id": "pay-001-0011", "order_id": "ord-001-0011", "amount": 100.875, "method": "card"}
+{"event_type": "payment_received", "payment_id": "pay-002-0012", "order_id": "ord-002-0012", "amount": 151.5, "method": "paypal"}
+{"event_type": "user_created", "user_id": "u123-0013", "email": "alice13@example.com", "created_at": "2026-02-14T13:13:00Z"}
+{"event_type": "user_created", "user_id": "u456-0014", "email": "bob14@example.com", "created_at": "2026-02-15T14:14:00Z"}
+{"event_type": "order_placed", "order_id": "ord-001-0015", "user_id": "u123-0015", "total": 101.375, "items": [{"sku": "A1-0015", "qty": 152}]}
+{"event_type": "order_placed", "order_id": "ord-002-0016", "user_id": "u456-0016", "total": 152.0, "items": [{"sku": "B2-0016", "qty": 161}]}
+{"event_type": "payment_received", "payment_id": "pay-001-0017", "order_id": "ord-001-0017", "amount": 101.625, "method": "card"}
+{"event_type": "payment_received", "payment_id": "pay-002-0018", "order_id": "ord-002-0018", "amount": 152.25, "method": "paypal"}
+{"event_type": "user_created", "user_id": "u123-0019", "email": "alice19@example.com", "created_at": "2026-02-20T19:19:00Z"}
+{"event_type": "user_created", "user_id": "u456-0020", "email": "bob20@example.com", "created_at": "2026-02-21T20:20:00Z"}
+{"event_type": "order_placed", "order_id": "ord-001-0021", "user_id": "u123-0021", "total": 102.125, "items": [{"sku": "A1-0021", "qty": 212}]}
+{"event_type": "order_placed", "order_id": "ord-002-0022", "user_id": "u456-0022", "total": 152.75, "items": [{"sku": "B2-0022", "qty": 221}]}
+{"event_type": "payment_received", "payment_id": "pay-001-0023", "order_id": "ord-001-0023", "amount": 102.375, "method": "card"}
+{"event_type": "payment_received", "payment_id": "pay-002-0024", "order_id": "ord-002-0024", "amount": 153.0, "method": "paypal"}
+{"event_type": "user_created", "user_id": "u123-0025", "email": "alice25@example.com", "created_at": "2026-02-26T01:25:00Z"}
+{"event_type": "user_created", "user_id": "u456-0026", "email": "bob26@example.com", "created_at": "2026-02-27T02:26:00Z"}
+{"event_type": "order_placed", "order_id": "ord-001-0027", "user_id": "u123-0027", "total": 102.875, "items": [{"sku": "A1-0027", "qty": 272}]}
+{"event_type": "order_placed", "order_id": "ord-002-0028", "user_id": "u456-0028", "total": 153.5, "items": [{"sku": "B2-0028", "qty": 281}]}
+{"event_type": "payment_received", "payment_id": "pay-001-0029", "order_id": "ord-001-0029", "amount": 103.125, "method": "card"}
+{"event_type": "payment_received", "payment_id": "pay-002-0030", "order_id": "ord-002-0030", "amount": 153.75, "method": "paypal"}
+{"event_type": "user_created", "user_id": "u123-0031", "email": "alice31@example.com", "created_at": "2026-02-04T07:31:00Z"}
+{"event_type": "user_created", "user_id": "u456-0032", "email": "bob32@example.com", "created_at": "2026-02-05T08:32:00Z"}
+{"event_type": "order_placed", "order_id": "ord-001-0033", "user_id": "u123-0033", "total": 103.625, "items": [{"sku": "A1-0033", "qty": 332}]}
+{"event_type": "order_placed", "order_id": "ord-002-0034", "user_id": "u456-0034", "total": 154.25, "items": [{"sku": "B2-0034", "qty": 341}]}
+{"event_type": "payment_received", "payment_id": "pay-001-0035", "order_id": "ord-001-0035", "amount": 103.875, "method": "card"}
+{"event_type": "payment_received", "payment_id": "pay-002-0036", "order_id": "ord-002-0036", "amount": 154.5, "method": "paypal"}
+{"event_type": "user_created", "user_id": "u123-0037", "email": "alice37@example.com", "created_at": "2026-02-10T13:37:00Z"}
+{"event_type": "user_created", "user_id": "u456-0038", "email": "bob38@example.com", "created_at": "2026-02-11T14:38:00Z"}
+{"event_type": "order_placed", "order_id": "ord-001-0039", "user_id": "u123-0039", "total": 104.375, "items": [{"sku": "A1-0039", "qty": 392}]}
+{"event_type": "order_placed", "order_id": "ord-002-0040", "user_id": "u456-0040", "total": 155.0, "items": [{"sku": "B2-0040", "qty": 401}]}
+{"event_type": "payment_received", "payment_id": "pay-001-0041", "order_id": "ord-001-0041", "amount": 104.625, "method": "card"}
+{"event_type": "payment_received", "payment_id": "pay-002-0042", "order_id": "ord-002-0042", "amount": 155.25, "method": "paypal"}
+{"event_type": "user_created", "user_id": "u123-0043", "email": "alice43@example.com", "created_at": "2026-02-16T19:43:00Z"}
+{"event_type": "user_created", "user_id": "u456-0044", "email": "bob44@example.com", "created_at": "2026-02-17T20:44:00Z"}
+{"event_type": "order_placed", "order_id": "ord-001-0045", "user_id": "u123-0045", "total": 105.125, "items": [{"sku": "A1-0045", "qty": 452}]}
+{"event_type": "order_placed", "order_id": "ord-002-0046", "user_id": "u456-0046", "total": 155.75, "items": [{"sku": "B2-0046", "qty": 461}]}
+{"event_type": "payment_received", "payment_id": "pay-001-0047", "order_id": "ord-001-0047", "amount": 105.375, "method": "card"}
+{"event_type": "payment_received", "payment_id": "pay-002-0048", "order_id": "ord-002-0048", "amount": 156.0, "method": "paypal"}
+{"event_type": "user_created", "user_id": "u123-0049", "email": "alice49@example.com", "created_at": "2026-02-22T01:49:00Z"}
+{"event_type": "user_created", "user_id": "u456-0050", "email": "bob50@example.com", "created_at": "2026-02-23T02:50:00Z"}
+{"event_type": "order_placed", "order_id": "ord-001-0051", "user_id": "u123-0051", "total": 105.875, "items": [{"sku": "A1-0051", "qty": 512}]}
+{"event_type": "order_placed", "order_id": "ord-002-0052", "user_id": "u456-0052", "total": 156.5, "items": [{"sku": "B2-0052", "qty": 521}]}
+{"event_type": "payment_received", "payment_id": "pay-001-0053", "order_id": "ord-001-0053", "amount": 106.125, "method": "card"}
+{"event_type": "payment_received", "payment_id": "pay-002-0054", "order_id": "ord-002-0054", "amount": 156.75, "method": "paypal"}
+{"event_type": "user_created", "user_id": "u123-0055", "email": "alice55@example.com", "created_at": "2026-02-28T07:55:00Z"}
+{"event_type": "user_created", "user_id": "u456-0056", "email": "bob56@example.com", "created_at": "2026-02-01T08:56:00Z"}
+{"event_type": "order_placed", "order_id": "ord-001-0057", "user_id": "u123-0057", "total": 106.625, "items": [{"sku": "A1-0057", "qty": 572}]}
+{"event_type": "order_placed", "order_id": "ord-002-0058", "user_id": "u456-0058", "total": 157.25, "items": [{"sku": "B2-0058", "qty": 581}]}
+{"event_type": "payment_received", "payment_id": "pay-001-0059", "order_id": "ord-001-0059", "amount": 106.875, "method": "card"}
+{"event_type": "payment_received", "payment_id": "pay-002-0060", "order_id": "ord-002-0060", "amount": 157.5, "method": "paypal"}
+{"event_type": "user_created", "user_id": "u123-0061", "email": "alice61@example.com", "created_at": "2026-02-06T13:01:00Z"}
+{"event_type": "user_created", "user_id": "u456-0062", "email": "bob62@example.com", "created_at": "2026-02-07T14:02:00Z"}
+{"event_type": "order_placed", "order_id": "ord-001-0063", "user_id": "u123-0063", "total": 107.375, "items": [{"sku": "A1-0063", "qty": 632}]}
+{"event_type": "order_placed", "order_id": "ord-002-0064", "user_id": "u456-0064", "total": 158.0, "items": [{"sku": "B2-0064", "qty": 641}]}
+{"event_type": "payment_received", "payment_id": "pay-001-0065", "order_id": "ord-001-0065", "amount": 107.625, "method": "card"}
+{"event_type": "payment_received", "payment_id": "pay-002-0066", "order_id": "ord-002-0066", "amount": 158.25, "method": "paypal"}
+{"event_type": "user_created", "user_id": "u123-0067", "email": "alice67@example.com", "created_at": "2026-02-12T19:07:00Z"}
+{"event_type": "user_created", "user_id": "u456-0068", "email": "bob68@example.com", "created_at": "2026-02-13T20:08:00Z"}
+{"event_type": "order_placed", "order_id": "ord-001-0069", "user_id": "u123-0069", "total": 108.125, "items": [{"sku": "A1-0069", "qty": 692}]}
+{"event_type": "order_placed", "order_id": "ord-002-0070", "user_id": "u456-0070", "total": 158.75, "items": [{"sku": "B2-0070", "qty": 701}]}
+{"event_type": "payment_received", "payment_id": "pay-001-0071", "order_id": "ord-001-0071", "amount": 108.375, "method": "card"}
+{"event_type": "payment_received", "payment_id": "pay-002-0072", "order_id": "ord-002-0072", "amount": 159.0, "method": "paypal"}
+{"event_type": "user_created", "user_id": "u123-0073", "email": "alice73@example.com", "created_at": "2026-02-18T01:13:00Z"}
+{"event_type": "user_created", "user_id": "u456-0074", "email": "bob74@example.com", "created_at": "2026-02-19T02:14:00Z"}
+{"event_type": "order_placed", "order_id": "ord-001-0075", "user_id": "u123-0075", "total": 108.875, "items": [{"sku": "A1-0075", "qty": 752}]}
+{"event_type": "order_placed", "order_id": "ord-002-0076", "user_id": "u456-0076", "total": 159.5, "items": [{"sku": "B2-0076", "qty": 761}]}
+{"event_type": "payment_received", "payment_id": "pay-001-0077", "order_id": "ord-001-0077", "amount": 109.125, "method": "card"}
+{"event_type": "payment_received", "payment_id": "pay-002-0078", "order_id": "ord-002-0078", "amount": 159.75, "method": "paypal"}
+{"event_type": "user_created", "user_id": "u123-0079", "email": "alice79@example.com", "created_at": "2026-02-24T07:19:00Z"}
+{"event_type": "user_created", "user_id": "u456-0080", "email": "bob80@example.com", "created_at": "2026-02-25T08:20:00Z"}
+{"event_type": "order_placed", "order_id": "ord-001-0081", "user_id": "u123-0081", "total": 109.625, "items": [{"sku": "A1-0081", "qty": 812}]}
+{"event_type": "order_placed", "order_id": "ord-002-0082", "user_id": "u456-0082", "total": 160.25, "items": [{"sku": "B2-0082", "qty": 821}]}
+{"event_type": "payment_received", "payment_id": "pay-001-0083", "order_id": "ord-001-0083", "amount": 109.875, "method": "card"}
+{"event_type": "payment_received", "payment_id": "pay-002-0084", "order_id": "ord-002-0084", "amount": 160.5, "method": "paypal"}
+{"event_type": "user_created", "user_id": "u123-0085", "email": "alice85@example.com", "created_at": "2026-02-02T13:25:00Z"}
+{"event_type": "user_created", "user_id": "u456-0086", "email": "bob86@example.com", "created_at": "2026-02-03T14:26:00Z"}
+{"event_type": "order_placed", "order_id": "ord-001-0087", "user_id": "u123-0087", "total": 110.375, "items": [{"sku": "A1-0087", "qty": 872}]}
+{"event_type": "order_placed", "order_id": "ord-002-0088", "user_id": "u456-0088", "total": 161.0, "items": [{"sku": "B2-0088", "qty": 881}]}
+{"event_type": "payment_received", "payment_id": "pay-001-0089", "order_id": "ord-001-0089", "amount": 110.625, "method": "card"}
+{"event_type": "payment_received", "payment_id": "pay-002-0090", "order_id": "ord-002-0090", "amount": 161.25, "method": "paypal"}
+{"event_type": "user_created", "user_id": "u123-0091", "email": "alice91@example.com", "created_at": "2026-02-08T19:31:00Z"}
+{"event_type": "user_created", "user_id": "u456-0092", "email": "bob92@example.com", "created_at": "2026-02-09T20:32:00Z"}
+{"event_type": "order_placed", "order_id": "ord-001-0093", "user_id": "u123-0093", "total": 111.125, "items": [{"sku": "A1-0093", "qty": 932}]}
+{"event_type": "order_placed", "order_id": "ord-002-0094", "user_id": "u456-0094", "total": 161.75, "items": [{"sku": "B2-0094", "qty": 941}]}
+{"event_type": "payment_received", "payment_id": "pay-001-0095", "order_id": "ord-001-0095", "amount": 111.375, "method": "card"}
+{"event_type": "payment_received", "payment_id": "pay-002-0096", "order_id": "ord-002-0096", "amount": 162.0, "method": "paypal"}
+{"event_type": "user_created", "user_id": "u123-0097", "email": "alice97@example.com", "created_at": "2026-02-14T01:37:00Z"}
+{"event_type": "user_created", "user_id": "u456-0098", "email": "bob98@example.com", "created_at": "2026-02-15T02:38:00Z"}
+{"event_type": "order_placed", "order_id": "ord-001-0099", "user_id": "u123-0099", "total": 111.875, "items": [{"sku": "A1-0099", "qty": 992}]}
+{"event_type": "order_placed", "order_id": "ord-002-0100", "user_id": "u456-0100", "total": 162.5, "items": [{"sku": "B2-0100", "qty": 1001}]}
+{"event_type": "payment_received", "payment_id": "pay-001-0101", "order_id": "ord-001-0101", "amount": 112.125, "method": "card"}
+{"event_type": "payment_received", "payment_id": "pay-002-0102", "order_id": "ord-002-0102", "amount": 162.75, "method": "paypal"}
+{"event_type": "user_created", "user_id": "u123-0103", "email": "alice103@example.com", "created_at": "2026-02-20T07:43:00Z"}
+{"event_type": "user_created", "user_id": "u456-0104", "email": "bob104@example.com", "created_at": "2026-02-21T08:44:00Z"}
+{"event_type": "order_placed", "order_id": "ord-001-0105", "user_id": "u123-0105", "total": 112.625, "items": [{"sku": "A1-0105", "qty": 1052}]}
+{"event_type": "order_placed", "order_id": "ord-002-0106", "user_id": "u456-0106", "total": 163.25, "items": [{"sku": "B2-0106", "qty": 1061}]}
+{"event_type": "payment_received", "payment_id": "pay-001-0107", "order_id": "ord-001-0107", "amount": 112.875, "method": "card"}
+{"event_type": "payment_received", "payment_id": "pay-002-0108", "order_id": "ord-002-0108", "amount": 163.5, "method": "paypal"}
+{"event_type": "user_created", "user_id": "u123-0109", "email": "alice109@example.com", "created_at": "2026-02-26T13:49:00Z"}
+{"event_type": "user_created", "user_id": "u456-0110", "email": "bob110@example.com", "created_at": "2026-02-27T14:50:00Z"}
+{"event_type": "order_placed", "order_id": "ord-001-0111", "user_id": "u123-0111", "total": 113.375, "items": [{"sku": "A1-0111", "qty": 1112}]}
+{"event_type": "order_placed", "order_id": "ord-002-0112", "user_id": "u456-0112", "total": 164.0, "items": [{"sku": "B2-0112", "qty": 1121}]}
+{"event_type": "payment_received", "payment_id": "pay-001-0113", "order_id": "ord-001-0113", "amount": 113.625, "method": "card"}
+{"event_type": "payment_received", "payment_id": "pay-002-0114", "order_id": "ord-002-0114", "amount": 164.25, "method": "paypal"}
+{"event_type": "user_created", "user_id": "u123-0115", "email": "alice115@example.com", "created_at": "2026-02-04T19:55:00Z"}
+{"event_type": "user_created", "user_id": "u456-0116", "email": "bob116@example.com", "created_at": "2026-02-05T20:56:00Z"}
+{"event_type": "order_placed", "order_id": "ord-001-0117", "user_id": "u123-0117", "total": 114.125, "items": [{"sku": "A1-0117", "qty": 1172}]}
+{"event_type": "order_placed", "order_id": "ord-002-0118", "user_id": "u456-0118", "total": 164.75, "items": [{"sku": "B2-0118", "qty": 1181}]}
+{"event_type": "payment_received", "payment_id": "pay-001-0119", "order_id": "ord-001-0119", "amount": 114.375, "method": "card"}
+{"event_type": "payment_received", "payment_id": "pay-002-0120", "order_id": "ord-002-0120", "amount": 165.0, "method": "paypal"}
+{"event_type": "user_created", "user_id": "u123-0121", "email": "alice121@example.com", "created_at": "2026-02-10T01:01:00Z"}
+{"event_type": "user_created", "user_id": "u456-0122", "email": "bob122@example.com", "created_at": "2026-02-11T02:02:00Z"}
+{"event_type": "order_placed", "order_id": "ord-001-0123", "user_id": "u123-0123", "total": 114.875, "items": [{"sku": "A1-0123", "qty": 1232}]}
+{"event_type": "order_placed", "order_id": "ord-002-0124", "user_id": "u456-0124", "total": 165.5, "items": [{"sku": "B2-0124", "qty": 1241}]}
+{"event_type": "payment_received", "payment_id": "pay-001-0125", "order_id": "ord-001-0125", "amount": 115.125, "method": "card"}
+{"event_type": "payment_received", "payment_id": "pay-002-0126", "order_id": "ord-002-0126", "amount": 165.75, "method": "paypal"}
+{"event_type": "user_created", "user_id": "u123-0127", "email": "alice127@example.com", "created_at": "2026-02-16T07:07:00Z"}
+{"event_type": "user_created", "user_id": "u456-0128", "email": "bob128@example.com", "created_at": "2026-02-17T08:08:00Z"}
+{"event_type": "order_placed", "order_id": "ord-001-0129", "user_id": "u123-0129", "total": 115.625, "items": [{"sku": "A1-0129", "qty": 1292}]}
+{"event_type": "order_placed", "order_id": "ord-002-0130", "user_id": "u456-0130", "total": 166.25, "items": [{"sku": "B2-0130", "qty": 1301}]}
+{"event_type": "payment_received", "payment_id": "pay-001-0131", "order_id": "ord-001-0131", "amount": 115.875, "method": "card"}
+{"event_type": "payment_received", "payment_id": "pay-002-0132", "order_id": "ord-002-0132", "amount": 166.5, "method": "paypal"}
+{"event_type": "user_created", "user_id": "u123-0133", "email": "alice133@example.com", "created_at": "2026-02-22T13:13:00Z"}
+{"event_type": "user_created", "user_id": "u456-0134", "email": "bob134@example.com", "created_at": "2026-02-23T14:14:00Z"}
+{"event_type": "order_placed", "order_id": "ord-001-0135", "user_id": "u123-0135", "total": 116.375, "items": [{"sku": "A1-0135", "qty": 1352}]}
+{"event_type": "order_placed", "order_id": "ord-002-0136", "user_id": "u456-0136", "total": 167.0, "items": [{"sku": "B2-0136", "qty": 1361}]}
+{"event_type": "payment_received", "payment_id": "pay-001-0137", "order_id": "ord-001-0137", "amount": 116.625, "method": "card"}
+{"event_type": "payment_received", "payment_id": "pay-002-0138", "order_id": "ord-002-0138", "amount": 167.25, "method": "paypal"}
+{"event_type": "user_created", "user_id": "u123-0139", "email": "alice139@example.com", "created_at": "2026-02-28T19:19:00Z"}
+{"event_type": "user_created", "user_id": "u456-0140", "email": "bob140@example.com", "created_at": "2026-02-01T20:20:00Z"}
+{"event_type": "order_placed", "order_id": "ord-001-0141", "user_id": "u123-0141", "total": 117.125, "items": [{"sku": "A1-0141", "qty": 1412}]}
+{"event_type": "order_placed", "order_id": "ord-002-0142", "user_id": "u456-0142", "total": 167.75, "items": [{"sku": "B2-0142", "qty": 1421}]}
+{"event_type": "payment_received", "payment_id": "pay-001-0143", "order_id": "ord-001-0143", "amount": 117.375, "method": "card"}
+{"event_type": "payment_received", "payment_id": "pay-002-0144", "order_id": "ord-002-0144", "amount": 168.0, "method": "paypal"}
+{"event_type": "user_created", "user_id": "u123-0145", "email": "alice145@example.com", "created_at": "2026-02-06T01:25:00Z"}
+{"event_type": "user_created", "user_id": "u456-0146", "email": "bob146@example.com", "created_at": "2026-02-07T02:26:00Z"}
+{"event_type": "order_placed", "order_id": "ord-001-0147", "user_id": "u123-0147", "total": 117.875, "items": [{"sku": "A1-0147", "qty": 1472}]}
+{"event_type": "order_placed", "order_id": "ord-002-0148", "user_id": "u456-0148", "total": 168.5, "items": [{"sku": "B2-0148", "qty": 1481}]}
+{"event_type": "payment_received", "payment_id": "pay-001-0149", "order_id": "ord-001-0149", "amount": 118.125, "method": "card"}
+{"event_type": "payment_received", "payment_id": "pay-002-0150", "order_id": "ord-002-0150", "amount": 168.75, "method": "paypal"}
+{"event_type": "user_created", "user_id": "u123-0151", "email": "alice151@example.com", "created_at": "2026-02-12T07:31:00Z"}
+{"event_type": "user_created", "user_id": "u456-0152", "email": "bob152@example.com", "created_at": "2026-02-13T08:32:00Z"}
+{"event_type": "order_placed", "order_id": "ord-001-0153", "user_id": "u123-0153", "total": 118.625, "items": [{"sku": "A1-0153", "qty": 1532}]}
+{"event_type": "order_placed", "order_id": "ord-002-0154", "user_id": "u456-0154", "total": 169.25, "items": [{"sku": "B2-0154", "qty": 1541}]}
+{"event_type": "payment_received", "payment_id": "pay-001-0155", "order_id": "ord-001-0155", "amount": 118.875, "method": "card"}
+{"event_type": "payment_received", "payment_id": "pay-002-0156", "order_id": "ord-002-0156", "amount": 169.5, "method": "paypal"}
+{"event_type": "user_created", "user_id": "u123-0157", "email": "alice157@example.com", "created_at": "2026-02-18T13:37:00Z"}
+{"event_type": "user_created", "user_id": "u456-0158", "email": "bob158@example.com", "created_at": "2026-02-19T14:38:00Z"}
+{"event_type": "order_placed", "order_id": "ord-001-0159", "user_id": "u123-0159", "total": 119.375, "items": [{"sku": "A1-0159", "qty": 1592}]}
+{"event_type": "order_placed", "order_id": "ord-002-0160", "user_id": "u456-0160", "total": 170.0, "items": [{"sku": "B2-0160", "qty": 1601}]}
+{"event_type": "payment_received", "payment_id": "pay-001-0161", "order_id": "ord-001-0161", "amount": 119.625, "method": "card"}
+{"event_type": "payment_received", "payment_id": "pay-002-0162", "order_id": "ord-002-0162", "amount": 170.25, "method": "paypal"}
+{"event_type": "user_created", "user_id": "u123-0163", "email": "alice163@example.com", "created_at": "2026-02-24T19:43:00Z"}
+{"event_type": "user_created", "user_id": "u456-0164", "email": "bob164@example.com", "created_at": "2026-02-25T20:44:00Z"}
+{"event_type": "order_placed", "order_id": "ord-001-0165", "user_id": "u123-0165", "total": 120.125, "items": [{"sku": "A1-0165", "qty": 1652}]}
+{"event_type": "order_placed", "order_id": "ord-002-0166", "user_id": "u456-0166", "total": 170.75, "items": [{"sku": "B2-0166", "qty": 1661}]}
+{"event_type": "payment_received", "payment_id": "pay-001-0167", "order_id": "ord-001-0167", "amount": 120.375, "method": "card"}
+{"event_type": "payment_received", "payment_id": "pay-002-0168", "order_id": "ord-002-0168", "amount": 171.0, "method": "paypal"}
+{"event_type": "user_created", "user_id": "u123-0169", "email": "alice169@example.com", "created_at": "2026-02-02T01:49:00Z"}
+{"event_type": "user_created", "user_id": "u456-0170", "email": "bob170@example.com", "created_at": "2026-02-03T02:50:00Z"}
+{"event_type": "order_placed", "order_id": "ord-001-0171", "user_id": "u123-0171", "total": 120.875, "items": [{"sku": "A1-0171", "qty": 1712}]}
+{"event_type": "order_placed", "order_id": "ord-002-0172", "user_id": "u456-0172", "total": 171.5, "items": [{"sku": "B2-0172", "qty": 1721}]}
+{"event_type": "payment_received", "payment_id": "pay-001-0173", "order_id": "ord-001-0173", "amount": 121.125, "method": "card"}
+{"event_type": "payment_received", "payment_id": "pay-002-0174", "order_id": "ord-002-0174", "amount": 171.75, "method": "paypal"}
+{"event_type": "user_created", "user_id": "u123-0175", "email": "alice175@example.com", "created_at": "2026-02-08T07:55:00Z"}
+{"event_type": "user_created", "user_id": "u456-0176", "email": "bob176@example.com", "created_at": "2026-02-09T08:56:00Z"}
+{"event_type": "order_placed", "order_id": "ord-001-0177", "user_id": "u123-0177", "total": 121.625, "items": [{"sku": "A1-0177", "qty": 1772}]}
+{"event_type": "order_placed", "order_id": "ord-002-0178", "user_id": "u456-0178", "total": 172.25, "items": [{"sku": "B2-0178", "qty": 1781}]}
+{"event_type": "payment_received", "payment_id": "pay-001-0179", "order_id": "ord-001-0179", "amount": 121.875, "method": "card"}
+{"event_type": "payment_received", "payment_id": "pay-002-0180", "order_id": "ord-002-0180", "amount": 172.5, "method": "paypal"}
+{"event_type": "user_created", "user_id": "u123-0181", "email": "alice181@example.com", "created_at": "2026-02-14T13:01:00Z"}
+{"event_type": "user_created", "user_id": "u456-0182", "email": "bob182@example.com", "created_at": "2026-02-15T14:02:00Z"}
+{"event_type": "order_placed", "order_id": "ord-001-0183", "user_id": "u123-0183", "total": 122.375, "items": [{"sku": "A1-0183", "qty": 1832}]}
+{"event_type": "order_placed", "order_id": "ord-002-0184", "user_id": "u456-0184", "total": 173.0, "items": [{"sku": "B2-0184", "qty": 1841}]}
+{"event_type": "payment_received", "payment_id": "pay-001-0185", "order_id": "ord-001-0185", "amount": 122.625, "method": "card"}
+{"event_type": "payment_received", "payment_id": "pay-002-0186", "order_id": "ord-002-0186", "amount": 173.25, "method": "paypal"}
+{"event_type": "user_created", "user_id": "u123-0187", "email": "alice187@example.com", "created_at": "2026-02-20T19:07:00Z"}
+{"event_type": "user_created", "user_id": "u456-0188", "email": "bob188@example.com", "created_at": "2026-02-21T20:08:00Z"}
+{"event_type": "order_placed", "order_id": "ord-001-0189", "user_id": "u123-0189", "total": 123.125, "items": [{"sku": "A1-0189", "qty": 1892}]}
+{"event_type": "order_placed", "order_id": "ord-002-0190", "user_id": "u456-0190", "total": 173.75, "items": [{"sku": "B2-0190", "qty": 1901}]}
+{"event_type": "payment_received", "payment_id": "pay-001-0191", "order_id": "ord-001-0191", "amount": 123.375, "method": "card"}
+{"event_type": "payment_received", "payment_id": "pay-002-0192", "order_id": "ord-002-0192", "amount": 174.0, "method": "paypal"}
+{"event_type": "user_created", "user_id": "u123-0193", "email": "alice193@example.com", "created_at": "2026-02-26T01:13:00Z"}
+{"event_type": "user_created", "user_id": "u456-0194", "email": "bob194@example.com", "created_at": "2026-02-27T02:14:00Z"}
+{"event_type": "order_placed", "order_id": "ord-001-0195", "user_id": "u123-0195", "total": 123.875, "items": [{"sku": "A1-0195", "qty": 1952}]}
+{"event_type": "order_placed", "order_id": "ord-002-0196", "user_id": "u456-0196", "total": 174.5, "items": [{"sku": "B2-0196", "qty": 1961}]}
+{"event_type": "payment_received", "payment_id": "pay-001-0197", "order_id": "ord-001-0197", "amount": 124.125, "method": "card"}
+{"event_type": "payment_received", "payment_id": "pay-002-0198", "order_id": "ord-002-0198", "amount": 174.75, "method": "paypal"}
+{"event_type": "user_created", "user_id": "u123-0199", "email": "alice199@example.com", "created_at": "2026-02-04T07:19:00Z"}
+{"event_type": "user_created", "user_id": "u456-0200", "email": "bob200@example.com", "created_at": "2026-02-05T08:20:00Z"}

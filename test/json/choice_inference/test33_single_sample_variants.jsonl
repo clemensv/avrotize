@@ -4,3 +4,197 @@
 {"recordType": "order", "orderNumber": "ORD-001", "amount": 200.0, "status": "pending", "items": 5}
 {"recordType": "refund", "refundNumber": "REF-001", "amount": 50.0, "reason": "defective", "originalInvoice": "INV-001"}
 {"recordType": "credit", "creditNumber": "CRE-001", "amount": 25.0, "expiresAt": "2025-01-01"}
+{"recordType": "invoice", "invoiceNumber": "INV-001-0007", "amount": 100.875, "dueDate": "2024-02-01"}
+{"recordType": "receipt", "receiptNumber": "REC-001-0008", "amount": 101.0, "paidDate": "2024-01-15", "method": "card"}
+{"recordType": "quote", "quoteNumber": "QUO-001-0009", "amount": 151.125, "validUntil": "2024-01-31", "items": 93}
+{"recordType": "order", "orderNumber": "ORD-001-0010", "amount": 201.25, "status": "pending", "items": 105}
+{"recordType": "refund", "refundNumber": "REF-001-0011", "amount": 51.375, "reason": "defective", "originalInvoice": "INV-001-0011"}
+{"recordType": "credit", "creditNumber": "CRE-001-0012", "amount": 26.5, "expiresAt": "2025-01-01"}
+{"recordType": "invoice", "invoiceNumber": "INV-001-0013", "amount": 101.625, "dueDate": "2024-02-01"}
+{"recordType": "receipt", "receiptNumber": "REC-001-0014", "amount": 101.75, "paidDate": "2024-01-15", "method": "card"}
+{"recordType": "quote", "quoteNumber": "QUO-001-0015", "amount": 151.875, "validUntil": "2024-01-31", "items": 153}
+{"recordType": "order", "orderNumber": "ORD-001-0016", "amount": 202.0, "status": "pending", "items": 165}
+{"recordType": "refund", "refundNumber": "REF-001-0017", "amount": 52.125, "reason": "defective", "originalInvoice": "INV-001-0017"}
+{"recordType": "credit", "creditNumber": "CRE-001-0018", "amount": 27.25, "expiresAt": "2025-01-01"}
+{"recordType": "invoice", "invoiceNumber": "INV-001-0019", "amount": 102.375, "dueDate": "2024-02-01"}
+{"recordType": "receipt", "receiptNumber": "REC-001-0020", "amount": 102.5, "paidDate": "2024-01-15", "method": "card"}
+{"recordType": "quote", "quoteNumber": "QUO-001-0021", "amount": 152.625, "validUntil": "2024-01-31", "items": 213}
+{"recordType": "order", "orderNumber": "ORD-001-0022", "amount": 202.75, "status": "pending", "items": 225}
+{"recordType": "refund", "refundNumber": "REF-001-0023", "amount": 52.875, "reason": "defective", "originalInvoice": "INV-001-0023"}
+{"recordType": "credit", "creditNumber": "CRE-001-0024", "amount": 28.0, "expiresAt": "2025-01-01"}
+{"recordType": "invoice", "invoiceNumber": "INV-001-0025", "amount": 103.125, "dueDate": "2024-02-01"}
+{"recordType": "receipt", "receiptNumber": "REC-001-0026", "amount": 103.25, "paidDate": "2024-01-15", "method": "card"}
+{"recordType": "quote", "quoteNumber": "QUO-001-0027", "amount": 153.375, "validUntil": "2024-01-31", "items": 273}
+{"recordType": "order", "orderNumber": "ORD-001-0028", "amount": 203.5, "status": "pending", "items": 285}
+{"recordType": "refund", "refundNumber": "REF-001-0029", "amount": 53.625, "reason": "defective", "originalInvoice": "INV-001-0029"}
+{"recordType": "credit", "creditNumber": "CRE-001-0030", "amount": 28.75, "expiresAt": "2025-01-01"}
+{"recordType": "invoice", "invoiceNumber": "INV-001-0031", "amount": 103.875, "dueDate": "2024-02-01"}
+{"recordType": "receipt", "receiptNumber": "REC-001-0032", "amount": 104.0, "paidDate": "2024-01-15", "method": "card"}
+{"recordType": "quote", "quoteNumber": "QUO-001-0033", "amount": 154.125, "validUntil": "2024-01-31", "items": 333}
+{"recordType": "order", "orderNumber": "ORD-001-0034", "amount": 204.25, "status": "pending", "items": 345}
+{"recordType": "refund", "refundNumber": "REF-001-0035", "amount": 54.375, "reason": "defective", "originalInvoice": "INV-001-0035"}
+{"recordType": "credit", "creditNumber": "CRE-001-0036", "amount": 29.5, "expiresAt": "2025-01-01"}
+{"recordType": "invoice", "invoiceNumber": "INV-001-0037", "amount": 104.625, "dueDate": "2024-02-01"}
+{"recordType": "receipt", "receiptNumber": "REC-001-0038", "amount": 104.75, "paidDate": "2024-01-15", "method": "card"}
+{"recordType": "quote", "quoteNumber": "QUO-001-0039", "amount": 154.875, "validUntil": "2024-01-31", "items": 393}
+{"recordType": "order", "orderNumber": "ORD-001-0040", "amount": 205.0, "status": "pending", "items": 405}
+{"recordType": "refund", "refundNumber": "REF-001-0041", "amount": 55.125, "reason": "defective", "originalInvoice": "INV-001-0041"}
+{"recordType": "credit", "creditNumber": "CRE-001-0042", "amount": 30.25, "expiresAt": "2025-01-01"}
+{"recordType": "invoice", "invoiceNumber": "INV-001-0043", "amount": 105.375, "dueDate": "2024-02-01"}
+{"recordType": "receipt", "receiptNumber": "REC-001-0044", "amount": 105.5, "paidDate": "2024-01-15", "method": "card"}
+{"recordType": "quote", "quoteNumber": "QUO-001-0045", "amount": 155.625, "validUntil": "2024-01-31", "items": 453}
+{"recordType": "order", "orderNumber": "ORD-001-0046", "amount": 205.75, "status": "pending", "items": 465}
+{"recordType": "refund", "refundNumber": "REF-001-0047", "amount": 55.875, "reason": "defective", "originalInvoice": "INV-001-0047"}
+{"recordType": "credit", "creditNumber": "CRE-001-0048", "amount": 31.0, "expiresAt": "2025-01-01"}
+{"recordType": "invoice", "invoiceNumber": "INV-001-0049", "amount": 106.125, "dueDate": "2024-02-01"}
+{"recordType": "receipt", "receiptNumber": "REC-001-0050", "amount": 106.25, "paidDate": "2024-01-15", "method": "card"}
+{"recordType": "quote", "quoteNumber": "QUO-001-0051", "amount": 156.375, "validUntil": "2024-01-31", "items": 513}
+{"recordType": "order", "orderNumber": "ORD-001-0052", "amount": 206.5, "status": "pending", "items": 525}
+{"recordType": "refund", "refundNumber": "REF-001-0053", "amount": 56.625, "reason": "defective", "originalInvoice": "INV-001-0053"}
+{"recordType": "credit", "creditNumber": "CRE-001-0054", "amount": 31.75, "expiresAt": "2025-01-01"}
+{"recordType": "invoice", "invoiceNumber": "INV-001-0055", "amount": 106.875, "dueDate": "2024-02-01"}
+{"recordType": "receipt", "receiptNumber": "REC-001-0056", "amount": 107.0, "paidDate": "2024-01-15", "method": "card"}
+{"recordType": "quote", "quoteNumber": "QUO-001-0057", "amount": 157.125, "validUntil": "2024-01-31", "items": 573}
+{"recordType": "order", "orderNumber": "ORD-001-0058", "amount": 207.25, "status": "pending", "items": 585}
+{"recordType": "refund", "refundNumber": "REF-001-0059", "amount": 57.375, "reason": "defective", "originalInvoice": "INV-001-0059"}
+{"recordType": "credit", "creditNumber": "CRE-001-0060", "amount": 32.5, "expiresAt": "2025-01-01"}
+{"recordType": "invoice", "invoiceNumber": "INV-001-0061", "amount": 107.625, "dueDate": "2024-02-01"}
+{"recordType": "receipt", "receiptNumber": "REC-001-0062", "amount": 107.75, "paidDate": "2024-01-15", "method": "card"}
+{"recordType": "quote", "quoteNumber": "QUO-001-0063", "amount": 157.875, "validUntil": "2024-01-31", "items": 633}
+{"recordType": "order", "orderNumber": "ORD-001-0064", "amount": 208.0, "status": "pending", "items": 645}
+{"recordType": "refund", "refundNumber": "REF-001-0065", "amount": 58.125, "reason": "defective", "originalInvoice": "INV-001-0065"}
+{"recordType": "credit", "creditNumber": "CRE-001-0066", "amount": 33.25, "expiresAt": "2025-01-01"}
+{"recordType": "invoice", "invoiceNumber": "INV-001-0067", "amount": 108.375, "dueDate": "2024-02-01"}
+{"recordType": "receipt", "receiptNumber": "REC-001-0068", "amount": 108.5, "paidDate": "2024-01-15", "method": "card"}
+{"recordType": "quote", "quoteNumber": "QUO-001-0069", "amount": 158.625, "validUntil": "2024-01-31", "items": 693}
+{"recordType": "order", "orderNumber": "ORD-001-0070", "amount": 208.75, "status": "pending", "items": 705}
+{"recordType": "refund", "refundNumber": "REF-001-0071", "amount": 58.875, "reason": "defective", "originalInvoice": "INV-001-0071"}
+{"recordType": "credit", "creditNumber": "CRE-001-0072", "amount": 34.0, "expiresAt": "2025-01-01"}
+{"recordType": "invoice", "invoiceNumber": "INV-001-0073", "amount": 109.125, "dueDate": "2024-02-01"}
+{"recordType": "receipt", "receiptNumber": "REC-001-0074", "amount": 109.25, "paidDate": "2024-01-15", "method": "card"}
+{"recordType": "quote", "quoteNumber": "QUO-001-0075", "amount": 159.375, "validUntil": "2024-01-31", "items": 753}
+{"recordType": "order", "orderNumber": "ORD-001-0076", "amount": 209.5, "status": "pending", "items": 765}
+{"recordType": "refund", "refundNumber": "REF-001-0077", "amount": 59.625, "reason": "defective", "originalInvoice": "INV-001-0077"}
+{"recordType": "credit", "creditNumber": "CRE-001-0078", "amount": 34.75, "expiresAt": "2025-01-01"}
+{"recordType": "invoice", "invoiceNumber": "INV-001-0079", "amount": 109.875, "dueDate": "2024-02-01"}
+{"recordType": "receipt", "receiptNumber": "REC-001-0080", "amount": 110.0, "paidDate": "2024-01-15", "method": "card"}
+{"recordType": "quote", "quoteNumber": "QUO-001-0081", "amount": 160.125, "validUntil": "2024-01-31", "items": 813}
+{"recordType": "order", "orderNumber": "ORD-001-0082", "amount": 210.25, "status": "pending", "items": 825}
+{"recordType": "refund", "refundNumber": "REF-001-0083", "amount": 60.375, "reason": "defective", "originalInvoice": "INV-001-0083"}
+{"recordType": "credit", "creditNumber": "CRE-001-0084", "amount": 35.5, "expiresAt": "2025-01-01"}
+{"recordType": "invoice", "invoiceNumber": "INV-001-0085", "amount": 110.625, "dueDate": "2024-02-01"}
+{"recordType": "receipt", "receiptNumber": "REC-001-0086", "amount": 110.75, "paidDate": "2024-01-15", "method": "card"}
+{"recordType": "quote", "quoteNumber": "QUO-001-0087", "amount": 160.875, "validUntil": "2024-01-31", "items": 873}
+{"recordType": "order", "orderNumber": "ORD-001-0088", "amount": 211.0, "status": "pending", "items": 885}
+{"recordType": "refund", "refundNumber": "REF-001-0089", "amount": 61.125, "reason": "defective", "originalInvoice": "INV-001-0089"}
+{"recordType": "credit", "creditNumber": "CRE-001-0090", "amount": 36.25, "expiresAt": "2025-01-01"}
+{"recordType": "invoice", "invoiceNumber": "INV-001-0091", "amount": 111.375, "dueDate": "2024-02-01"}
+{"recordType": "receipt", "receiptNumber": "REC-001-0092", "amount": 111.5, "paidDate": "2024-01-15", "method": "card"}
+{"recordType": "quote", "quoteNumber": "QUO-001-0093", "amount": 161.625, "validUntil": "2024-01-31", "items": 933}
+{"recordType": "order", "orderNumber": "ORD-001-0094", "amount": 211.75, "status": "pending", "items": 945}
+{"recordType": "refund", "refundNumber": "REF-001-0095", "amount": 61.875, "reason": "defective", "originalInvoice": "INV-001-0095"}
+{"recordType": "credit", "creditNumber": "CRE-001-0096", "amount": 37.0, "expiresAt": "2025-01-01"}
+{"recordType": "invoice", "invoiceNumber": "INV-001-0097", "amount": 112.125, "dueDate": "2024-02-01"}
+{"recordType": "receipt", "receiptNumber": "REC-001-0098", "amount": 112.25, "paidDate": "2024-01-15", "method": "card"}
+{"recordType": "quote", "quoteNumber": "QUO-001-0099", "amount": 162.375, "validUntil": "2024-01-31", "items": 993}
+{"recordType": "order", "orderNumber": "ORD-001-0100", "amount": 212.5, "status": "pending", "items": 1005}
+{"recordType": "refund", "refundNumber": "REF-001-0101", "amount": 62.625, "reason": "defective", "originalInvoice": "INV-001-0101"}
+{"recordType": "credit", "creditNumber": "CRE-001-0102", "amount": 37.75, "expiresAt": "2025-01-01"}
+{"recordType": "invoice", "invoiceNumber": "INV-001-0103", "amount": 112.875, "dueDate": "2024-02-01"}
+{"recordType": "receipt", "receiptNumber": "REC-001-0104", "amount": 113.0, "paidDate": "2024-01-15", "method": "card"}
+{"recordType": "quote", "quoteNumber": "QUO-001-0105", "amount": 163.125, "validUntil": "2024-01-31", "items": 1053}
+{"recordType": "order", "orderNumber": "ORD-001-0106", "amount": 213.25, "status": "pending", "items": 1065}
+{"recordType": "refund", "refundNumber": "REF-001-0107", "amount": 63.375, "reason": "defective", "originalInvoice": "INV-001-0107"}
+{"recordType": "credit", "creditNumber": "CRE-001-0108", "amount": 38.5, "expiresAt": "2025-01-01"}
+{"recordType": "invoice", "invoiceNumber": "INV-001-0109", "amount": 113.625, "dueDate": "2024-02-01"}
+{"recordType": "receipt", "receiptNumber": "REC-001-0110", "amount": 113.75, "paidDate": "2024-01-15", "method": "card"}
+{"recordType": "quote", "quoteNumber": "QUO-001-0111", "amount": 163.875, "validUntil": "2024-01-31", "items": 1113}
+{"recordType": "order", "orderNumber": "ORD-001-0112", "amount": 214.0, "status": "pending", "items": 1125}
+{"recordType": "refund", "refundNumber": "REF-001-0113", "amount": 64.125, "reason": "defective", "originalInvoice": "INV-001-0113"}
+{"recordType": "credit", "creditNumber": "CRE-001-0114", "amount": 39.25, "expiresAt": "2025-01-01"}
+{"recordType": "invoice", "invoiceNumber": "INV-001-0115", "amount": 114.375, "dueDate": "2024-02-01"}
+{"recordType": "receipt", "receiptNumber": "REC-001-0116", "amount": 114.5, "paidDate": "2024-01-15", "method": "card"}
+{"recordType": "quote", "quoteNumber": "QUO-001-0117", "amount": 164.625, "validUntil": "2024-01-31", "items": 1173}
+{"recordType": "order", "orderNumber": "ORD-001-0118", "amount": 214.75, "status": "pending", "items": 1185}
+{"recordType": "refund", "refundNumber": "REF-001-0119", "amount": 64.875, "reason": "defective", "originalInvoice": "INV-001-0119"}
+{"recordType": "credit", "creditNumber": "CRE-001-0120", "amount": 40.0, "expiresAt": "2025-01-01"}
+{"recordType": "invoice", "invoiceNumber": "INV-001-0121", "amount": 115.125, "dueDate": "2024-02-01"}
+{"recordType": "receipt", "receiptNumber": "REC-001-0122", "amount": 115.25, "paidDate": "2024-01-15", "method": "card"}
+{"recordType": "quote", "quoteNumber": "QUO-001-0123", "amount": 165.375, "validUntil": "2024-01-31", "items": 1233}
+{"recordType": "order", "orderNumber": "ORD-001-0124", "amount": 215.5, "status": "pending", "items": 1245}
+{"recordType": "refund", "refundNumber": "REF-001-0125", "amount": 65.625, "reason": "defective", "originalInvoice": "INV-001-0125"}
+{"recordType": "credit", "creditNumber": "CRE-001-0126", "amount": 40.75, "expiresAt": "2025-01-01"}
+{"recordType": "invoice", "invoiceNumber": "INV-001-0127", "amount": 115.875, "dueDate": "2024-02-01"}
+{"recordType": "receipt", "receiptNumber": "REC-001-0128", "amount": 116.0, "paidDate": "2024-01-15", "method": "card"}
+{"recordType": "quote", "quoteNumber": "QUO-001-0129", "amount": 166.125, "validUntil": "2024-01-31", "items": 1293}
+{"recordType": "order", "orderNumber": "ORD-001-0130", "amount": 216.25, "status": "pending", "items": 1305}
+{"recordType": "refund", "refundNumber": "REF-001-0131", "amount": 66.375, "reason": "defective", "originalInvoice": "INV-001-0131"}
+{"recordType": "credit", "creditNumber": "CRE-001-0132", "amount": 41.5, "expiresAt": "2025-01-01"}
+{"recordType": "invoice", "invoiceNumber": "INV-001-0133", "amount": 116.625, "dueDate": "2024-02-01"}
+{"recordType": "receipt", "receiptNumber": "REC-001-0134", "amount": 116.75, "paidDate": "2024-01-15", "method": "card"}
+{"recordType": "quote", "quoteNumber": "QUO-001-0135", "amount": 166.875, "validUntil": "2024-01-31", "items": 1353}
+{"recordType": "order", "orderNumber": "ORD-001-0136", "amount": 217.0, "status": "pending", "items": 1365}
+{"recordType": "refund", "refundNumber": "REF-001-0137", "amount": 67.125, "reason": "defective", "originalInvoice": "INV-001-0137"}
+{"recordType": "credit", "creditNumber": "CRE-001-0138", "amount": 42.25, "expiresAt": "2025-01-01"}
+{"recordType": "invoice", "invoiceNumber": "INV-001-0139", "amount": 117.375, "dueDate": "2024-02-01"}
+{"recordType": "receipt", "receiptNumber": "REC-001-0140", "amount": 117.5, "paidDate": "2024-01-15", "method": "card"}
+{"recordType": "quote", "quoteNumber": "QUO-001-0141", "amount": 167.625, "validUntil": "2024-01-31", "items": 1413}
+{"recordType": "order", "orderNumber": "ORD-001-0142", "amount": 217.75, "status": "pending", "items": 1425}
+{"recordType": "refund", "refundNumber": "REF-001-0143", "amount": 67.875, "reason": "defective", "originalInvoice": "INV-001-0143"}
+{"recordType": "credit", "creditNumber": "CRE-001-0144", "amount": 43.0, "expiresAt": "2025-01-01"}
+{"recordType": "invoice", "invoiceNumber": "INV-001-0145", "amount": 118.125, "dueDate": "2024-02-01"}
+{"recordType": "receipt", "receiptNumber": "REC-001-0146", "amount": 118.25, "paidDate": "2024-01-15", "method": "card"}
+{"recordType": "quote", "quoteNumber": "QUO-001-0147", "amount": 168.375, "validUntil": "2024-01-31", "items": 1473}
+{"recordType": "order", "orderNumber": "ORD-001-0148", "amount": 218.5, "status": "pending", "items": 1485}
+{"recordType": "refund", "refundNumber": "REF-001-0149", "amount": 68.625, "reason": "defective", "originalInvoice": "INV-001-0149"}
+{"recordType": "credit", "creditNumber": "CRE-001-0150", "amount": 43.75, "expiresAt": "2025-01-01"}
+{"recordType": "invoice", "invoiceNumber": "INV-001-0151", "amount": 118.875, "dueDate": "2024-02-01"}
+{"recordType": "receipt", "receiptNumber": "REC-001-0152", "amount": 119.0, "paidDate": "2024-01-15", "method": "card"}
+{"recordType": "quote", "quoteNumber": "QUO-001-0153", "amount": 169.125, "validUntil": "2024-01-31", "items": 1533}
+{"recordType": "order", "orderNumber": "ORD-001-0154", "amount": 219.25, "status": "pending", "items": 1545}
+{"recordType": "refund", "refundNumber": "REF-001-0155", "amount": 69.375, "reason": "defective", "originalInvoice": "INV-001-0155"}
+{"recordType": "credit", "creditNumber": "CRE-001-0156", "amount": 44.5, "expiresAt": "2025-01-01"}
+{"recordType": "invoice", "invoiceNumber": "INV-001-0157", "amount": 119.625, "dueDate": "2024-02-01"}
+{"recordType": "receipt", "receiptNumber": "REC-001-0158", "amount": 119.75, "paidDate": "2024-01-15", "method": "card"}
+{"recordType": "quote", "quoteNumber": "QUO-001-0159", "amount": 169.875, "validUntil": "2024-01-31", "items": 1593}
+{"recordType": "order", "orderNumber": "ORD-001-0160", "amount": 220.0, "status": "pending", "items": 1605}
+{"recordType": "refund", "refundNumber": "REF-001-0161", "amount": 70.125, "reason": "defective", "originalInvoice": "INV-001-0161"}
+{"recordType": "credit", "creditNumber": "CRE-001-0162", "amount": 45.25, "expiresAt": "2025-01-01"}
+{"recordType": "invoice", "invoiceNumber": "INV-001-0163", "amount": 120.375, "dueDate": "2024-02-01"}
+{"recordType": "receipt", "receiptNumber": "REC-001-0164", "amount": 120.5, "paidDate": "2024-01-15", "method": "card"}
+{"recordType": "quote", "quoteNumber": "QUO-001-0165", "amount": 170.625, "validUntil": "2024-01-31", "items": 1653}
+{"recordType": "order", "orderNumber": "ORD-001-0166", "amount": 220.75, "status": "pending", "items": 1665}
+{"recordType": "refund", "refundNumber": "REF-001-0167", "amount": 70.875, "reason": "defective", "originalInvoice": "INV-001-0167"}
+{"recordType": "credit", "creditNumber": "CRE-001-0168", "amount": 46.0, "expiresAt": "2025-01-01"}
+{"recordType": "invoice", "invoiceNumber": "INV-001-0169", "amount": 121.125, "dueDate": "2024-02-01"}
+{"recordType": "receipt", "receiptNumber": "REC-001-0170", "amount": 121.25, "paidDate": "2024-01-15", "method": "card"}
+{"recordType": "quote", "quoteNumber": "QUO-001-0171", "amount": 171.375, "validUntil": "2024-01-31", "items": 1713}
+{"recordType": "order", "orderNumber": "ORD-001-0172", "amount": 221.5, "status": "pending", "items": 1725}
+{"recordType": "refund", "refundNumber": "REF-001-0173", "amount": 71.625, "reason": "defective", "originalInvoice": "INV-001-0173"}
+{"recordType": "credit", "creditNumber": "CRE-001-0174", "amount": 46.75, "expiresAt": "2025-01-01"}
+{"recordType": "invoice", "invoiceNumber": "INV-001-0175", "amount": 121.875, "dueDate": "2024-02-01"}
+{"recordType": "receipt", "receiptNumber": "REC-001-0176", "amount": 122.0, "paidDate": "2024-01-15", "method": "card"}
+{"recordType": "quote", "quoteNumber": "QUO-001-0177", "amount": 172.125, "validUntil": "2024-01-31", "items": 1773}
+{"recordType": "order", "orderNumber": "ORD-001-0178", "amount": 222.25, "status": "pending", "items": 1785}
+{"recordType": "refund", "refundNumber": "REF-001-0179", "amount": 72.375, "reason": "defective", "originalInvoice": "INV-001-0179"}
+{"recordType": "credit", "creditNumber": "CRE-001-0180", "amount": 47.5, "expiresAt": "2025-01-01"}
+{"recordType": "invoice", "invoiceNumber": "INV-001-0181", "amount": 122.625, "dueDate": "2024-02-01"}
+{"recordType": "receipt", "receiptNumber": "REC-001-0182", "amount": 122.75, "paidDate": "2024-01-15", "method": "card"}
+{"recordType": "quote", "quoteNumber": "QUO-001-0183", "amount": 172.875, "validUntil": "2024-01-31", "items": 1833}
+{"recordType": "order", "orderNumber": "ORD-001-0184", "amount": 223.0, "status": "pending", "items": 1845}
+{"recordType": "refund", "refundNumber": "REF-001-0185", "amount": 73.125, "reason": "defective", "originalInvoice": "INV-001-0185"}
+{"recordType": "credit", "creditNumber": "CRE-001-0186", "amount": 48.25, "expiresAt": "2025-01-01"}
+{"recordType": "invoice", "invoiceNumber": "INV-001-0187", "amount": 123.375, "dueDate": "2024-02-01"}
+{"recordType": "receipt", "receiptNumber": "REC-001-0188", "amount": 123.5, "paidDate": "2024-01-15", "method": "card"}
+{"recordType": "quote", "quoteNumber": "QUO-001-0189", "amount": 173.625, "validUntil": "2024-01-31", "items": 1893}
+{"recordType": "order", "orderNumber": "ORD-001-0190", "amount": 223.75, "status": "pending", "items": 1905}
+{"recordType": "refund", "refundNumber": "REF-001-0191", "amount": 73.875, "reason": "defective", "originalInvoice": "INV-001-0191"}
+{"recordType": "credit", "creditNumber": "CRE-001-0192", "amount": 49.0, "expiresAt": "2025-01-01"}
+{"recordType": "invoice", "invoiceNumber": "INV-001-0193", "amount": 124.125, "dueDate": "2024-02-01"}
+{"recordType": "receipt", "receiptNumber": "REC-001-0194", "amount": 124.25, "paidDate": "2024-01-15", "method": "card"}
+{"recordType": "quote", "quoteNumber": "QUO-001-0195", "amount": 174.375, "validUntil": "2024-01-31", "items": 1953}
+{"recordType": "order", "orderNumber": "ORD-001-0196", "amount": 224.5, "status": "pending", "items": 1965}
+{"recordType": "refund", "refundNumber": "REF-001-0197", "amount": 74.625, "reason": "defective", "originalInvoice": "INV-001-0197"}
+{"recordType": "credit", "creditNumber": "CRE-001-0198", "amount": 49.75, "expiresAt": "2025-01-01"}
+{"recordType": "invoice", "invoiceNumber": "INV-001-0199", "amount": 124.875, "dueDate": "2024-02-01"}
+{"recordType": "receipt", "receiptNumber": "REC-001-0200", "amount": 125.0, "paidDate": "2024-01-15", "method": "card"}

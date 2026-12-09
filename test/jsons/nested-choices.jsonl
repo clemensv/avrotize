@@ -4,3 +4,197 @@
 {"id": 4, "event": {"_type": "foul", "foul": {"severity": "yellow"}}}
 {"id": 5, "event": {"_type": "foul", "foul": {"severity": "red"}}}
 {"id": 6, "event": {"_type": "play", "play": {"_subtype": "cross", "destination": "box"}}}
+{"id": 71, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player1-0007"}}}
+{"id": 82, "event": {"_type": "play", "play": {"_subtype": "shot", "result": "goal"}}}
+{"id": 93, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player2-0009"}}}
+{"id": 104, "event": {"_type": "foul", "foul": {"severity": "yellow"}}}
+{"id": 115, "event": {"_type": "foul", "foul": {"severity": "red"}}}
+{"id": 126, "event": {"_type": "play", "play": {"_subtype": "cross", "destination": "box"}}}
+{"id": 131, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player1-0013"}}}
+{"id": 142, "event": {"_type": "play", "play": {"_subtype": "shot", "result": "goal"}}}
+{"id": 153, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player2-0015"}}}
+{"id": 164, "event": {"_type": "foul", "foul": {"severity": "yellow"}}}
+{"id": 175, "event": {"_type": "foul", "foul": {"severity": "red"}}}
+{"id": 186, "event": {"_type": "play", "play": {"_subtype": "cross", "destination": "box"}}}
+{"id": 191, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player1-0019"}}}
+{"id": 202, "event": {"_type": "play", "play": {"_subtype": "shot", "result": "goal"}}}
+{"id": 213, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player2-0021"}}}
+{"id": 224, "event": {"_type": "foul", "foul": {"severity": "yellow"}}}
+{"id": 235, "event": {"_type": "foul", "foul": {"severity": "red"}}}
+{"id": 246, "event": {"_type": "play", "play": {"_subtype": "cross", "destination": "box"}}}
+{"id": 251, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player1-0025"}}}
+{"id": 262, "event": {"_type": "play", "play": {"_subtype": "shot", "result": "goal"}}}
+{"id": 273, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player2-0027"}}}
+{"id": 284, "event": {"_type": "foul", "foul": {"severity": "yellow"}}}
+{"id": 295, "event": {"_type": "foul", "foul": {"severity": "red"}}}
+{"id": 306, "event": {"_type": "play", "play": {"_subtype": "cross", "destination": "box"}}}
+{"id": 311, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player1-0031"}}}
+{"id": 322, "event": {"_type": "play", "play": {"_subtype": "shot", "result": "goal"}}}
+{"id": 333, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player2-0033"}}}
+{"id": 344, "event": {"_type": "foul", "foul": {"severity": "yellow"}}}
+{"id": 355, "event": {"_type": "foul", "foul": {"severity": "red"}}}
+{"id": 366, "event": {"_type": "play", "play": {"_subtype": "cross", "destination": "box"}}}
+{"id": 371, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player1-0037"}}}
+{"id": 382, "event": {"_type": "play", "play": {"_subtype": "shot", "result": "goal"}}}
+{"id": 393, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player2-0039"}}}
+{"id": 404, "event": {"_type": "foul", "foul": {"severity": "yellow"}}}
+{"id": 415, "event": {"_type": "foul", "foul": {"severity": "red"}}}
+{"id": 426, "event": {"_type": "play", "play": {"_subtype": "cross", "destination": "box"}}}
+{"id": 431, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player1-0043"}}}
+{"id": 442, "event": {"_type": "play", "play": {"_subtype": "shot", "result": "goal"}}}
+{"id": 453, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player2-0045"}}}
+{"id": 464, "event": {"_type": "foul", "foul": {"severity": "yellow"}}}
+{"id": 475, "event": {"_type": "foul", "foul": {"severity": "red"}}}
+{"id": 486, "event": {"_type": "play", "play": {"_subtype": "cross", "destination": "box"}}}
+{"id": 491, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player1-0049"}}}
+{"id": 502, "event": {"_type": "play", "play": {"_subtype": "shot", "result": "goal"}}}
+{"id": 513, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player2-0051"}}}
+{"id": 524, "event": {"_type": "foul", "foul": {"severity": "yellow"}}}
+{"id": 535, "event": {"_type": "foul", "foul": {"severity": "red"}}}
+{"id": 546, "event": {"_type": "play", "play": {"_subtype": "cross", "destination": "box"}}}
+{"id": 551, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player1-0055"}}}
+{"id": 562, "event": {"_type": "play", "play": {"_subtype": "shot", "result": "goal"}}}
+{"id": 573, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player2-0057"}}}
+{"id": 584, "event": {"_type": "foul", "foul": {"severity": "yellow"}}}
+{"id": 595, "event": {"_type": "foul", "foul": {"severity": "red"}}}
+{"id": 606, "event": {"_type": "play", "play": {"_subtype": "cross", "destination": "box"}}}
+{"id": 611, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player1-0061"}}}
+{"id": 622, "event": {"_type": "play", "play": {"_subtype": "shot", "result": "goal"}}}
+{"id": 633, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player2-0063"}}}
+{"id": 644, "event": {"_type": "foul", "foul": {"severity": "yellow"}}}
+{"id": 655, "event": {"_type": "foul", "foul": {"severity": "red"}}}
+{"id": 666, "event": {"_type": "play", "play": {"_subtype": "cross", "destination": "box"}}}
+{"id": 671, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player1-0067"}}}
+{"id": 682, "event": {"_type": "play", "play": {"_subtype": "shot", "result": "goal"}}}
+{"id": 693, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player2-0069"}}}
+{"id": 704, "event": {"_type": "foul", "foul": {"severity": "yellow"}}}
+{"id": 715, "event": {"_type": "foul", "foul": {"severity": "red"}}}
+{"id": 726, "event": {"_type": "play", "play": {"_subtype": "cross", "destination": "box"}}}
+{"id": 731, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player1-0073"}}}
+{"id": 742, "event": {"_type": "play", "play": {"_subtype": "shot", "result": "goal"}}}
+{"id": 753, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player2-0075"}}}
+{"id": 764, "event": {"_type": "foul", "foul": {"severity": "yellow"}}}
+{"id": 775, "event": {"_type": "foul", "foul": {"severity": "red"}}}
+{"id": 786, "event": {"_type": "play", "play": {"_subtype": "cross", "destination": "box"}}}
+{"id": 791, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player1-0079"}}}
+{"id": 802, "event": {"_type": "play", "play": {"_subtype": "shot", "result": "goal"}}}
+{"id": 813, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player2-0081"}}}
+{"id": 824, "event": {"_type": "foul", "foul": {"severity": "yellow"}}}
+{"id": 835, "event": {"_type": "foul", "foul": {"severity": "red"}}}
+{"id": 846, "event": {"_type": "play", "play": {"_subtype": "cross", "destination": "box"}}}
+{"id": 851, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player1-0085"}}}
+{"id": 862, "event": {"_type": "play", "play": {"_subtype": "shot", "result": "goal"}}}
+{"id": 873, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player2-0087"}}}
+{"id": 884, "event": {"_type": "foul", "foul": {"severity": "yellow"}}}
+{"id": 895, "event": {"_type": "foul", "foul": {"severity": "red"}}}
+{"id": 906, "event": {"_type": "play", "play": {"_subtype": "cross", "destination": "box"}}}
+{"id": 911, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player1-0091"}}}
+{"id": 922, "event": {"_type": "play", "play": {"_subtype": "shot", "result": "goal"}}}
+{"id": 933, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player2-0093"}}}
+{"id": 944, "event": {"_type": "foul", "foul": {"severity": "yellow"}}}
+{"id": 955, "event": {"_type": "foul", "foul": {"severity": "red"}}}
+{"id": 966, "event": {"_type": "play", "play": {"_subtype": "cross", "destination": "box"}}}
+{"id": 971, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player1-0097"}}}
+{"id": 982, "event": {"_type": "play", "play": {"_subtype": "shot", "result": "goal"}}}
+{"id": 993, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player2-0099"}}}
+{"id": 1004, "event": {"_type": "foul", "foul": {"severity": "yellow"}}}
+{"id": 1015, "event": {"_type": "foul", "foul": {"severity": "red"}}}
+{"id": 1026, "event": {"_type": "play", "play": {"_subtype": "cross", "destination": "box"}}}
+{"id": 1031, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player1-0103"}}}
+{"id": 1042, "event": {"_type": "play", "play": {"_subtype": "shot", "result": "goal"}}}
+{"id": 1053, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player2-0105"}}}
+{"id": 1064, "event": {"_type": "foul", "foul": {"severity": "yellow"}}}
+{"id": 1075, "event": {"_type": "foul", "foul": {"severity": "red"}}}
+{"id": 1086, "event": {"_type": "play", "play": {"_subtype": "cross", "destination": "box"}}}
+{"id": 1091, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player1-0109"}}}
+{"id": 1102, "event": {"_type": "play", "play": {"_subtype": "shot", "result": "goal"}}}
+{"id": 1113, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player2-0111"}}}
+{"id": 1124, "event": {"_type": "foul", "foul": {"severity": "yellow"}}}
+{"id": 1135, "event": {"_type": "foul", "foul": {"severity": "red"}}}
+{"id": 1146, "event": {"_type": "play", "play": {"_subtype": "cross", "destination": "box"}}}
+{"id": 1151, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player1-0115"}}}
+{"id": 1162, "event": {"_type": "play", "play": {"_subtype": "shot", "result": "goal"}}}
+{"id": 1173, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player2-0117"}}}
+{"id": 1184, "event": {"_type": "foul", "foul": {"severity": "yellow"}}}
+{"id": 1195, "event": {"_type": "foul", "foul": {"severity": "red"}}}
+{"id": 1206, "event": {"_type": "play", "play": {"_subtype": "cross", "destination": "box"}}}
+{"id": 1211, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player1-0121"}}}
+{"id": 1222, "event": {"_type": "play", "play": {"_subtype": "shot", "result": "goal"}}}
+{"id": 1233, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player2-0123"}}}
+{"id": 1244, "event": {"_type": "foul", "foul": {"severity": "yellow"}}}
+{"id": 1255, "event": {"_type": "foul", "foul": {"severity": "red"}}}
+{"id": 1266, "event": {"_type": "play", "play": {"_subtype": "cross", "destination": "box"}}}
+{"id": 1271, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player1-0127"}}}
+{"id": 1282, "event": {"_type": "play", "play": {"_subtype": "shot", "result": "goal"}}}
+{"id": 1293, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player2-0129"}}}
+{"id": 1304, "event": {"_type": "foul", "foul": {"severity": "yellow"}}}
+{"id": 1315, "event": {"_type": "foul", "foul": {"severity": "red"}}}
+{"id": 1326, "event": {"_type": "play", "play": {"_subtype": "cross", "destination": "box"}}}
+{"id": 1331, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player1-0133"}}}
+{"id": 1342, "event": {"_type": "play", "play": {"_subtype": "shot", "result": "goal"}}}
+{"id": 1353, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player2-0135"}}}
+{"id": 1364, "event": {"_type": "foul", "foul": {"severity": "yellow"}}}
+{"id": 1375, "event": {"_type": "foul", "foul": {"severity": "red"}}}
+{"id": 1386, "event": {"_type": "play", "play": {"_subtype": "cross", "destination": "box"}}}
+{"id": 1391, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player1-0139"}}}
+{"id": 1402, "event": {"_type": "play", "play": {"_subtype": "shot", "result": "goal"}}}
+{"id": 1413, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player2-0141"}}}
+{"id": 1424, "event": {"_type": "foul", "foul": {"severity": "yellow"}}}
+{"id": 1435, "event": {"_type": "foul", "foul": {"severity": "red"}}}
+{"id": 1446, "event": {"_type": "play", "play": {"_subtype": "cross", "destination": "box"}}}
+{"id": 1451, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player1-0145"}}}
+{"id": 1462, "event": {"_type": "play", "play": {"_subtype": "shot", "result": "goal"}}}
+{"id": 1473, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player2-0147"}}}
+{"id": 1484, "event": {"_type": "foul", "foul": {"severity": "yellow"}}}
+{"id": 1495, "event": {"_type": "foul", "foul": {"severity": "red"}}}
+{"id": 1506, "event": {"_type": "play", "play": {"_subtype": "cross", "destination": "box"}}}
+{"id": 1511, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player1-0151"}}}
+{"id": 1522, "event": {"_type": "play", "play": {"_subtype": "shot", "result": "goal"}}}
+{"id": 1533, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player2-0153"}}}
+{"id": 1544, "event": {"_type": "foul", "foul": {"severity": "yellow"}}}
+{"id": 1555, "event": {"_type": "foul", "foul": {"severity": "red"}}}
+{"id": 1566, "event": {"_type": "play", "play": {"_subtype": "cross", "destination": "box"}}}
+{"id": 1571, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player1-0157"}}}
+{"id": 1582, "event": {"_type": "play", "play": {"_subtype": "shot", "result": "goal"}}}
+{"id": 1593, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player2-0159"}}}
+{"id": 1604, "event": {"_type": "foul", "foul": {"severity": "yellow"}}}
+{"id": 1615, "event": {"_type": "foul", "foul": {"severity": "red"}}}
+{"id": 1626, "event": {"_type": "play", "play": {"_subtype": "cross", "destination": "box"}}}
+{"id": 1631, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player1-0163"}}}
+{"id": 1642, "event": {"_type": "play", "play": {"_subtype": "shot", "result": "goal"}}}
+{"id": 1653, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player2-0165"}}}
+{"id": 1664, "event": {"_type": "foul", "foul": {"severity": "yellow"}}}
+{"id": 1675, "event": {"_type": "foul", "foul": {"severity": "red"}}}
+{"id": 1686, "event": {"_type": "play", "play": {"_subtype": "cross", "destination": "box"}}}
+{"id": 1691, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player1-0169"}}}
+{"id": 1702, "event": {"_type": "play", "play": {"_subtype": "shot", "result": "goal"}}}
+{"id": 1713, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player2-0171"}}}
+{"id": 1724, "event": {"_type": "foul", "foul": {"severity": "yellow"}}}
+{"id": 1735, "event": {"_type": "foul", "foul": {"severity": "red"}}}
+{"id": 1746, "event": {"_type": "play", "play": {"_subtype": "cross", "destination": "box"}}}
+{"id": 1751, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player1-0175"}}}
+{"id": 1762, "event": {"_type": "play", "play": {"_subtype": "shot", "result": "goal"}}}
+{"id": 1773, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player2-0177"}}}
+{"id": 1784, "event": {"_type": "foul", "foul": {"severity": "yellow"}}}
+{"id": 1795, "event": {"_type": "foul", "foul": {"severity": "red"}}}
+{"id": 1806, "event": {"_type": "play", "play": {"_subtype": "cross", "destination": "box"}}}
+{"id": 1811, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player1-0181"}}}
+{"id": 1822, "event": {"_type": "play", "play": {"_subtype": "shot", "result": "goal"}}}
+{"id": 1833, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player2-0183"}}}
+{"id": 1844, "event": {"_type": "foul", "foul": {"severity": "yellow"}}}
+{"id": 1855, "event": {"_type": "foul", "foul": {"severity": "red"}}}
+{"id": 1866, "event": {"_type": "play", "play": {"_subtype": "cross", "destination": "box"}}}
+{"id": 1871, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player1-0187"}}}
+{"id": 1882, "event": {"_type": "play", "play": {"_subtype": "shot", "result": "goal"}}}
+{"id": 1893, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player2-0189"}}}
+{"id": 1904, "event": {"_type": "foul", "foul": {"severity": "yellow"}}}
+{"id": 1915, "event": {"_type": "foul", "foul": {"severity": "red"}}}
+{"id": 1926, "event": {"_type": "play", "play": {"_subtype": "cross", "destination": "box"}}}
+{"id": 1931, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player1-0193"}}}
+{"id": 1942, "event": {"_type": "play", "play": {"_subtype": "shot", "result": "goal"}}}
+{"id": 1953, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player2-0195"}}}
+{"id": 1964, "event": {"_type": "foul", "foul": {"severity": "yellow"}}}
+{"id": 1975, "event": {"_type": "foul", "foul": {"severity": "red"}}}
+{"id": 1986, "event": {"_type": "play", "play": {"_subtype": "cross", "destination": "box"}}}
+{"id": 1991, "event": {"_type": "play", "play": {"_subtype": "pass", "target": "player1-0199"}}}
+{"id": 2002, "event": {"_type": "play", "play": {"_subtype": "shot", "result": "goal"}}}

@@ -5,3 +5,196 @@
 {"success": false, "error": {"code": "UNAUTHORIZED", "message": "Invalid token"}, "requestId": "req-005", "retryAfter": 60}
 {"success": false, "error": {"code": "VALIDATION", "message": "Invalid input", "fields": ["email", "phone"]}, "requestId": "req-006"}
 {"success": false, "error": {"code": "RATE_LIMIT", "message": "Too many requests"}, "requestId": "req-007", "retryAfter": 3600}
+{"success": true, "data": {"userId": 81, "name": "Alice-0008"}, "requestId": "req-001-0008"}
+{"success": true, "data": {"userId": 92, "name": "Bob-0009"}, "requestId": "req-002-0009", "cached": true}
+{"success": true, "data": {"orderId": 200, "total": 51.25}, "requestId": "req-003-0010"}
+{"success": false, "error": {"code": "NOT_FOUND", "message": "User not found"}, "requestId": "req-004-0011"}
+{"success": false, "error": {"code": "UNAUTHORIZED", "message": "Invalid token"}, "requestId": "req-005-0012", "retryAfter": 180}
+{"success": false, "error": {"code": "VALIDATION", "message": "Invalid input", "fields": ["email", "phone"]}, "requestId": "req-006-0013"}
+{"success": false, "error": {"code": "RATE_LIMIT", "message": "Too many requests"}, "requestId": "req-007-0014", "retryAfter": 3740}
+{"success": true, "data": {"userId": 151, "name": "Alice-0015"}, "requestId": "req-001-0015"}
+{"success": true, "data": {"userId": 162, "name": "Bob-0016"}, "requestId": "req-002-0016", "cached": true}
+{"success": true, "data": {"orderId": 270, "total": 52.125}, "requestId": "req-003-0017"}
+{"success": false, "error": {"code": "NOT_FOUND", "message": "User not found"}, "requestId": "req-004-0018"}
+{"success": false, "error": {"code": "UNAUTHORIZED", "message": "Invalid token"}, "requestId": "req-005-0019", "retryAfter": 250}
+{"success": false, "error": {"code": "VALIDATION", "message": "Invalid input", "fields": ["email", "phone"]}, "requestId": "req-006-0020"}
+{"success": false, "error": {"code": "RATE_LIMIT", "message": "Too many requests"}, "requestId": "req-007-0021", "retryAfter": 3810}
+{"success": true, "data": {"userId": 221, "name": "Alice-0022"}, "requestId": "req-001-0022"}
+{"success": true, "data": {"userId": 232, "name": "Bob-0023"}, "requestId": "req-002-0023", "cached": true}
+{"success": true, "data": {"orderId": 340, "total": 53.0}, "requestId": "req-003-0024"}
+{"success": false, "error": {"code": "NOT_FOUND", "message": "User not found"}, "requestId": "req-004-0025"}
+{"success": false, "error": {"code": "UNAUTHORIZED", "message": "Invalid token"}, "requestId": "req-005-0026", "retryAfter": 320}
+{"success": false, "error": {"code": "VALIDATION", "message": "Invalid input", "fields": ["email", "phone"]}, "requestId": "req-006-0027"}
+{"success": false, "error": {"code": "RATE_LIMIT", "message": "Too many requests"}, "requestId": "req-007-0028", "retryAfter": 3880}
+{"success": true, "data": {"userId": 291, "name": "Alice-0029"}, "requestId": "req-001-0029"}
+{"success": true, "data": {"userId": 302, "name": "Bob-0030"}, "requestId": "req-002-0030", "cached": true}
+{"success": true, "data": {"orderId": 410, "total": 53.875}, "requestId": "req-003-0031"}
+{"success": false, "error": {"code": "NOT_FOUND", "message": "User not found"}, "requestId": "req-004-0032"}
+{"success": false, "error": {"code": "UNAUTHORIZED", "message": "Invalid token"}, "requestId": "req-005-0033", "retryAfter": 390}
+{"success": false, "error": {"code": "VALIDATION", "message": "Invalid input", "fields": ["email", "phone"]}, "requestId": "req-006-0034"}
+{"success": false, "error": {"code": "RATE_LIMIT", "message": "Too many requests"}, "requestId": "req-007-0035", "retryAfter": 3950}
+{"success": true, "data": {"userId": 361, "name": "Alice-0036"}, "requestId": "req-001-0036"}
+{"success": true, "data": {"userId": 372, "name": "Bob-0037"}, "requestId": "req-002-0037", "cached": true}
+{"success": true, "data": {"orderId": 480, "total": 54.75}, "requestId": "req-003-0038"}
+{"success": false, "error": {"code": "NOT_FOUND", "message": "User not found"}, "requestId": "req-004-0039"}
+{"success": false, "error": {"code": "UNAUTHORIZED", "message": "Invalid token"}, "requestId": "req-005-0040", "retryAfter": 460}
+{"success": false, "error": {"code": "VALIDATION", "message": "Invalid input", "fields": ["email", "phone"]}, "requestId": "req-006-0041"}
+{"success": false, "error": {"code": "RATE_LIMIT", "message": "Too many requests"}, "requestId": "req-007-0042", "retryAfter": 4020}
+{"success": true, "data": {"userId": 431, "name": "Alice-0043"}, "requestId": "req-001-0043"}
+{"success": true, "data": {"userId": 442, "name": "Bob-0044"}, "requestId": "req-002-0044", "cached": true}
+{"success": true, "data": {"orderId": 550, "total": 55.625}, "requestId": "req-003-0045"}
+{"success": false, "error": {"code": "NOT_FOUND", "message": "User not found"}, "requestId": "req-004-0046"}
+{"success": false, "error": {"code": "UNAUTHORIZED", "message": "Invalid token"}, "requestId": "req-005-0047", "retryAfter": 530}
+{"success": false, "error": {"code": "VALIDATION", "message": "Invalid input", "fields": ["email", "phone"]}, "requestId": "req-006-0048"}
+{"success": false, "error": {"code": "RATE_LIMIT", "message": "Too many requests"}, "requestId": "req-007-0049", "retryAfter": 4090}
+{"success": true, "data": {"userId": 501, "name": "Alice-0050"}, "requestId": "req-001-0050"}
+{"success": true, "data": {"userId": 512, "name": "Bob-0051"}, "requestId": "req-002-0051", "cached": true}
+{"success": true, "data": {"orderId": 620, "total": 56.5}, "requestId": "req-003-0052"}
+{"success": false, "error": {"code": "NOT_FOUND", "message": "User not found"}, "requestId": "req-004-0053"}
+{"success": false, "error": {"code": "UNAUTHORIZED", "message": "Invalid token"}, "requestId": "req-005-0054", "retryAfter": 600}
+{"success": false, "error": {"code": "VALIDATION", "message": "Invalid input", "fields": ["email", "phone"]}, "requestId": "req-006-0055"}
+{"success": false, "error": {"code": "RATE_LIMIT", "message": "Too many requests"}, "requestId": "req-007-0056", "retryAfter": 4160}
+{"success": true, "data": {"userId": 571, "name": "Alice-0057"}, "requestId": "req-001-0057"}
+{"success": true, "data": {"userId": 582, "name": "Bob-0058"}, "requestId": "req-002-0058", "cached": true}
+{"success": true, "data": {"orderId": 690, "total": 57.375}, "requestId": "req-003-0059"}
+{"success": false, "error": {"code": "NOT_FOUND", "message": "User not found"}, "requestId": "req-004-0060"}
+{"success": false, "error": {"code": "UNAUTHORIZED", "message": "Invalid token"}, "requestId": "req-005-0061", "retryAfter": 670}
+{"success": false, "error": {"code": "VALIDATION", "message": "Invalid input", "fields": ["email", "phone"]}, "requestId": "req-006-0062"}
+{"success": false, "error": {"code": "RATE_LIMIT", "message": "Too many requests"}, "requestId": "req-007-0063", "retryAfter": 4230}
+{"success": true, "data": {"userId": 641, "name": "Alice-0064"}, "requestId": "req-001-0064"}
+{"success": true, "data": {"userId": 652, "name": "Bob-0065"}, "requestId": "req-002-0065", "cached": true}
+{"success": true, "data": {"orderId": 760, "total": 58.25}, "requestId": "req-003-0066"}
+{"success": false, "error": {"code": "NOT_FOUND", "message": "User not found"}, "requestId": "req-004-0067"}
+{"success": false, "error": {"code": "UNAUTHORIZED", "message": "Invalid token"}, "requestId": "req-005-0068", "retryAfter": 740}
+{"success": false, "error": {"code": "VALIDATION", "message": "Invalid input", "fields": ["email", "phone"]}, "requestId": "req-006-0069"}
+{"success": false, "error": {"code": "RATE_LIMIT", "message": "Too many requests"}, "requestId": "req-007-0070", "retryAfter": 4300}
+{"success": true, "data": {"userId": 711, "name": "Alice-0071"}, "requestId": "req-001-0071"}
+{"success": true, "data": {"userId": 722, "name": "Bob-0072"}, "requestId": "req-002-0072", "cached": true}
+{"success": true, "data": {"orderId": 830, "total": 59.125}, "requestId": "req-003-0073"}
+{"success": false, "error": {"code": "NOT_FOUND", "message": "User not found"}, "requestId": "req-004-0074"}
+{"success": false, "error": {"code": "UNAUTHORIZED", "message": "Invalid token"}, "requestId": "req-005-0075", "retryAfter": 810}
+{"success": false, "error": {"code": "VALIDATION", "message": "Invalid input", "fields": ["email", "phone"]}, "requestId": "req-006-0076"}
+{"success": false, "error": {"code": "RATE_LIMIT", "message": "Too many requests"}, "requestId": "req-007-0077", "retryAfter": 4370}
+{"success": true, "data": {"userId": 781, "name": "Alice-0078"}, "requestId": "req-001-0078"}
+{"success": true, "data": {"userId": 792, "name": "Bob-0079"}, "requestId": "req-002-0079", "cached": true}
+{"success": true, "data": {"orderId": 900, "total": 60.0}, "requestId": "req-003-0080"}
+{"success": false, "error": {"code": "NOT_FOUND", "message": "User not found"}, "requestId": "req-004-0081"}
+{"success": false, "error": {"code": "UNAUTHORIZED", "message": "Invalid token"}, "requestId": "req-005-0082", "retryAfter": 880}
+{"success": false, "error": {"code": "VALIDATION", "message": "Invalid input", "fields": ["email", "phone"]}, "requestId": "req-006-0083"}
+{"success": false, "error": {"code": "RATE_LIMIT", "message": "Too many requests"}, "requestId": "req-007-0084", "retryAfter": 4440}
+{"success": true, "data": {"userId": 851, "name": "Alice-0085"}, "requestId": "req-001-0085"}
+{"success": true, "data": {"userId": 862, "name": "Bob-0086"}, "requestId": "req-002-0086", "cached": true}
+{"success": true, "data": {"orderId": 970, "total": 60.875}, "requestId": "req-003-0087"}
+{"success": false, "error": {"code": "NOT_FOUND", "message": "User not found"}, "requestId": "req-004-0088"}
+{"success": false, "error": {"code": "UNAUTHORIZED", "message": "Invalid token"}, "requestId": "req-005-0089", "retryAfter": 950}
+{"success": false, "error": {"code": "VALIDATION", "message": "Invalid input", "fields": ["email", "phone"]}, "requestId": "req-006-0090"}
+{"success": false, "error": {"code": "RATE_LIMIT", "message": "Too many requests"}, "requestId": "req-007-0091", "retryAfter": 4510}
+{"success": true, "data": {"userId": 921, "name": "Alice-0092"}, "requestId": "req-001-0092"}
+{"success": true, "data": {"userId": 932, "name": "Bob-0093"}, "requestId": "req-002-0093", "cached": true}
+{"success": true, "data": {"orderId": 1040, "total": 61.75}, "requestId": "req-003-0094"}
+{"success": false, "error": {"code": "NOT_FOUND", "message": "User not found"}, "requestId": "req-004-0095"}
+{"success": false, "error": {"code": "UNAUTHORIZED", "message": "Invalid token"}, "requestId": "req-005-0096", "retryAfter": 1020}
+{"success": false, "error": {"code": "VALIDATION", "message": "Invalid input", "fields": ["email", "phone"]}, "requestId": "req-006-0097"}
+{"success": false, "error": {"code": "RATE_LIMIT", "message": "Too many requests"}, "requestId": "req-007-0098", "retryAfter": 4580}
+{"success": true, "data": {"userId": 991, "name": "Alice-0099"}, "requestId": "req-001-0099"}
+{"success": true, "data": {"userId": 1002, "name": "Bob-0100"}, "requestId": "req-002-0100", "cached": true}
+{"success": true, "data": {"orderId": 1110, "total": 62.625}, "requestId": "req-003-0101"}
+{"success": false, "error": {"code": "NOT_FOUND", "message": "User not found"}, "requestId": "req-004-0102"}
+{"success": false, "error": {"code": "UNAUTHORIZED", "message": "Invalid token"}, "requestId": "req-005-0103", "retryAfter": 1090}
+{"success": false, "error": {"code": "VALIDATION", "message": "Invalid input", "fields": ["email", "phone"]}, "requestId": "req-006-0104"}
+{"success": false, "error": {"code": "RATE_LIMIT", "message": "Too many requests"}, "requestId": "req-007-0105", "retryAfter": 4650}
+{"success": true, "data": {"userId": 1061, "name": "Alice-0106"}, "requestId": "req-001-0106"}
+{"success": true, "data": {"userId": 1072, "name": "Bob-0107"}, "requestId": "req-002-0107", "cached": true}
+{"success": true, "data": {"orderId": 1180, "total": 63.5}, "requestId": "req-003-0108"}
+{"success": false, "error": {"code": "NOT_FOUND", "message": "User not found"}, "requestId": "req-004-0109"}
+{"success": false, "error": {"code": "UNAUTHORIZED", "message": "Invalid token"}, "requestId": "req-005-0110", "retryAfter": 1160}
+{"success": false, "error": {"code": "VALIDATION", "message": "Invalid input", "fields": ["email", "phone"]}, "requestId": "req-006-0111"}
+{"success": false, "error": {"code": "RATE_LIMIT", "message": "Too many requests"}, "requestId": "req-007-0112", "retryAfter": 4720}
+{"success": true, "data": {"userId": 1131, "name": "Alice-0113"}, "requestId": "req-001-0113"}
+{"success": true, "data": {"userId": 1142, "name": "Bob-0114"}, "requestId": "req-002-0114", "cached": true}
+{"success": true, "data": {"orderId": 1250, "total": 64.375}, "requestId": "req-003-0115"}
+{"success": false, "error": {"code": "NOT_FOUND", "message": "User not found"}, "requestId": "req-004-0116"}
+{"success": false, "error": {"code": "UNAUTHORIZED", "message": "Invalid token"}, "requestId": "req-005-0117", "retryAfter": 1230}
+{"success": false, "error": {"code": "VALIDATION", "message": "Invalid input", "fields": ["email", "phone"]}, "requestId": "req-006-0118"}
+{"success": false, "error": {"code": "RATE_LIMIT", "message": "Too many requests"}, "requestId": "req-007-0119", "retryAfter": 4790}
+{"success": true, "data": {"userId": 1201, "name": "Alice-0120"}, "requestId": "req-001-0120"}
+{"success": true, "data": {"userId": 1212, "name": "Bob-0121"}, "requestId": "req-002-0121", "cached": true}
+{"success": true, "data": {"orderId": 1320, "total": 65.25}, "requestId": "req-003-0122"}
+{"success": false, "error": {"code": "NOT_FOUND", "message": "User not found"}, "requestId": "req-004-0123"}
+{"success": false, "error": {"code": "UNAUTHORIZED", "message": "Invalid token"}, "requestId": "req-005-0124", "retryAfter": 1300}
+{"success": false, "error": {"code": "VALIDATION", "message": "Invalid input", "fields": ["email", "phone"]}, "requestId": "req-006-0125"}
+{"success": false, "error": {"code": "RATE_LIMIT", "message": "Too many requests"}, "requestId": "req-007-0126", "retryAfter": 4860}
+{"success": true, "data": {"userId": 1271, "name": "Alice-0127"}, "requestId": "req-001-0127"}
+{"success": true, "data": {"userId": 1282, "name": "Bob-0128"}, "requestId": "req-002-0128", "cached": true}
+{"success": true, "data": {"orderId": 1390, "total": 66.125}, "requestId": "req-003-0129"}
+{"success": false, "error": {"code": "NOT_FOUND", "message": "User not found"}, "requestId": "req-004-0130"}
+{"success": false, "error": {"code": "UNAUTHORIZED", "message": "Invalid token"}, "requestId": "req-005-0131", "retryAfter": 1370}
+{"success": false, "error": {"code": "VALIDATION", "message": "Invalid input", "fields": ["email", "phone"]}, "requestId": "req-006-0132"}
+{"success": false, "error": {"code": "RATE_LIMIT", "message": "Too many requests"}, "requestId": "req-007-0133", "retryAfter": 4930}
+{"success": true, "data": {"userId": 1341, "name": "Alice-0134"}, "requestId": "req-001-0134"}
+{"success": true, "data": {"userId": 1352, "name": "Bob-0135"}, "requestId": "req-002-0135", "cached": true}
+{"success": true, "data": {"orderId": 1460, "total": 67.0}, "requestId": "req-003-0136"}
+{"success": false, "error": {"code": "NOT_FOUND", "message": "User not found"}, "requestId": "req-004-0137"}
+{"success": false, "error": {"code": "UNAUTHORIZED", "message": "Invalid token"}, "requestId": "req-005-0138", "retryAfter": 1440}
+{"success": false, "error": {"code": "VALIDATION", "message": "Invalid input", "fields": ["email", "phone"]}, "requestId": "req-006-0139"}
+{"success": false, "error": {"code": "RATE_LIMIT", "message": "Too many requests"}, "requestId": "req-007-0140", "retryAfter": 5000}
+{"success": true, "data": {"userId": 1411, "name": "Alice-0141"}, "requestId": "req-001-0141"}
+{"success": true, "data": {"userId": 1422, "name": "Bob-0142"}, "requestId": "req-002-0142", "cached": true}
+{"success": true, "data": {"orderId": 1530, "total": 67.875}, "requestId": "req-003-0143"}
+{"success": false, "error": {"code": "NOT_FOUND", "message": "User not found"}, "requestId": "req-004-0144"}
+{"success": false, "error": {"code": "UNAUTHORIZED", "message": "Invalid token"}, "requestId": "req-005-0145", "retryAfter": 1510}
+{"success": false, "error": {"code": "VALIDATION", "message": "Invalid input", "fields": ["email", "phone"]}, "requestId": "req-006-0146"}
+{"success": false, "error": {"code": "RATE_LIMIT", "message": "Too many requests"}, "requestId": "req-007-0147", "retryAfter": 5070}
+{"success": true, "data": {"userId": 1481, "name": "Alice-0148"}, "requestId": "req-001-0148"}
+{"success": true, "data": {"userId": 1492, "name": "Bob-0149"}, "requestId": "req-002-0149", "cached": true}
+{"success": true, "data": {"orderId": 1600, "total": 68.75}, "requestId": "req-003-0150"}
+{"success": false, "error": {"code": "NOT_FOUND", "message": "User not found"}, "requestId": "req-004-0151"}
+{"success": false, "error": {"code": "UNAUTHORIZED", "message": "Invalid token"}, "requestId": "req-005-0152", "retryAfter": 1580}
+{"success": false, "error": {"code": "VALIDATION", "message": "Invalid input", "fields": ["email", "phone"]}, "requestId": "req-006-0153"}
+{"success": false, "error": {"code": "RATE_LIMIT", "message": "Too many requests"}, "requestId": "req-007-0154", "retryAfter": 5140}
+{"success": true, "data": {"userId": 1551, "name": "Alice-0155"}, "requestId": "req-001-0155"}
+{"success": true, "data": {"userId": 1562, "name": "Bob-0156"}, "requestId": "req-002-0156", "cached": true}
+{"success": true, "data": {"orderId": 1670, "total": 69.625}, "requestId": "req-003-0157"}
+{"success": false, "error": {"code": "NOT_FOUND", "message": "User not found"}, "requestId": "req-004-0158"}
+{"success": false, "error": {"code": "UNAUTHORIZED", "message": "Invalid token"}, "requestId": "req-005-0159", "retryAfter": 1650}
+{"success": false, "error": {"code": "VALIDATION", "message": "Invalid input", "fields": ["email", "phone"]}, "requestId": "req-006-0160"}
+{"success": false, "error": {"code": "RATE_LIMIT", "message": "Too many requests"}, "requestId": "req-007-0161", "retryAfter": 5210}
+{"success": true, "data": {"userId": 1621, "name": "Alice-0162"}, "requestId": "req-001-0162"}
+{"success": true, "data": {"userId": 1632, "name": "Bob-0163"}, "requestId": "req-002-0163", "cached": true}
+{"success": true, "data": {"orderId": 1740, "total": 70.5}, "requestId": "req-003-0164"}
+{"success": false, "error": {"code": "NOT_FOUND", "message": "User not found"}, "requestId": "req-004-0165"}
+{"success": false, "error": {"code": "UNAUTHORIZED", "message": "Invalid token"}, "requestId": "req-005-0166", "retryAfter": 1720}
+{"success": false, "error": {"code": "VALIDATION", "message": "Invalid input", "fields": ["email", "phone"]}, "requestId": "req-006-0167"}
+{"success": false, "error": {"code": "RATE_LIMIT", "message": "Too many requests"}, "requestId": "req-007-0168", "retryAfter": 5280}
+{"success": true, "data": {"userId": 1691, "name": "Alice-0169"}, "requestId": "req-001-0169"}
+{"success": true, "data": {"userId": 1702, "name": "Bob-0170"}, "requestId": "req-002-0170", "cached": true}
+{"success": true, "data": {"orderId": 1810, "total": 71.375}, "requestId": "req-003-0171"}
+{"success": false, "error": {"code": "NOT_FOUND", "message": "User not found"}, "requestId": "req-004-0172"}
+{"success": false, "error": {"code": "UNAUTHORIZED", "message": "Invalid token"}, "requestId": "req-005-0173", "retryAfter": 1790}
+{"success": false, "error": {"code": "VALIDATION", "message": "Invalid input", "fields": ["email", "phone"]}, "requestId": "req-006-0174"}
+{"success": false, "error": {"code": "RATE_LIMIT", "message": "Too many requests"}, "requestId": "req-007-0175", "retryAfter": 5350}
+{"success": true, "data": {"userId": 1761, "name": "Alice-0176"}, "requestId": "req-001-0176"}
+{"success": true, "data": {"userId": 1772, "name": "Bob-0177"}, "requestId": "req-002-0177", "cached": true}
+{"success": true, "data": {"orderId": 1880, "total": 72.25}, "requestId": "req-003-0178"}
+{"success": false, "error": {"code": "NOT_FOUND", "message": "User not found"}, "requestId": "req-004-0179"}
+{"success": false, "error": {"code": "UNAUTHORIZED", "message": "Invalid token"}, "requestId": "req-005-0180", "retryAfter": 1860}
+{"success": false, "error": {"code": "VALIDATION", "message": "Invalid input", "fields": ["email", "phone"]}, "requestId": "req-006-0181"}
+{"success": false, "error": {"code": "RATE_LIMIT", "message": "Too many requests"}, "requestId": "req-007-0182", "retryAfter": 5420}
+{"success": true, "data": {"userId": 1831, "name": "Alice-0183"}, "requestId": "req-001-0183"}
+{"success": true, "data": {"userId": 1842, "name": "Bob-0184"}, "requestId": "req-002-0184", "cached": true}
+{"success": true, "data": {"orderId": 1950, "total": 73.125}, "requestId": "req-003-0185"}
+{"success": false, "error": {"code": "NOT_FOUND", "message": "User not found"}, "requestId": "req-004-0186"}
+{"success": false, "error": {"code": "UNAUTHORIZED", "message": "Invalid token"}, "requestId": "req-005-0187", "retryAfter": 1930}
+{"success": false, "error": {"code": "VALIDATION", "message": "Invalid input", "fields": ["email", "phone"]}, "requestId": "req-006-0188"}
+{"success": false, "error": {"code": "RATE_LIMIT", "message": "Too many requests"}, "requestId": "req-007-0189", "retryAfter": 5490}
+{"success": true, "data": {"userId": 1901, "name": "Alice-0190"}, "requestId": "req-001-0190"}
+{"success": true, "data": {"userId": 1912, "name": "Bob-0191"}, "requestId": "req-002-0191", "cached": true}
+{"success": true, "data": {"orderId": 2020, "total": 74.0}, "requestId": "req-003-0192"}
+{"success": false, "error": {"code": "NOT_FOUND", "message": "User not found"}, "requestId": "req-004-0193"}
+{"success": false, "error": {"code": "UNAUTHORIZED", "message": "Invalid token"}, "requestId": "req-005-0194", "retryAfter": 2000}
+{"success": false, "error": {"code": "VALIDATION", "message": "Invalid input", "fields": ["email", "phone"]}, "requestId": "req-006-0195"}
+{"success": false, "error": {"code": "RATE_LIMIT", "message": "Too many requests"}, "requestId": "req-007-0196", "retryAfter": 5560}
+{"success": true, "data": {"userId": 1971, "name": "Alice-0197"}, "requestId": "req-001-0197"}
+{"success": true, "data": {"userId": 1982, "name": "Bob-0198"}, "requestId": "req-002-0198", "cached": true}
+{"success": true, "data": {"orderId": 2090, "total": 74.875}, "requestId": "req-003-0199"}
+{"success": false, "error": {"code": "NOT_FOUND", "message": "User not found"}, "requestId": "req-004-0200"}

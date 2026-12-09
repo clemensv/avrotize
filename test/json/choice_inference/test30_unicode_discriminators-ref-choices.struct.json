@@ -1,0 +1,121 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "choice",
+  "$extends": "#/definitions/DocumentBase",
+  "selector": "___6",
+  "choices": {
+    "\u516c\u53f8": {
+      "type": {
+        "$ref": "#/definitions/__"
+      }
+    },
+    "\u5730\u5740": {
+      "type": {
+        "$ref": "#/definitions/___1"
+      }
+    },
+    "\u7528\u6237": {
+      "type": {
+        "$ref": "#/definitions/___2"
+      }
+    }
+  },
+  "definitions": {
+    "DocumentBase": {
+      "abstract": true,
+      "type": "object",
+      "name": "DocumentBase",
+      "properties": {
+        "___6": {
+          "type": "string",
+          "altnames": {
+            "json": "\u7c7b\u578b"
+          }
+        }
+      }
+    },
+    "__": {
+      "type": "object",
+      "name": "__",
+      "properties": {
+        "__": {
+          "type": "boolean",
+          "altnames": {
+            "json": "\u4e0a\u5e02"
+          }
+        },
+        "___2": {
+          "type": "string",
+          "altnames": {
+            "json": "\u540d\u79f0"
+          }
+        },
+        "___": {
+          "type": "integer",
+          "altnames": {
+            "json": "\u5458\u5de5\u6570"
+          }
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "___2",
+        "___"
+      ]
+    },
+    "___1": {
+      "type": "object",
+      "name": "___1",
+      "properties": {
+        "___3": {
+          "type": "string",
+          "altnames": {
+            "json": "\u57ce\u5e02"
+          }
+        },
+        "___7": {
+          "type": "string",
+          "altnames": {
+            "json": "\u8857\u9053"
+          }
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "___3",
+        "___7"
+      ]
+    },
+    "___2": {
+      "type": "object",
+      "name": "___2",
+      "properties": {
+        "___1": {
+          "type": "string",
+          "altnames": {
+            "json": "\u540d\u5b57"
+          }
+        },
+        "___4": {
+          "type": "integer",
+          "altnames": {
+            "json": "\u5e74\u9f84"
+          }
+        },
+        "___5": {
+          "type": "string",
+          "altnames": {
+            "json": "\u7535\u8bdd"
+          }
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "___1",
+        "___4"
+      ]
+    }
+  }
+}

@@ -4,3 +4,197 @@
 {"active": false, "name": "Widget X", "discontinuedDate": "2023-06-01", "replacedBy": "Widget A"}
 {"active": false, "name": "Widget Y", "discontinuedDate": "2022-12-15", "replacedBy": "Widget B", "reason": "low sales"}
 {"active": false, "name": "Widget Z", "discontinuedDate": "2023-01-01"}
+{"active": true, "name": "Widget A-0007", "price": 10.875, "stock": 170, "lastSold": "2024-01-15"}
+{"active": true, "name": "Widget B-0008", "price": 16.0, "stock": 130}
+{"active": true, "name": "Widget C-0009", "price": 21.125, "stock": 290, "lastSold": "2024-01-10"}
+{"active": false, "name": "Widget X-0010", "discontinuedDate": "2023-06-01", "replacedBy": "Widget A-0010"}
+{"active": false, "name": "Widget Y-0011", "discontinuedDate": "2022-12-15", "replacedBy": "Widget B-0011", "reason": "low sales"}
+{"active": false, "name": "Widget Z-0012", "discontinuedDate": "2023-01-01"}
+{"active": true, "name": "Widget A-0013", "price": 11.625, "stock": 230, "lastSold": "2024-01-15"}
+{"active": true, "name": "Widget B-0014", "price": 16.75, "stock": 190}
+{"active": true, "name": "Widget C-0015", "price": 21.875, "stock": 350, "lastSold": "2024-01-10"}
+{"active": false, "name": "Widget X-0016", "discontinuedDate": "2023-06-01", "replacedBy": "Widget A-0016"}
+{"active": false, "name": "Widget Y-0017", "discontinuedDate": "2022-12-15", "replacedBy": "Widget B-0017", "reason": "low sales"}
+{"active": false, "name": "Widget Z-0018", "discontinuedDate": "2023-01-01"}
+{"active": true, "name": "Widget A-0019", "price": 12.375, "stock": 290, "lastSold": "2024-01-15"}
+{"active": true, "name": "Widget B-0020", "price": 17.5, "stock": 250}
+{"active": true, "name": "Widget C-0021", "price": 22.625, "stock": 410, "lastSold": "2024-01-10"}
+{"active": false, "name": "Widget X-0022", "discontinuedDate": "2023-06-01", "replacedBy": "Widget A-0022"}
+{"active": false, "name": "Widget Y-0023", "discontinuedDate": "2022-12-15", "replacedBy": "Widget B-0023", "reason": "low sales"}
+{"active": false, "name": "Widget Z-0024", "discontinuedDate": "2023-01-01"}
+{"active": true, "name": "Widget A-0025", "price": 13.125, "stock": 350, "lastSold": "2024-01-15"}
+{"active": true, "name": "Widget B-0026", "price": 18.25, "stock": 310}
+{"active": true, "name": "Widget C-0027", "price": 23.375, "stock": 470, "lastSold": "2024-01-10"}
+{"active": false, "name": "Widget X-0028", "discontinuedDate": "2023-06-01", "replacedBy": "Widget A-0028"}
+{"active": false, "name": "Widget Y-0029", "discontinuedDate": "2022-12-15", "replacedBy": "Widget B-0029", "reason": "low sales"}
+{"active": false, "name": "Widget Z-0030", "discontinuedDate": "2023-01-01"}
+{"active": true, "name": "Widget A-0031", "price": 13.875, "stock": 410, "lastSold": "2024-01-15"}
+{"active": true, "name": "Widget B-0032", "price": 19.0, "stock": 370}
+{"active": true, "name": "Widget C-0033", "price": 24.125, "stock": 530, "lastSold": "2024-01-10"}
+{"active": false, "name": "Widget X-0034", "discontinuedDate": "2023-06-01", "replacedBy": "Widget A-0034"}
+{"active": false, "name": "Widget Y-0035", "discontinuedDate": "2022-12-15", "replacedBy": "Widget B-0035", "reason": "low sales"}
+{"active": false, "name": "Widget Z-0036", "discontinuedDate": "2023-01-01"}
+{"active": true, "name": "Widget A-0037", "price": 14.625, "stock": 470, "lastSold": "2024-01-15"}
+{"active": true, "name": "Widget B-0038", "price": 19.75, "stock": 430}
+{"active": true, "name": "Widget C-0039", "price": 24.875, "stock": 590, "lastSold": "2024-01-10"}
+{"active": false, "name": "Widget X-0040", "discontinuedDate": "2023-06-01", "replacedBy": "Widget A-0040"}
+{"active": false, "name": "Widget Y-0041", "discontinuedDate": "2022-12-15", "replacedBy": "Widget B-0041", "reason": "low sales"}
+{"active": false, "name": "Widget Z-0042", "discontinuedDate": "2023-01-01"}
+{"active": true, "name": "Widget A-0043", "price": 15.375, "stock": 530, "lastSold": "2024-01-15"}
+{"active": true, "name": "Widget B-0044", "price": 20.5, "stock": 490}
+{"active": true, "name": "Widget C-0045", "price": 25.625, "stock": 650, "lastSold": "2024-01-10"}
+{"active": false, "name": "Widget X-0046", "discontinuedDate": "2023-06-01", "replacedBy": "Widget A-0046"}
+{"active": false, "name": "Widget Y-0047", "discontinuedDate": "2022-12-15", "replacedBy": "Widget B-0047", "reason": "low sales"}
+{"active": false, "name": "Widget Z-0048", "discontinuedDate": "2023-01-01"}
+{"active": true, "name": "Widget A-0049", "price": 16.125, "stock": 590, "lastSold": "2024-01-15"}
+{"active": true, "name": "Widget B-0050", "price": 21.25, "stock": 550}
+{"active": true, "name": "Widget C-0051", "price": 26.375, "stock": 710, "lastSold": "2024-01-10"}
+{"active": false, "name": "Widget X-0052", "discontinuedDate": "2023-06-01", "replacedBy": "Widget A-0052"}
+{"active": false, "name": "Widget Y-0053", "discontinuedDate": "2022-12-15", "replacedBy": "Widget B-0053", "reason": "low sales"}
+{"active": false, "name": "Widget Z-0054", "discontinuedDate": "2023-01-01"}
+{"active": true, "name": "Widget A-0055", "price": 16.875, "stock": 650, "lastSold": "2024-01-15"}
+{"active": true, "name": "Widget B-0056", "price": 22.0, "stock": 610}
+{"active": true, "name": "Widget C-0057", "price": 27.125, "stock": 770, "lastSold": "2024-01-10"}
+{"active": false, "name": "Widget X-0058", "discontinuedDate": "2023-06-01", "replacedBy": "Widget A-0058"}
+{"active": false, "name": "Widget Y-0059", "discontinuedDate": "2022-12-15", "replacedBy": "Widget B-0059", "reason": "low sales"}
+{"active": false, "name": "Widget Z-0060", "discontinuedDate": "2023-01-01"}
+{"active": true, "name": "Widget A-0061", "price": 17.625, "stock": 710, "lastSold": "2024-01-15"}
+{"active": true, "name": "Widget B-0062", "price": 22.75, "stock": 670}
+{"active": true, "name": "Widget C-0063", "price": 27.875, "stock": 830, "lastSold": "2024-01-10"}
+{"active": false, "name": "Widget X-0064", "discontinuedDate": "2023-06-01", "replacedBy": "Widget A-0064"}
+{"active": false, "name": "Widget Y-0065", "discontinuedDate": "2022-12-15", "replacedBy": "Widget B-0065", "reason": "low sales"}
+{"active": false, "name": "Widget Z-0066", "discontinuedDate": "2023-01-01"}
+{"active": true, "name": "Widget A-0067", "price": 18.375, "stock": 770, "lastSold": "2024-01-15"}
+{"active": true, "name": "Widget B-0068", "price": 23.5, "stock": 730}
+{"active": true, "name": "Widget C-0069", "price": 28.625, "stock": 890, "lastSold": "2024-01-10"}
+{"active": false, "name": "Widget X-0070", "discontinuedDate": "2023-06-01", "replacedBy": "Widget A-0070"}
+{"active": false, "name": "Widget Y-0071", "discontinuedDate": "2022-12-15", "replacedBy": "Widget B-0071", "reason": "low sales"}
+{"active": false, "name": "Widget Z-0072", "discontinuedDate": "2023-01-01"}
+{"active": true, "name": "Widget A-0073", "price": 19.125, "stock": 830, "lastSold": "2024-01-15"}
+{"active": true, "name": "Widget B-0074", "price": 24.25, "stock": 790}
+{"active": true, "name": "Widget C-0075", "price": 29.375, "stock": 950, "lastSold": "2024-01-10"}
+{"active": false, "name": "Widget X-0076", "discontinuedDate": "2023-06-01", "replacedBy": "Widget A-0076"}
+{"active": false, "name": "Widget Y-0077", "discontinuedDate": "2022-12-15", "replacedBy": "Widget B-0077", "reason": "low sales"}
+{"active": false, "name": "Widget Z-0078", "discontinuedDate": "2023-01-01"}
+{"active": true, "name": "Widget A-0079", "price": 19.875, "stock": 890, "lastSold": "2024-01-15"}
+{"active": true, "name": "Widget B-0080", "price": 25.0, "stock": 850}
+{"active": true, "name": "Widget C-0081", "price": 30.125, "stock": 1010, "lastSold": "2024-01-10"}
+{"active": false, "name": "Widget X-0082", "discontinuedDate": "2023-06-01", "replacedBy": "Widget A-0082"}
+{"active": false, "name": "Widget Y-0083", "discontinuedDate": "2022-12-15", "replacedBy": "Widget B-0083", "reason": "low sales"}
+{"active": false, "name": "Widget Z-0084", "discontinuedDate": "2023-01-01"}
+{"active": true, "name": "Widget A-0085", "price": 20.625, "stock": 950, "lastSold": "2024-01-15"}
+{"active": true, "name": "Widget B-0086", "price": 25.75, "stock": 910}
+{"active": true, "name": "Widget C-0087", "price": 30.875, "stock": 1070, "lastSold": "2024-01-10"}
+{"active": false, "name": "Widget X-0088", "discontinuedDate": "2023-06-01", "replacedBy": "Widget A-0088"}
+{"active": false, "name": "Widget Y-0089", "discontinuedDate": "2022-12-15", "replacedBy": "Widget B-0089", "reason": "low sales"}
+{"active": false, "name": "Widget Z-0090", "discontinuedDate": "2023-01-01"}
+{"active": true, "name": "Widget A-0091", "price": 21.375, "stock": 1010, "lastSold": "2024-01-15"}
+{"active": true, "name": "Widget B-0092", "price": 26.5, "stock": 970}
+{"active": true, "name": "Widget C-0093", "price": 31.625, "stock": 1130, "lastSold": "2024-01-10"}
+{"active": false, "name": "Widget X-0094", "discontinuedDate": "2023-06-01", "replacedBy": "Widget A-0094"}
+{"active": false, "name": "Widget Y-0095", "discontinuedDate": "2022-12-15", "replacedBy": "Widget B-0095", "reason": "low sales"}
+{"active": false, "name": "Widget Z-0096", "discontinuedDate": "2023-01-01"}
+{"active": true, "name": "Widget A-0097", "price": 22.125, "stock": 1070, "lastSold": "2024-01-15"}
+{"active": true, "name": "Widget B-0098", "price": 27.25, "stock": 1030}
+{"active": true, "name": "Widget C-0099", "price": 32.375, "stock": 1190, "lastSold": "2024-01-10"}
+{"active": false, "name": "Widget X-0100", "discontinuedDate": "2023-06-01", "replacedBy": "Widget A-0100"}
+{"active": false, "name": "Widget Y-0101", "discontinuedDate": "2022-12-15", "replacedBy": "Widget B-0101", "reason": "low sales"}
+{"active": false, "name": "Widget Z-0102", "discontinuedDate": "2023-01-01"}
+{"active": true, "name": "Widget A-0103", "price": 22.875, "stock": 1130, "lastSold": "2024-01-15"}
+{"active": true, "name": "Widget B-0104", "price": 28.0, "stock": 1090}
+{"active": true, "name": "Widget C-0105", "price": 33.125, "stock": 1250, "lastSold": "2024-01-10"}
+{"active": false, "name": "Widget X-0106", "discontinuedDate": "2023-06-01", "replacedBy": "Widget A-0106"}
+{"active": false, "name": "Widget Y-0107", "discontinuedDate": "2022-12-15", "replacedBy": "Widget B-0107", "reason": "low sales"}
+{"active": false, "name": "Widget Z-0108", "discontinuedDate": "2023-01-01"}
+{"active": true, "name": "Widget A-0109", "price": 23.625, "stock": 1190, "lastSold": "2024-01-15"}
+{"active": true, "name": "Widget B-0110", "price": 28.75, "stock": 1150}
+{"active": true, "name": "Widget C-0111", "price": 33.875, "stock": 1310, "lastSold": "2024-01-10"}
+{"active": false, "name": "Widget X-0112", "discontinuedDate": "2023-06-01", "replacedBy": "Widget A-0112"}
+{"active": false, "name": "Widget Y-0113", "discontinuedDate": "2022-12-15", "replacedBy": "Widget B-0113", "reason": "low sales"}
+{"active": false, "name": "Widget Z-0114", "discontinuedDate": "2023-01-01"}
+{"active": true, "name": "Widget A-0115", "price": 24.375, "stock": 1250, "lastSold": "2024-01-15"}
+{"active": true, "name": "Widget B-0116", "price": 29.5, "stock": 1210}
+{"active": true, "name": "Widget C-0117", "price": 34.625, "stock": 1370, "lastSold": "2024-01-10"}
+{"active": false, "name": "Widget X-0118", "discontinuedDate": "2023-06-01", "replacedBy": "Widget A-0118"}
+{"active": false, "name": "Widget Y-0119", "discontinuedDate": "2022-12-15", "replacedBy": "Widget B-0119", "reason": "low sales"}
+{"active": false, "name": "Widget Z-0120", "discontinuedDate": "2023-01-01"}
+{"active": true, "name": "Widget A-0121", "price": 25.125, "stock": 1310, "lastSold": "2024-01-15"}
+{"active": true, "name": "Widget B-0122", "price": 30.25, "stock": 1270}
+{"active": true, "name": "Widget C-0123", "price": 35.375, "stock": 1430, "lastSold": "2024-01-10"}
+{"active": false, "name": "Widget X-0124", "discontinuedDate": "2023-06-01", "replacedBy": "Widget A-0124"}
+{"active": false, "name": "Widget Y-0125", "discontinuedDate": "2022-12-15", "replacedBy": "Widget B-0125", "reason": "low sales"}
+{"active": false, "name": "Widget Z-0126", "discontinuedDate": "2023-01-01"}
+{"active": true, "name": "Widget A-0127", "price": 25.875, "stock": 1370, "lastSold": "2024-01-15"}
+{"active": true, "name": "Widget B-0128", "price": 31.0, "stock": 1330}
+{"active": true, "name": "Widget C-0129", "price": 36.125, "stock": 1490, "lastSold": "2024-01-10"}
+{"active": false, "name": "Widget X-0130", "discontinuedDate": "2023-06-01", "replacedBy": "Widget A-0130"}
+{"active": false, "name": "Widget Y-0131", "discontinuedDate": "2022-12-15", "replacedBy": "Widget B-0131", "reason": "low sales"}
+{"active": false, "name": "Widget Z-0132", "discontinuedDate": "2023-01-01"}
+{"active": true, "name": "Widget A-0133", "price": 26.625, "stock": 1430, "lastSold": "2024-01-15"}
+{"active": true, "name": "Widget B-0134", "price": 31.75, "stock": 1390}
+{"active": true, "name": "Widget C-0135", "price": 36.875, "stock": 1550, "lastSold": "2024-01-10"}
+{"active": false, "name": "Widget X-0136", "discontinuedDate": "2023-06-01", "replacedBy": "Widget A-0136"}
+{"active": false, "name": "Widget Y-0137", "discontinuedDate": "2022-12-15", "replacedBy": "Widget B-0137", "reason": "low sales"}
+{"active": false, "name": "Widget Z-0138", "discontinuedDate": "2023-01-01"}
+{"active": true, "name": "Widget A-0139", "price": 27.375, "stock": 1490, "lastSold": "2024-01-15"}
+{"active": true, "name": "Widget B-0140", "price": 32.5, "stock": 1450}
+{"active": true, "name": "Widget C-0141", "price": 37.625, "stock": 1610, "lastSold": "2024-01-10"}
+{"active": false, "name": "Widget X-0142", "discontinuedDate": "2023-06-01", "replacedBy": "Widget A-0142"}
+{"active": false, "name": "Widget Y-0143", "discontinuedDate": "2022-12-15", "replacedBy": "Widget B-0143", "reason": "low sales"}
+{"active": false, "name": "Widget Z-0144", "discontinuedDate": "2023-01-01"}
+{"active": true, "name": "Widget A-0145", "price": 28.125, "stock": 1550, "lastSold": "2024-01-15"}
+{"active": true, "name": "Widget B-0146", "price": 33.25, "stock": 1510}
+{"active": true, "name": "Widget C-0147", "price": 38.375, "stock": 1670, "lastSold": "2024-01-10"}
+{"active": false, "name": "Widget X-0148", "discontinuedDate": "2023-06-01", "replacedBy": "Widget A-0148"}
+{"active": false, "name": "Widget Y-0149", "discontinuedDate": "2022-12-15", "replacedBy": "Widget B-0149", "reason": "low sales"}
+{"active": false, "name": "Widget Z-0150", "discontinuedDate": "2023-01-01"}
+{"active": true, "name": "Widget A-0151", "price": 28.875, "stock": 1610, "lastSold": "2024-01-15"}
+{"active": true, "name": "Widget B-0152", "price": 34.0, "stock": 1570}
+{"active": true, "name": "Widget C-0153", "price": 39.125, "stock": 1730, "lastSold": "2024-01-10"}
+{"active": false, "name": "Widget X-0154", "discontinuedDate": "2023-06-01", "replacedBy": "Widget A-0154"}
+{"active": false, "name": "Widget Y-0155", "discontinuedDate": "2022-12-15", "replacedBy": "Widget B-0155", "reason": "low sales"}
+{"active": false, "name": "Widget Z-0156", "discontinuedDate": "2023-01-01"}
+{"active": true, "name": "Widget A-0157", "price": 29.625, "stock": 1670, "lastSold": "2024-01-15"}
+{"active": true, "name": "Widget B-0158", "price": 34.75, "stock": 1630}
+{"active": true, "name": "Widget C-0159", "price": 39.875, "stock": 1790, "lastSold": "2024-01-10"}
+{"active": false, "name": "Widget X-0160", "discontinuedDate": "2023-06-01", "replacedBy": "Widget A-0160"}
+{"active": false, "name": "Widget Y-0161", "discontinuedDate": "2022-12-15", "replacedBy": "Widget B-0161", "reason": "low sales"}
+{"active": false, "name": "Widget Z-0162", "discontinuedDate": "2023-01-01"}
+{"active": true, "name": "Widget A-0163", "price": 30.375, "stock": 1730, "lastSold": "2024-01-15"}
+{"active": true, "name": "Widget B-0164", "price": 35.5, "stock": 1690}
+{"active": true, "name": "Widget C-0165", "price": 40.625, "stock": 1850, "lastSold": "2024-01-10"}
+{"active": false, "name": "Widget X-0166", "discontinuedDate": "2023-06-01", "replacedBy": "Widget A-0166"}
+{"active": false, "name": "Widget Y-0167", "discontinuedDate": "2022-12-15", "replacedBy": "Widget B-0167", "reason": "low sales"}
+{"active": false, "name": "Widget Z-0168", "discontinuedDate": "2023-01-01"}
+{"active": true, "name": "Widget A-0169", "price": 31.125, "stock": 1790, "lastSold": "2024-01-15"}
+{"active": true, "name": "Widget B-0170", "price": 36.25, "stock": 1750}
+{"active": true, "name": "Widget C-0171", "price": 41.375, "stock": 1910, "lastSold": "2024-01-10"}
+{"active": false, "name": "Widget X-0172", "discontinuedDate": "2023-06-01", "replacedBy": "Widget A-0172"}
+{"active": false, "name": "Widget Y-0173", "discontinuedDate": "2022-12-15", "replacedBy": "Widget B-0173", "reason": "low sales"}
+{"active": false, "name": "Widget Z-0174", "discontinuedDate": "2023-01-01"}
+{"active": true, "name": "Widget A-0175", "price": 31.875, "stock": 1850, "lastSold": "2024-01-15"}
+{"active": true, "name": "Widget B-0176", "price": 37.0, "stock": 1810}
+{"active": true, "name": "Widget C-0177", "price": 42.125, "stock": 1970, "lastSold": "2024-01-10"}
+{"active": false, "name": "Widget X-0178", "discontinuedDate": "2023-06-01", "replacedBy": "Widget A-0178"}
+{"active": false, "name": "Widget Y-0179", "discontinuedDate": "2022-12-15", "replacedBy": "Widget B-0179", "reason": "low sales"}
+{"active": false, "name": "Widget Z-0180", "discontinuedDate": "2023-01-01"}
+{"active": true, "name": "Widget A-0181", "price": 32.625, "stock": 1910, "lastSold": "2024-01-15"}
+{"active": true, "name": "Widget B-0182", "price": 37.75, "stock": 1870}
+{"active": true, "name": "Widget C-0183", "price": 42.875, "stock": 2030, "lastSold": "2024-01-10"}
+{"active": false, "name": "Widget X-0184", "discontinuedDate": "2023-06-01", "replacedBy": "Widget A-0184"}
+{"active": false, "name": "Widget Y-0185", "discontinuedDate": "2022-12-15", "replacedBy": "Widget B-0185", "reason": "low sales"}
+{"active": false, "name": "Widget Z-0186", "discontinuedDate": "2023-01-01"}
+{"active": true, "name": "Widget A-0187", "price": 33.375, "stock": 1970, "lastSold": "2024-01-15"}
+{"active": true, "name": "Widget B-0188", "price": 38.5, "stock": 1930}
+{"active": true, "name": "Widget C-0189", "price": 43.625, "stock": 2090, "lastSold": "2024-01-10"}
+{"active": false, "name": "Widget X-0190", "discontinuedDate": "2023-06-01", "replacedBy": "Widget A-0190"}
+{"active": false, "name": "Widget Y-0191", "discontinuedDate": "2022-12-15", "replacedBy": "Widget B-0191", "reason": "low sales"}
+{"active": false, "name": "Widget Z-0192", "discontinuedDate": "2023-01-01"}
+{"active": true, "name": "Widget A-0193", "price": 34.125, "stock": 2030, "lastSold": "2024-01-15"}
+{"active": true, "name": "Widget B-0194", "price": 39.25, "stock": 1990}
+{"active": true, "name": "Widget C-0195", "price": 44.375, "stock": 2150, "lastSold": "2024-01-10"}
+{"active": false, "name": "Widget X-0196", "discontinuedDate": "2023-06-01", "replacedBy": "Widget A-0196"}
+{"active": false, "name": "Widget Y-0197", "discontinuedDate": "2022-12-15", "replacedBy": "Widget B-0197", "reason": "low sales"}
+{"active": false, "name": "Widget Z-0198", "discontinuedDate": "2023-01-01"}
+{"active": true, "name": "Widget A-0199", "price": 34.875, "stock": 2090, "lastSold": "2024-01-15"}
+{"active": true, "name": "Widget B-0200", "price": 40.0, "stock": 2050}

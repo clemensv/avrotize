@@ -1,0 +1,161 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "choice",
+  "$extends": "#/definitions/DocumentBase",
+  "selector": "kind",
+  "choices": {
+    "error": {
+      "type": {
+        "$ref": "#/definitions/error"
+      }
+    },
+    "request": {
+      "type": {
+        "$ref": "#/definitions/request"
+      }
+    },
+    "response": {
+      "type": {
+        "$ref": "#/definitions/response"
+      }
+    }
+  },
+  "definitions": {
+    "DocumentBase": {
+      "abstract": true,
+      "type": "object",
+      "name": "DocumentBase",
+      "properties": {
+        "kind": {
+          "type": "string"
+        }
+      }
+    },
+    "error": {
+      "type": "object",
+      "name": "error",
+      "properties": {
+        "code": {
+          "type": "string"
+        },
+        "details": {
+          "type": "object",
+          "name": "error_details",
+          "properties": {
+            "realm": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "realm"
+          ]
+        },
+        "message": {
+          "type": "string"
+        },
+        "retryable": {
+          "type": "boolean"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "code",
+        "message",
+        "retryable"
+      ]
+    },
+    "request": {
+      "type": "object",
+      "name": "request",
+      "properties": {
+        "body": {
+          "type": "object",
+          "name": "request_body",
+          "properties": {
+            "name": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "name"
+          ]
+        },
+        "headers": {
+          "type": "object",
+          "name": "request_headers",
+          "properties": {
+            "accept": {
+              "type": "string"
+            },
+            "content_type": {
+              "type": "string",
+              "altnames": {
+                "json": "content-type"
+              }
+            }
+          }
+        },
+        "method": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "method",
+        "url"
+      ]
+    },
+    "response": {
+      "type": "object",
+      "name": "response",
+      "properties": {
+        "body": {
+          "type": "object",
+          "name": "response_body",
+          "properties": {
+            "id": {
+              "type": "integer"
+            },
+            "name": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "id",
+            "name"
+          ]
+        },
+        "error": {
+          "type": "string"
+        },
+        "headers": {
+          "type": "object",
+          "name": "response_headers",
+          "properties": {
+            "content_type": {
+              "type": "string",
+              "altnames": {
+                "json": "content-type"
+              }
+            }
+          },
+          "required": [
+            "content_type"
+          ]
+        },
+        "status": {
+          "type": "integer"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "status"
+      ]
+    }
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "choice",
+  "$extends": "#/definitions/DocumentBase",
+  "selector": "format",
+  "choices": {
+    "csv": {
+      "type": {
+        "$ref": "#/definitions/csv"
+      }
+    },
+    "json": {
+      "type": {
+        "$ref": "#/definitions/json"
+      }
+    },
+    "xml": {
+      "type": {
+        "$ref": "#/definitions/xml"
+      }
+    }
+  },
+  "definitions": {
+    "DocumentBase": {
+      "abstract": true,
+      "type": "object",
+      "name": "DocumentBase",
+      "properties": {
+        "version": {
+          "type": "string"
+        },
+        "format": {
+          "type": "string",
+          "enum": [
+            "csv",
+            "json",
+            "xml"
+          ]
+        }
+      },
+      "required": [
+        "version"
+      ]
+    },
+    "csv": {
+      "type": "object",
+      "name": "csv",
+      "properties": {
+        "delimiter": {
+          "type": "string",
+          "enum": [
+            ",",
+            ";"
+          ]
+        },
+        "headers": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "quoteChar": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "delimiter",
+        "headers"
+      ]
+    },
+    "json": {
+      "type": "object",
+      "name": "json",
+      "properties": {
+        "data": {
+          "type": "object",
+          "name": "json_data",
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "integer"
+              }
+            },
+            "key": {
+              "type": "string"
+            }
+          }
+        },
+        "schema": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "data"
+      ]
+    },
+    "xml": {
+      "type": "object",
+      "name": "xml",
+      "properties": {
+        "encoding": {
+          "type": "string"
+        },
+        "namespace": {
+          "type": "string"
+        },
+        "root": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "encoding",
+        "root"
+      ]
+    }
+  }
+}

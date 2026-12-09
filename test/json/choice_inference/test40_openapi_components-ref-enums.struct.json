@@ -1,0 +1,132 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "bearerFormat": {
+      "type": "string"
+    },
+    "componentType": {
+      "type": "string",
+      "enum": [
+        "parameter",
+        "requestBody",
+        "response",
+        "schema",
+        "securityScheme"
+      ]
+    },
+    "content": {
+      "type": "object",
+      "name": "Document_content",
+      "properties": {
+        "application_json": {
+          "type": "object",
+          "name": "Document_content_application_json",
+          "properties": {
+            "schema": {
+              "type": "string",
+              "enum": [
+                "Error",
+                "Result",
+                "UserInput"
+              ]
+            }
+          },
+          "required": [
+            "schema"
+          ],
+          "altnames": {
+            "json": "application/json"
+          }
+        }
+      },
+      "required": [
+        "application_json"
+      ]
+    },
+    "description": {
+      "type": "string"
+    },
+    "in": {
+      "type": "string",
+      "enum": [
+        "path",
+        "query"
+      ]
+    },
+    "name": {
+      "type": "string"
+    },
+    "properties": {
+      "type": "object",
+      "name": "Document_properties",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "orderId": {
+          "type": "string"
+        },
+        "total": {
+          "type": "string"
+        }
+      }
+    },
+    "required": {
+      "type": [
+        "boolean",
+        {
+          "$ref": "#/definitions/Document_required_array"
+        }
+      ]
+    },
+    "schema": {
+      "type": "object",
+      "name": "Document_schema",
+      "properties": {
+        "default": {
+          "type": "integer"
+        },
+        "type": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "type"
+      ]
+    },
+    "scheme": {
+      "type": "string"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "http",
+        "object"
+      ]
+    }
+  },
+  "required": [
+    "componentType",
+    "name"
+  ],
+  "definitions": {
+    "Document_required_array": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "id",
+          "orderId",
+          "total"
+        ]
+      },
+      "name": "Document_required_array"
+    }
+  }
+}

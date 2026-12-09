@@ -1,0 +1,245 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "data": {
+      "type": [
+        {
+          "$ref": "#/definitions/Document_dataVariant1"
+        },
+        {
+          "$ref": "#/definitions/Document_dataVariant2"
+        },
+        {
+          "$ref": "#/definitions/Document_dataVariant3"
+        },
+        "null"
+      ]
+    },
+    "errors": {
+      "type": [
+        {
+          "$ref": "#/definitions/Document_errors_array"
+        },
+        "null"
+      ]
+    },
+    "extensions": {
+      "type": "object",
+      "name": "Document_extensions",
+      "properties": {
+        "tracing": {
+          "type": "object",
+          "name": "Document_extensions_tracing",
+          "properties": {
+            "duration": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "duration"
+          ]
+        }
+      },
+      "required": [
+        "tracing"
+      ]
+    }
+  },
+  "required": [
+    "data",
+    "errors"
+  ],
+  "definitions": {
+    "Document_dataVariant1": {
+      "type": "object",
+      "name": "Document_dataVariant1",
+      "properties": {
+        "createUser": {
+          "type": "object",
+          "name": "Document_dataVariant1_createUser",
+          "properties": {
+            "id": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "id"
+          ]
+        }
+      },
+      "required": [
+        "createUser"
+      ]
+    },
+    "Document_dataVariant2": {
+      "type": "object",
+      "name": "Document_dataVariant2",
+      "properties": {
+        "user": {
+          "type": "object",
+          "name": "Document_dataVariant2_user",
+          "properties": {
+            "id": {
+              "type": "integer"
+            },
+            "name": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "required": [
+            "id",
+            "name"
+          ]
+        }
+      },
+      "required": [
+        "user"
+      ]
+    },
+    "Document_dataVariant3": {
+      "type": "object",
+      "name": "Document_dataVariant3",
+      "properties": {
+        "users": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "name": "Document_dataVariant3_users",
+            "properties": {
+              "id": {
+                "type": "integer"
+              }
+            },
+            "required": [
+              "id"
+            ]
+          }
+        }
+      },
+      "required": [
+        "users"
+      ]
+    },
+    "Document_errorsBase": {
+      "abstract": true,
+      "type": "object",
+      "name": "Document_errorsBase",
+      "properties": {
+        "message": {
+          "type": "string"
+        }
+      }
+    },
+    "Name_field_failed": {
+      "type": "object",
+      "name": "Name_field_failed",
+      "properties": {
+        "path": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "$extends": "#/definitions/Document_errorsBase",
+      "required": [
+        "path"
+      ]
+    },
+    "Token_expired": {
+      "type": "object",
+      "name": "Token_expired",
+      "properties": {},
+      "$extends": "#/definitions/Document_errorsBase"
+    },
+    "Unauthorized": {
+      "type": "object",
+      "name": "Unauthorized",
+      "properties": {
+        "extensions": {
+          "type": "object",
+          "name": "Unauthorized_extensions",
+          "properties": {
+            "code": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "code"
+          ]
+        }
+      },
+      "$extends": "#/definitions/Document_errorsBase",
+      "required": [
+        "extensions"
+      ]
+    },
+    "User_not_found": {
+      "type": "object",
+      "name": "User_not_found",
+      "properties": {
+        "extensions": {
+          "type": "object",
+          "name": "User_not_found_extensions",
+          "properties": {
+            "code": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "code"
+          ]
+        },
+        "path": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "$extends": "#/definitions/Document_errorsBase",
+      "required": [
+        "extensions",
+        "path"
+      ]
+    },
+    "Document_errors_array": {
+      "type": "array",
+      "items": {
+        "type": "choice",
+        "name": "Document_errors",
+        "$extends": "#/definitions/Document_errorsBase",
+        "selector": "message",
+        "choices": {
+          "Name field failed": {
+            "type": {
+              "$ref": "#/definitions/Name_field_failed"
+            }
+          },
+          "Token expired": {
+            "type": {
+              "$ref": "#/definitions/Token_expired"
+            }
+          },
+          "Unauthorized": {
+            "type": {
+              "$ref": "#/definitions/Unauthorized"
+            }
+          },
+          "User not found": {
+            "type": {
+              "$ref": "#/definitions/User_not_found"
+            }
+          }
+        }
+      },
+      "name": "Document_errors_array"
+    }
+  }
+}

@@ -6,3 +6,195 @@
 {"_type": "permission", "id": 1000, "name": "read", "resource": "documents"}
 {"_type": "permission", "id": 1001, "name": "write", "resource": "documents", "conditions": {"owner": true}}
 {"_type": "user", "id": 4, "name": "Diana", "email": "diana@example.com", "manager": 1}
+{"_type": "user", "id": 91, "name": "Alice-0009", "email": "alice9@example.com"}
+{"_type": "user", "id": 102, "name": "Bob-0010", "email": "bob10@example.com", "role": "admin"}
+{"_type": "user", "id": 113, "name": "Charlie-0011", "email": "charlie11@example.com"}
+{"_type": "group", "id": 220, "name": "Engineering-0012", "members": [121, 122]}
+{"_type": "group", "id": 231, "name": "Sales-0013", "members": [133], "budget": 50130}
+{"_type": "permission", "id": 1140, "name": "read-0014", "resource": "documents"}
+{"_type": "permission", "id": 1151, "name": "write-0015", "resource": "documents", "conditions": {"owner": true}}
+{"_type": "user", "id": 164, "name": "Diana-0016", "email": "diana16@example.com", "manager": 161}
+{"_type": "user", "id": 171, "name": "Alice-0017", "email": "alice17@example.com"}
+{"_type": "user", "id": 182, "name": "Bob-0018", "email": "bob18@example.com", "role": "admin"}
+{"_type": "user", "id": 193, "name": "Charlie-0019", "email": "charlie19@example.com"}
+{"_type": "group", "id": 300, "name": "Engineering-0020", "members": [201, 202]}
+{"_type": "group", "id": 311, "name": "Sales-0021", "members": [213], "budget": 50210}
+{"_type": "permission", "id": 1220, "name": "read-0022", "resource": "documents"}
+{"_type": "permission", "id": 1231, "name": "write-0023", "resource": "documents", "conditions": {"owner": true}}
+{"_type": "user", "id": 244, "name": "Diana-0024", "email": "diana24@example.com", "manager": 241}
+{"_type": "user", "id": 251, "name": "Alice-0025", "email": "alice25@example.com"}
+{"_type": "user", "id": 262, "name": "Bob-0026", "email": "bob26@example.com", "role": "admin"}
+{"_type": "user", "id": 273, "name": "Charlie-0027", "email": "charlie27@example.com"}
+{"_type": "group", "id": 380, "name": "Engineering-0028", "members": [281, 282]}
+{"_type": "group", "id": 391, "name": "Sales-0029", "members": [293], "budget": 50290}
+{"_type": "permission", "id": 1300, "name": "read-0030", "resource": "documents"}
+{"_type": "permission", "id": 1311, "name": "write-0031", "resource": "documents", "conditions": {"owner": true}}
+{"_type": "user", "id": 324, "name": "Diana-0032", "email": "diana32@example.com", "manager": 321}
+{"_type": "user", "id": 331, "name": "Alice-0033", "email": "alice33@example.com"}
+{"_type": "user", "id": 342, "name": "Bob-0034", "email": "bob34@example.com", "role": "admin"}
+{"_type": "user", "id": 353, "name": "Charlie-0035", "email": "charlie35@example.com"}
+{"_type": "group", "id": 460, "name": "Engineering-0036", "members": [361, 362]}
+{"_type": "group", "id": 471, "name": "Sales-0037", "members": [373], "budget": 50370}
+{"_type": "permission", "id": 1380, "name": "read-0038", "resource": "documents"}
+{"_type": "permission", "id": 1391, "name": "write-0039", "resource": "documents", "conditions": {"owner": true}}
+{"_type": "user", "id": 404, "name": "Diana-0040", "email": "diana40@example.com", "manager": 401}
+{"_type": "user", "id": 411, "name": "Alice-0041", "email": "alice41@example.com"}
+{"_type": "user", "id": 422, "name": "Bob-0042", "email": "bob42@example.com", "role": "admin"}
+{"_type": "user", "id": 433, "name": "Charlie-0043", "email": "charlie43@example.com"}
+{"_type": "group", "id": 540, "name": "Engineering-0044", "members": [441, 442]}
+{"_type": "group", "id": 551, "name": "Sales-0045", "members": [453], "budget": 50450}
+{"_type": "permission", "id": 1460, "name": "read-0046", "resource": "documents"}
+{"_type": "permission", "id": 1471, "name": "write-0047", "resource": "documents", "conditions": {"owner": true}}
+{"_type": "user", "id": 484, "name": "Diana-0048", "email": "diana48@example.com", "manager": 481}
+{"_type": "user", "id": 491, "name": "Alice-0049", "email": "alice49@example.com"}
+{"_type": "user", "id": 502, "name": "Bob-0050", "email": "bob50@example.com", "role": "admin"}
+{"_type": "user", "id": 513, "name": "Charlie-0051", "email": "charlie51@example.com"}
+{"_type": "group", "id": 620, "name": "Engineering-0052", "members": [521, 522]}
+{"_type": "group", "id": 631, "name": "Sales-0053", "members": [533], "budget": 50530}
+{"_type": "permission", "id": 1540, "name": "read-0054", "resource": "documents"}
+{"_type": "permission", "id": 1551, "name": "write-0055", "resource": "documents", "conditions": {"owner": true}}
+{"_type": "user", "id": 564, "name": "Diana-0056", "email": "diana56@example.com", "manager": 561}
+{"_type": "user", "id": 571, "name": "Alice-0057", "email": "alice57@example.com"}
+{"_type": "user", "id": 582, "name": "Bob-0058", "email": "bob58@example.com", "role": "admin"}
+{"_type": "user", "id": 593, "name": "Charlie-0059", "email": "charlie59@example.com"}
+{"_type": "group", "id": 700, "name": "Engineering-0060", "members": [601, 602]}
+{"_type": "group", "id": 711, "name": "Sales-0061", "members": [613], "budget": 50610}
+{"_type": "permission", "id": 1620, "name": "read-0062", "resource": "documents"}
+{"_type": "permission", "id": 1631, "name": "write-0063", "resource": "documents", "conditions": {"owner": true}}
+{"_type": "user", "id": 644, "name": "Diana-0064", "email": "diana64@example.com", "manager": 641}
+{"_type": "user", "id": 651, "name": "Alice-0065", "email": "alice65@example.com"}
+{"_type": "user", "id": 662, "name": "Bob-0066", "email": "bob66@example.com", "role": "admin"}
+{"_type": "user", "id": 673, "name": "Charlie-0067", "email": "charlie67@example.com"}
+{"_type": "group", "id": 780, "name": "Engineering-0068", "members": [681, 682]}
+{"_type": "group", "id": 791, "name": "Sales-0069", "members": [693], "budget": 50690}
+{"_type": "permission", "id": 1700, "name": "read-0070", "resource": "documents"}
+{"_type": "permission", "id": 1711, "name": "write-0071", "resource": "documents", "conditions": {"owner": true}}
+{"_type": "user", "id": 724, "name": "Diana-0072", "email": "diana72@example.com", "manager": 721}
+{"_type": "user", "id": 731, "name": "Alice-0073", "email": "alice73@example.com"}
+{"_type": "user", "id": 742, "name": "Bob-0074", "email": "bob74@example.com", "role": "admin"}
+{"_type": "user", "id": 753, "name": "Charlie-0075", "email": "charlie75@example.com"}
+{"_type": "group", "id": 860, "name": "Engineering-0076", "members": [761, 762]}
+{"_type": "group", "id": 871, "name": "Sales-0077", "members": [773], "budget": 50770}
+{"_type": "permission", "id": 1780, "name": "read-0078", "resource": "documents"}
+{"_type": "permission", "id": 1791, "name": "write-0079", "resource": "documents", "conditions": {"owner": true}}
+{"_type": "user", "id": 804, "name": "Diana-0080", "email": "diana80@example.com", "manager": 801}
+{"_type": "user", "id": 811, "name": "Alice-0081", "email": "alice81@example.com"}
+{"_type": "user", "id": 822, "name": "Bob-0082", "email": "bob82@example.com", "role": "admin"}
+{"_type": "user", "id": 833, "name": "Charlie-0083", "email": "charlie83@example.com"}
+{"_type": "group", "id": 940, "name": "Engineering-0084", "members": [841, 842]}
+{"_type": "group", "id": 951, "name": "Sales-0085", "members": [853], "budget": 50850}
+{"_type": "permission", "id": 1860, "name": "read-0086", "resource": "documents"}
+{"_type": "permission", "id": 1871, "name": "write-0087", "resource": "documents", "conditions": {"owner": true}}
+{"_type": "user", "id": 884, "name": "Diana-0088", "email": "diana88@example.com", "manager": 881}
+{"_type": "user", "id": 891, "name": "Alice-0089", "email": "alice89@example.com"}
+{"_type": "user", "id": 902, "name": "Bob-0090", "email": "bob90@example.com", "role": "admin"}
+{"_type": "user", "id": 913, "name": "Charlie-0091", "email": "charlie91@example.com"}
+{"_type": "group", "id": 1020, "name": "Engineering-0092", "members": [921, 922]}
+{"_type": "group", "id": 1031, "name": "Sales-0093", "members": [933], "budget": 50930}
+{"_type": "permission", "id": 1940, "name": "read-0094", "resource": "documents"}
+{"_type": "permission", "id": 1951, "name": "write-0095", "resource": "documents", "conditions": {"owner": true}}
+{"_type": "user", "id": 964, "name": "Diana-0096", "email": "diana96@example.com", "manager": 961}
+{"_type": "user", "id": 971, "name": "Alice-0097", "email": "alice97@example.com"}
+{"_type": "user", "id": 982, "name": "Bob-0098", "email": "bob98@example.com", "role": "admin"}
+{"_type": "user", "id": 993, "name": "Charlie-0099", "email": "charlie99@example.com"}
+{"_type": "group", "id": 1100, "name": "Engineering-0100", "members": [1001, 1002]}
+{"_type": "group", "id": 1111, "name": "Sales-0101", "members": [1013], "budget": 51010}
+{"_type": "permission", "id": 2020, "name": "read-0102", "resource": "documents"}
+{"_type": "permission", "id": 2031, "name": "write-0103", "resource": "documents", "conditions": {"owner": true}}
+{"_type": "user", "id": 1044, "name": "Diana-0104", "email": "diana104@example.com", "manager": 1041}
+{"_type": "user", "id": 1051, "name": "Alice-0105", "email": "alice105@example.com"}
+{"_type": "user", "id": 1062, "name": "Bob-0106", "email": "bob106@example.com", "role": "admin"}
+{"_type": "user", "id": 1073, "name": "Charlie-0107", "email": "charlie107@example.com"}
+{"_type": "group", "id": 1180, "name": "Engineering-0108", "members": [1081, 1082]}
+{"_type": "group", "id": 1191, "name": "Sales-0109", "members": [1093], "budget": 51090}
+{"_type": "permission", "id": 2100, "name": "read-0110", "resource": "documents"}
+{"_type": "permission", "id": 2111, "name": "write-0111", "resource": "documents", "conditions": {"owner": true}}
+{"_type": "user", "id": 1124, "name": "Diana-0112", "email": "diana112@example.com", "manager": 1121}
+{"_type": "user", "id": 1131, "name": "Alice-0113", "email": "alice113@example.com"}
+{"_type": "user", "id": 1142, "name": "Bob-0114", "email": "bob114@example.com", "role": "admin"}
+{"_type": "user", "id": 1153, "name": "Charlie-0115", "email": "charlie115@example.com"}
+{"_type": "group", "id": 1260, "name": "Engineering-0116", "members": [1161, 1162]}
+{"_type": "group", "id": 1271, "name": "Sales-0117", "members": [1173], "budget": 51170}
+{"_type": "permission", "id": 2180, "name": "read-0118", "resource": "documents"}
+{"_type": "permission", "id": 2191, "name": "write-0119", "resource": "documents", "conditions": {"owner": true}}
+{"_type": "user", "id": 1204, "name": "Diana-0120", "email": "diana120@example.com", "manager": 1201}
+{"_type": "user", "id": 1211, "name": "Alice-0121", "email": "alice121@example.com"}
+{"_type": "user", "id": 1222, "name": "Bob-0122", "email": "bob122@example.com", "role": "admin"}
+{"_type": "user", "id": 1233, "name": "Charlie-0123", "email": "charlie123@example.com"}
+{"_type": "group", "id": 1340, "name": "Engineering-0124", "members": [1241, 1242]}
+{"_type": "group", "id": 1351, "name": "Sales-0125", "members": [1253], "budget": 51250}
+{"_type": "permission", "id": 2260, "name": "read-0126", "resource": "documents"}
+{"_type": "permission", "id": 2271, "name": "write-0127", "resource": "documents", "conditions": {"owner": true}}
+{"_type": "user", "id": 1284, "name": "Diana-0128", "email": "diana128@example.com", "manager": 1281}
+{"_type": "user", "id": 1291, "name": "Alice-0129", "email": "alice129@example.com"}
+{"_type": "user", "id": 1302, "name": "Bob-0130", "email": "bob130@example.com", "role": "admin"}
+{"_type": "user", "id": 1313, "name": "Charlie-0131", "email": "charlie131@example.com"}
+{"_type": "group", "id": 1420, "name": "Engineering-0132", "members": [1321, 1322]}
+{"_type": "group", "id": 1431, "name": "Sales-0133", "members": [1333], "budget": 51330}
+{"_type": "permission", "id": 2340, "name": "read-0134", "resource": "documents"}
+{"_type": "permission", "id": 2351, "name": "write-0135", "resource": "documents", "conditions": {"owner": true}}
+{"_type": "user", "id": 1364, "name": "Diana-0136", "email": "diana136@example.com", "manager": 1361}
+{"_type": "user", "id": 1371, "name": "Alice-0137", "email": "alice137@example.com"}
+{"_type": "user", "id": 1382, "name": "Bob-0138", "email": "bob138@example.com", "role": "admin"}
+{"_type": "user", "id": 1393, "name": "Charlie-0139", "email": "charlie139@example.com"}
+{"_type": "group", "id": 1500, "name": "Engineering-0140", "members": [1401, 1402]}
+{"_type": "group", "id": 1511, "name": "Sales-0141", "members": [1413], "budget": 51410}
+{"_type": "permission", "id": 2420, "name": "read-0142", "resource": "documents"}
+{"_type": "permission", "id": 2431, "name": "write-0143", "resource": "documents", "conditions": {"owner": true}}
+{"_type": "user", "id": 1444, "name": "Diana-0144", "email": "diana144@example.com", "manager": 1441}
+{"_type": "user", "id": 1451, "name": "Alice-0145", "email": "alice145@example.com"}
+{"_type": "user", "id": 1462, "name": "Bob-0146", "email": "bob146@example.com", "role": "admin"}
+{"_type": "user", "id": 1473, "name": "Charlie-0147", "email": "charlie147@example.com"}
+{"_type": "group", "id": 1580, "name": "Engineering-0148", "members": [1481, 1482]}
+{"_type": "group", "id": 1591, "name": "Sales-0149", "members": [1493], "budget": 51490}
+{"_type": "permission", "id": 2500, "name": "read-0150", "resource": "documents"}
+{"_type": "permission", "id": 2511, "name": "write-0151", "resource": "documents", "conditions": {"owner": true}}
+{"_type": "user", "id": 1524, "name": "Diana-0152", "email": "diana152@example.com", "manager": 1521}
+{"_type": "user", "id": 1531, "name": "Alice-0153", "email": "alice153@example.com"}
+{"_type": "user", "id": 1542, "name": "Bob-0154", "email": "bob154@example.com", "role": "admin"}
+{"_type": "user", "id": 1553, "name": "Charlie-0155", "email": "charlie155@example.com"}
+{"_type": "group", "id": 1660, "name": "Engineering-0156", "members": [1561, 1562]}
+{"_type": "group", "id": 1671, "name": "Sales-0157", "members": [1573], "budget": 51570}
+{"_type": "permission", "id": 2580, "name": "read-0158", "resource": "documents"}
+{"_type": "permission", "id": 2591, "name": "write-0159", "resource": "documents", "conditions": {"owner": true}}
+{"_type": "user", "id": 1604, "name": "Diana-0160", "email": "diana160@example.com", "manager": 1601}
+{"_type": "user", "id": 1611, "name": "Alice-0161", "email": "alice161@example.com"}
+{"_type": "user", "id": 1622, "name": "Bob-0162", "email": "bob162@example.com", "role": "admin"}
+{"_type": "user", "id": 1633, "name": "Charlie-0163", "email": "charlie163@example.com"}
+{"_type": "group", "id": 1740, "name": "Engineering-0164", "members": [1641, 1642]}
+{"_type": "group", "id": 1751, "name": "Sales-0165", "members": [1653], "budget": 51650}
+{"_type": "permission", "id": 2660, "name": "read-0166", "resource": "documents"}
+{"_type": "permission", "id": 2671, "name": "write-0167", "resource": "documents", "conditions": {"owner": true}}
+{"_type": "user", "id": 1684, "name": "Diana-0168", "email": "diana168@example.com", "manager": 1681}
+{"_type": "user", "id": 1691, "name": "Alice-0169", "email": "alice169@example.com"}
+{"_type": "user", "id": 1702, "name": "Bob-0170", "email": "bob170@example.com", "role": "admin"}
+{"_type": "user", "id": 1713, "name": "Charlie-0171", "email": "charlie171@example.com"}
+{"_type": "group", "id": 1820, "name": "Engineering-0172", "members": [1721, 1722]}
+{"_type": "group", "id": 1831, "name": "Sales-0173", "members": [1733], "budget": 51730}
+{"_type": "permission", "id": 2740, "name": "read-0174", "resource": "documents"}
+{"_type": "permission", "id": 2751, "name": "write-0175", "resource": "documents", "conditions": {"owner": true}}
+{"_type": "user", "id": 1764, "name": "Diana-0176", "email": "diana176@example.com", "manager": 1761}
+{"_type": "user", "id": 1771, "name": "Alice-0177", "email": "alice177@example.com"}
+{"_type": "user", "id": 1782, "name": "Bob-0178", "email": "bob178@example.com", "role": "admin"}
+{"_type": "user", "id": 1793, "name": "Charlie-0179", "email": "charlie179@example.com"}
+{"_type": "group", "id": 1900, "name": "Engineering-0180", "members": [1801, 1802]}
+{"_type": "group", "id": 1911, "name": "Sales-0181", "members": [1813], "budget": 51810}
+{"_type": "permission", "id": 2820, "name": "read-0182", "resource": "documents"}
+{"_type": "permission", "id": 2831, "name": "write-0183", "resource": "documents", "conditions": {"owner": true}}
+{"_type": "user", "id": 1844, "name": "Diana-0184", "email": "diana184@example.com", "manager": 1841}
+{"_type": "user", "id": 1851, "name": "Alice-0185", "email": "alice185@example.com"}
+{"_type": "user", "id": 1862, "name": "Bob-0186", "email": "bob186@example.com", "role": "admin"}
+{"_type": "user", "id": 1873, "name": "Charlie-0187", "email": "charlie187@example.com"}
+{"_type": "group", "id": 1980, "name": "Engineering-0188", "members": [1881, 1882]}
+{"_type": "group", "id": 1991, "name": "Sales-0189", "members": [1893], "budget": 51890}
+{"_type": "permission", "id": 2900, "name": "read-0190", "resource": "documents"}
+{"_type": "permission", "id": 2911, "name": "write-0191", "resource": "documents", "conditions": {"owner": true}}
+{"_type": "user", "id": 1924, "name": "Diana-0192", "email": "diana192@example.com", "manager": 1921}
+{"_type": "user", "id": 1931, "name": "Alice-0193", "email": "alice193@example.com"}
+{"_type": "user", "id": 1942, "name": "Bob-0194", "email": "bob194@example.com", "role": "admin"}
+{"_type": "user", "id": 1953, "name": "Charlie-0195", "email": "charlie195@example.com"}
+{"_type": "group", "id": 2060, "name": "Engineering-0196", "members": [1961, 1962]}
+{"_type": "group", "id": 2071, "name": "Sales-0197", "members": [1973], "budget": 51970}
+{"_type": "permission", "id": 2980, "name": "read-0198", "resource": "documents"}
+{"_type": "permission", "id": 2991, "name": "write-0199", "resource": "documents", "conditions": {"owner": true}}
+{"_type": "user", "id": 2004, "name": "Diana-0200", "email": "diana200@example.com", "manager": 2001}

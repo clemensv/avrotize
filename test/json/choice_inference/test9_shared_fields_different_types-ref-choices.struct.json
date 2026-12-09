@@ -1,0 +1,110 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "choice",
+  "$extends": "#/definitions/DocumentBase",
+  "selector": "_type",
+  "choices": {
+    "group": {
+      "type": {
+        "$ref": "#/definitions/group"
+      }
+    },
+    "permission": {
+      "type": {
+        "$ref": "#/definitions/permission"
+      }
+    },
+    "user": {
+      "type": {
+        "$ref": "#/definitions/user"
+      }
+    }
+  },
+  "definitions": {
+    "DocumentBase": {
+      "abstract": true,
+      "type": "object",
+      "name": "DocumentBase",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "name": {
+          "type": "string"
+        },
+        "_type": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "name"
+      ]
+    },
+    "group": {
+      "type": "object",
+      "name": "group",
+      "properties": {
+        "budget": {
+          "type": "integer"
+        },
+        "members": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          }
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "members"
+      ]
+    },
+    "permission": {
+      "type": "object",
+      "name": "permission",
+      "properties": {
+        "conditions": {
+          "type": "object",
+          "name": "permission_conditions",
+          "properties": {
+            "owner": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "owner"
+          ]
+        },
+        "resource": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "resource"
+      ]
+    },
+    "user": {
+      "type": "object",
+      "name": "user",
+      "properties": {
+        "email": {
+          "type": "string"
+        },
+        "manager": {
+          "type": "integer"
+        },
+        "role": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "email"
+      ]
+    }
+  }
+}

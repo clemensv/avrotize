@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "battery": {
+      "type": "integer"
+    },
+    "confidence": {
+      "type": "double"
+    },
+    "device": {
+      "type": "string"
+    },
+    "formula": {
+      "type": "string"
+    },
+    "inputs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "notes": {
+      "type": "string"
+    },
+    "operator": {
+      "type": "string"
+    },
+    "reading": {
+      "type": "double"
+    },
+    "result": {
+      "type": "double"
+    },
+    "source": {
+      "type": "string"
+    },
+    "timestamp": {
+      "type": "datetime"
+    },
+    "unit": {
+      "type": "string"
+    },
+    "value": {
+      "type": "integer"
+    }
+  },
+  "required": [
+    "source"
+  ]
+}

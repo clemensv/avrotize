@@ -5,3 +5,196 @@
 {"schema": "v2", "type": "create", "entity": "order", "data": {"items": [{"sku": "A1", "qty": 2}]}, "metadata": {"source": "web"}}
 {"schema": "v1", "type": "create", "entity": "order", "data": {"product": "Widget", "count": 5}}
 {"schema": "v2", "type": "update", "entity": "order", "id": 100, "data": {"status": "shipped"}, "metadata": {"source": "system"}}
+{"schema": "v1", "type": "create", "entity": "user", "data": {"name": "Alice-0008"}}
+{"schema": "v1", "type": "update", "entity": "user", "id": 91, "data": {"name": "Alicia-0009"}}
+{"schema": "v1", "type": "delete", "entity": "user", "id": 101}
+{"schema": "v2", "type": "create", "entity": "user", "data": {"name": "Bob-0011", "email": "bob11@example.com"}, "metadata": {"source": "api"}}
+{"schema": "v2", "type": "create", "entity": "order", "data": {"items": [{"sku": "A1-0012", "qty": 122}]}, "metadata": {"source": "web"}}
+{"schema": "v1", "type": "create", "entity": "order", "data": {"product": "Widget-0013", "count": 135}}
+{"schema": "v2", "type": "update", "entity": "order", "id": 240, "data": {"status": "shipped"}, "metadata": {"source": "system"}}
+{"schema": "v1", "type": "create", "entity": "user", "data": {"name": "Alice-0015"}}
+{"schema": "v1", "type": "update", "entity": "user", "id": 161, "data": {"name": "Alicia-0016"}}
+{"schema": "v1", "type": "delete", "entity": "user", "id": 171}
+{"schema": "v2", "type": "create", "entity": "user", "data": {"name": "Bob-0018", "email": "bob18@example.com"}, "metadata": {"source": "api"}}
+{"schema": "v2", "type": "create", "entity": "order", "data": {"items": [{"sku": "A1-0019", "qty": 192}]}, "metadata": {"source": "web"}}
+{"schema": "v1", "type": "create", "entity": "order", "data": {"product": "Widget-0020", "count": 205}}
+{"schema": "v2", "type": "update", "entity": "order", "id": 310, "data": {"status": "shipped"}, "metadata": {"source": "system"}}
+{"schema": "v1", "type": "create", "entity": "user", "data": {"name": "Alice-0022"}}
+{"schema": "v1", "type": "update", "entity": "user", "id": 231, "data": {"name": "Alicia-0023"}}
+{"schema": "v1", "type": "delete", "entity": "user", "id": 241}
+{"schema": "v2", "type": "create", "entity": "user", "data": {"name": "Bob-0025", "email": "bob25@example.com"}, "metadata": {"source": "api"}}
+{"schema": "v2", "type": "create", "entity": "order", "data": {"items": [{"sku": "A1-0026", "qty": 262}]}, "metadata": {"source": "web"}}
+{"schema": "v1", "type": "create", "entity": "order", "data": {"product": "Widget-0027", "count": 275}}
+{"schema": "v2", "type": "update", "entity": "order", "id": 380, "data": {"status": "shipped"}, "metadata": {"source": "system"}}
+{"schema": "v1", "type": "create", "entity": "user", "data": {"name": "Alice-0029"}}
+{"schema": "v1", "type": "update", "entity": "user", "id": 301, "data": {"name": "Alicia-0030"}}
+{"schema": "v1", "type": "delete", "entity": "user", "id": 311}
+{"schema": "v2", "type": "create", "entity": "user", "data": {"name": "Bob-0032", "email": "bob32@example.com"}, "metadata": {"source": "api"}}
+{"schema": "v2", "type": "create", "entity": "order", "data": {"items": [{"sku": "A1-0033", "qty": 332}]}, "metadata": {"source": "web"}}
+{"schema": "v1", "type": "create", "entity": "order", "data": {"product": "Widget-0034", "count": 345}}
+{"schema": "v2", "type": "update", "entity": "order", "id": 450, "data": {"status": "shipped"}, "metadata": {"source": "system"}}
+{"schema": "v1", "type": "create", "entity": "user", "data": {"name": "Alice-0036"}}
+{"schema": "v1", "type": "update", "entity": "user", "id": 371, "data": {"name": "Alicia-0037"}}
+{"schema": "v1", "type": "delete", "entity": "user", "id": 381}
+{"schema": "v2", "type": "create", "entity": "user", "data": {"name": "Bob-0039", "email": "bob39@example.com"}, "metadata": {"source": "api"}}
+{"schema": "v2", "type": "create", "entity": "order", "data": {"items": [{"sku": "A1-0040", "qty": 402}]}, "metadata": {"source": "web"}}
+{"schema": "v1", "type": "create", "entity": "order", "data": {"product": "Widget-0041", "count": 415}}
+{"schema": "v2", "type": "update", "entity": "order", "id": 520, "data": {"status": "shipped"}, "metadata": {"source": "system"}}
+{"schema": "v1", "type": "create", "entity": "user", "data": {"name": "Alice-0043"}}
+{"schema": "v1", "type": "update", "entity": "user", "id": 441, "data": {"name": "Alicia-0044"}}
+{"schema": "v1", "type": "delete", "entity": "user", "id": 451}
+{"schema": "v2", "type": "create", "entity": "user", "data": {"name": "Bob-0046", "email": "bob46@example.com"}, "metadata": {"source": "api"}}
+{"schema": "v2", "type": "create", "entity": "order", "data": {"items": [{"sku": "A1-0047", "qty": 472}]}, "metadata": {"source": "web"}}
+{"schema": "v1", "type": "create", "entity": "order", "data": {"product": "Widget-0048", "count": 485}}
+{"schema": "v2", "type": "update", "entity": "order", "id": 590, "data": {"status": "shipped"}, "metadata": {"source": "system"}}
+{"schema": "v1", "type": "create", "entity": "user", "data": {"name": "Alice-0050"}}
+{"schema": "v1", "type": "update", "entity": "user", "id": 511, "data": {"name": "Alicia-0051"}}
+{"schema": "v1", "type": "delete", "entity": "user", "id": 521}
+{"schema": "v2", "type": "create", "entity": "user", "data": {"name": "Bob-0053", "email": "bob53@example.com"}, "metadata": {"source": "api"}}
+{"schema": "v2", "type": "create", "entity": "order", "data": {"items": [{"sku": "A1-0054", "qty": 542}]}, "metadata": {"source": "web"}}
+{"schema": "v1", "type": "create", "entity": "order", "data": {"product": "Widget-0055", "count": 555}}
+{"schema": "v2", "type": "update", "entity": "order", "id": 660, "data": {"status": "shipped"}, "metadata": {"source": "system"}}
+{"schema": "v1", "type": "create", "entity": "user", "data": {"name": "Alice-0057"}}
+{"schema": "v1", "type": "update", "entity": "user", "id": 581, "data": {"name": "Alicia-0058"}}
+{"schema": "v1", "type": "delete", "entity": "user", "id": 591}
+{"schema": "v2", "type": "create", "entity": "user", "data": {"name": "Bob-0060", "email": "bob60@example.com"}, "metadata": {"source": "api"}}
+{"schema": "v2", "type": "create", "entity": "order", "data": {"items": [{"sku": "A1-0061", "qty": 612}]}, "metadata": {"source": "web"}}
+{"schema": "v1", "type": "create", "entity": "order", "data": {"product": "Widget-0062", "count": 625}}
+{"schema": "v2", "type": "update", "entity": "order", "id": 730, "data": {"status": "shipped"}, "metadata": {"source": "system"}}
+{"schema": "v1", "type": "create", "entity": "user", "data": {"name": "Alice-0064"}}
+{"schema": "v1", "type": "update", "entity": "user", "id": 651, "data": {"name": "Alicia-0065"}}
+{"schema": "v1", "type": "delete", "entity": "user", "id": 661}
+{"schema": "v2", "type": "create", "entity": "user", "data": {"name": "Bob-0067", "email": "bob67@example.com"}, "metadata": {"source": "api"}}
+{"schema": "v2", "type": "create", "entity": "order", "data": {"items": [{"sku": "A1-0068", "qty": 682}]}, "metadata": {"source": "web"}}
+{"schema": "v1", "type": "create", "entity": "order", "data": {"product": "Widget-0069", "count": 695}}
+{"schema": "v2", "type": "update", "entity": "order", "id": 800, "data": {"status": "shipped"}, "metadata": {"source": "system"}}
+{"schema": "v1", "type": "create", "entity": "user", "data": {"name": "Alice-0071"}}
+{"schema": "v1", "type": "update", "entity": "user", "id": 721, "data": {"name": "Alicia-0072"}}
+{"schema": "v1", "type": "delete", "entity": "user", "id": 731}
+{"schema": "v2", "type": "create", "entity": "user", "data": {"name": "Bob-0074", "email": "bob74@example.com"}, "metadata": {"source": "api"}}
+{"schema": "v2", "type": "create", "entity": "order", "data": {"items": [{"sku": "A1-0075", "qty": 752}]}, "metadata": {"source": "web"}}
+{"schema": "v1", "type": "create", "entity": "order", "data": {"product": "Widget-0076", "count": 765}}
+{"schema": "v2", "type": "update", "entity": "order", "id": 870, "data": {"status": "shipped"}, "metadata": {"source": "system"}}
+{"schema": "v1", "type": "create", "entity": "user", "data": {"name": "Alice-0078"}}
+{"schema": "v1", "type": "update", "entity": "user", "id": 791, "data": {"name": "Alicia-0079"}}
+{"schema": "v1", "type": "delete", "entity": "user", "id": 801}
+{"schema": "v2", "type": "create", "entity": "user", "data": {"name": "Bob-0081", "email": "bob81@example.com"}, "metadata": {"source": "api"}}
+{"schema": "v2", "type": "create", "entity": "order", "data": {"items": [{"sku": "A1-0082", "qty": 822}]}, "metadata": {"source": "web"}}
+{"schema": "v1", "type": "create", "entity": "order", "data": {"product": "Widget-0083", "count": 835}}
+{"schema": "v2", "type": "update", "entity": "order", "id": 940, "data": {"status": "shipped"}, "metadata": {"source": "system"}}
+{"schema": "v1", "type": "create", "entity": "user", "data": {"name": "Alice-0085"}}
+{"schema": "v1", "type": "update", "entity": "user", "id": 861, "data": {"name": "Alicia-0086"}}
+{"schema": "v1", "type": "delete", "entity": "user", "id": 871}
+{"schema": "v2", "type": "create", "entity": "user", "data": {"name": "Bob-0088", "email": "bob88@example.com"}, "metadata": {"source": "api"}}
+{"schema": "v2", "type": "create", "entity": "order", "data": {"items": [{"sku": "A1-0089", "qty": 892}]}, "metadata": {"source": "web"}}
+{"schema": "v1", "type": "create", "entity": "order", "data": {"product": "Widget-0090", "count": 905}}
+{"schema": "v2", "type": "update", "entity": "order", "id": 1010, "data": {"status": "shipped"}, "metadata": {"source": "system"}}
+{"schema": "v1", "type": "create", "entity": "user", "data": {"name": "Alice-0092"}}
+{"schema": "v1", "type": "update", "entity": "user", "id": 931, "data": {"name": "Alicia-0093"}}
+{"schema": "v1", "type": "delete", "entity": "user", "id": 941}
+{"schema": "v2", "type": "create", "entity": "user", "data": {"name": "Bob-0095", "email": "bob95@example.com"}, "metadata": {"source": "api"}}
+{"schema": "v2", "type": "create", "entity": "order", "data": {"items": [{"sku": "A1-0096", "qty": 962}]}, "metadata": {"source": "web"}}
+{"schema": "v1", "type": "create", "entity": "order", "data": {"product": "Widget-0097", "count": 975}}
+{"schema": "v2", "type": "update", "entity": "order", "id": 1080, "data": {"status": "shipped"}, "metadata": {"source": "system"}}
+{"schema": "v1", "type": "create", "entity": "user", "data": {"name": "Alice-0099"}}
+{"schema": "v1", "type": "update", "entity": "user", "id": 1001, "data": {"name": "Alicia-0100"}}
+{"schema": "v1", "type": "delete", "entity": "user", "id": 1011}
+{"schema": "v2", "type": "create", "entity": "user", "data": {"name": "Bob-0102", "email": "bob102@example.com"}, "metadata": {"source": "api"}}
+{"schema": "v2", "type": "create", "entity": "order", "data": {"items": [{"sku": "A1-0103", "qty": 1032}]}, "metadata": {"source": "web"}}
+{"schema": "v1", "type": "create", "entity": "order", "data": {"product": "Widget-0104", "count": 1045}}
+{"schema": "v2", "type": "update", "entity": "order", "id": 1150, "data": {"status": "shipped"}, "metadata": {"source": "system"}}
+{"schema": "v1", "type": "create", "entity": "user", "data": {"name": "Alice-0106"}}
+{"schema": "v1", "type": "update", "entity": "user", "id": 1071, "data": {"name": "Alicia-0107"}}
+{"schema": "v1", "type": "delete", "entity": "user", "id": 1081}
+{"schema": "v2", "type": "create", "entity": "user", "data": {"name": "Bob-0109", "email": "bob109@example.com"}, "metadata": {"source": "api"}}
+{"schema": "v2", "type": "create", "entity": "order", "data": {"items": [{"sku": "A1-0110", "qty": 1102}]}, "metadata": {"source": "web"}}
+{"schema": "v1", "type": "create", "entity": "order", "data": {"product": "Widget-0111", "count": 1115}}
+{"schema": "v2", "type": "update", "entity": "order", "id": 1220, "data": {"status": "shipped"}, "metadata": {"source": "system"}}
+{"schema": "v1", "type": "create", "entity": "user", "data": {"name": "Alice-0113"}}
+{"schema": "v1", "type": "update", "entity": "user", "id": 1141, "data": {"name": "Alicia-0114"}}
+{"schema": "v1", "type": "delete", "entity": "user", "id": 1151}
+{"schema": "v2", "type": "create", "entity": "user", "data": {"name": "Bob-0116", "email": "bob116@example.com"}, "metadata": {"source": "api"}}
+{"schema": "v2", "type": "create", "entity": "order", "data": {"items": [{"sku": "A1-0117", "qty": 1172}]}, "metadata": {"source": "web"}}
+{"schema": "v1", "type": "create", "entity": "order", "data": {"product": "Widget-0118", "count": 1185}}
+{"schema": "v2", "type": "update", "entity": "order", "id": 1290, "data": {"status": "shipped"}, "metadata": {"source": "system"}}
+{"schema": "v1", "type": "create", "entity": "user", "data": {"name": "Alice-0120"}}
+{"schema": "v1", "type": "update", "entity": "user", "id": 1211, "data": {"name": "Alicia-0121"}}
+{"schema": "v1", "type": "delete", "entity": "user", "id": 1221}
+{"schema": "v2", "type": "create", "entity": "user", "data": {"name": "Bob-0123", "email": "bob123@example.com"}, "metadata": {"source": "api"}}
+{"schema": "v2", "type": "create", "entity": "order", "data": {"items": [{"sku": "A1-0124", "qty": 1242}]}, "metadata": {"source": "web"}}
+{"schema": "v1", "type": "create", "entity": "order", "data": {"product": "Widget-0125", "count": 1255}}
+{"schema": "v2", "type": "update", "entity": "order", "id": 1360, "data": {"status": "shipped"}, "metadata": {"source": "system"}}
+{"schema": "v1", "type": "create", "entity": "user", "data": {"name": "Alice-0127"}}
+{"schema": "v1", "type": "update", "entity": "user", "id": 1281, "data": {"name": "Alicia-0128"}}
+{"schema": "v1", "type": "delete", "entity": "user", "id": 1291}
+{"schema": "v2", "type": "create", "entity": "user", "data": {"name": "Bob-0130", "email": "bob130@example.com"}, "metadata": {"source": "api"}}
+{"schema": "v2", "type": "create", "entity": "order", "data": {"items": [{"sku": "A1-0131", "qty": 1312}]}, "metadata": {"source": "web"}}
+{"schema": "v1", "type": "create", "entity": "order", "data": {"product": "Widget-0132", "count": 1325}}
+{"schema": "v2", "type": "update", "entity": "order", "id": 1430, "data": {"status": "shipped"}, "metadata": {"source": "system"}}
+{"schema": "v1", "type": "create", "entity": "user", "data": {"name": "Alice-0134"}}
+{"schema": "v1", "type": "update", "entity": "user", "id": 1351, "data": {"name": "Alicia-0135"}}
+{"schema": "v1", "type": "delete", "entity": "user", "id": 1361}
+{"schema": "v2", "type": "create", "entity": "user", "data": {"name": "Bob-0137", "email": "bob137@example.com"}, "metadata": {"source": "api"}}
+{"schema": "v2", "type": "create", "entity": "order", "data": {"items": [{"sku": "A1-0138", "qty": 1382}]}, "metadata": {"source": "web"}}
+{"schema": "v1", "type": "create", "entity": "order", "data": {"product": "Widget-0139", "count": 1395}}
+{"schema": "v2", "type": "update", "entity": "order", "id": 1500, "data": {"status": "shipped"}, "metadata": {"source": "system"}}
+{"schema": "v1", "type": "create", "entity": "user", "data": {"name": "Alice-0141"}}
+{"schema": "v1", "type": "update", "entity": "user", "id": 1421, "data": {"name": "Alicia-0142"}}
+{"schema": "v1", "type": "delete", "entity": "user", "id": 1431}
+{"schema": "v2", "type": "create", "entity": "user", "data": {"name": "Bob-0144", "email": "bob144@example.com"}, "metadata": {"source": "api"}}
+{"schema": "v2", "type": "create", "entity": "order", "data": {"items": [{"sku": "A1-0145", "qty": 1452}]}, "metadata": {"source": "web"}}
+{"schema": "v1", "type": "create", "entity": "order", "data": {"product": "Widget-0146", "count": 1465}}
+{"schema": "v2", "type": "update", "entity": "order", "id": 1570, "data": {"status": "shipped"}, "metadata": {"source": "system"}}
+{"schema": "v1", "type": "create", "entity": "user", "data": {"name": "Alice-0148"}}
+{"schema": "v1", "type": "update", "entity": "user", "id": 1491, "data": {"name": "Alicia-0149"}}
+{"schema": "v1", "type": "delete", "entity": "user", "id": 1501}
+{"schema": "v2", "type": "create", "entity": "user", "data": {"name": "Bob-0151", "email": "bob151@example.com"}, "metadata": {"source": "api"}}
+{"schema": "v2", "type": "create", "entity": "order", "data": {"items": [{"sku": "A1-0152", "qty": 1522}]}, "metadata": {"source": "web"}}
+{"schema": "v1", "type": "create", "entity": "order", "data": {"product": "Widget-0153", "count": 1535}}
+{"schema": "v2", "type": "update", "entity": "order", "id": 1640, "data": {"status": "shipped"}, "metadata": {"source": "system"}}
+{"schema": "v1", "type": "create", "entity": "user", "data": {"name": "Alice-0155"}}
+{"schema": "v1", "type": "update", "entity": "user", "id": 1561, "data": {"name": "Alicia-0156"}}
+{"schema": "v1", "type": "delete", "entity": "user", "id": 1571}
+{"schema": "v2", "type": "create", "entity": "user", "data": {"name": "Bob-0158", "email": "bob158@example.com"}, "metadata": {"source": "api"}}
+{"schema": "v2", "type": "create", "entity": "order", "data": {"items": [{"sku": "A1-0159", "qty": 1592}]}, "metadata": {"source": "web"}}
+{"schema": "v1", "type": "create", "entity": "order", "data": {"product": "Widget-0160", "count": 1605}}
+{"schema": "v2", "type": "update", "entity": "order", "id": 1710, "data": {"status": "shipped"}, "metadata": {"source": "system"}}
+{"schema": "v1", "type": "create", "entity": "user", "data": {"name": "Alice-0162"}}
+{"schema": "v1", "type": "update", "entity": "user", "id": 1631, "data": {"name": "Alicia-0163"}}
+{"schema": "v1", "type": "delete", "entity": "user", "id": 1641}
+{"schema": "v2", "type": "create", "entity": "user", "data": {"name": "Bob-0165", "email": "bob165@example.com"}, "metadata": {"source": "api"}}
+{"schema": "v2", "type": "create", "entity": "order", "data": {"items": [{"sku": "A1-0166", "qty": 1662}]}, "metadata": {"source": "web"}}
+{"schema": "v1", "type": "create", "entity": "order", "data": {"product": "Widget-0167", "count": 1675}}
+{"schema": "v2", "type": "update", "entity": "order", "id": 1780, "data": {"status": "shipped"}, "metadata": {"source": "system"}}
+{"schema": "v1", "type": "create", "entity": "user", "data": {"name": "Alice-0169"}}
+{"schema": "v1", "type": "update", "entity": "user", "id": 1701, "data": {"name": "Alicia-0170"}}
+{"schema": "v1", "type": "delete", "entity": "user", "id": 1711}
+{"schema": "v2", "type": "create", "entity": "user", "data": {"name": "Bob-0172", "email": "bob172@example.com"}, "metadata": {"source": "api"}}
+{"schema": "v2", "type": "create", "entity": "order", "data": {"items": [{"sku": "A1-0173", "qty": 1732}]}, "metadata": {"source": "web"}}
+{"schema": "v1", "type": "create", "entity": "order", "data": {"product": "Widget-0174", "count": 1745}}
+{"schema": "v2", "type": "update", "entity": "order", "id": 1850, "data": {"status": "shipped"}, "metadata": {"source": "system"}}
+{"schema": "v1", "type": "create", "entity": "user", "data": {"name": "Alice-0176"}}
+{"schema": "v1", "type": "update", "entity": "user", "id": 1771, "data": {"name": "Alicia-0177"}}
+{"schema": "v1", "type": "delete", "entity": "user", "id": 1781}
+{"schema": "v2", "type": "create", "entity": "user", "data": {"name": "Bob-0179", "email": "bob179@example.com"}, "metadata": {"source": "api"}}
+{"schema": "v2", "type": "create", "entity": "order", "data": {"items": [{"sku": "A1-0180", "qty": 1802}]}, "metadata": {"source": "web"}}
+{"schema": "v1", "type": "create", "entity": "order", "data": {"product": "Widget-0181", "count": 1815}}
+{"schema": "v2", "type": "update", "entity": "order", "id": 1920, "data": {"status": "shipped"}, "metadata": {"source": "system"}}
+{"schema": "v1", "type": "create", "entity": "user", "data": {"name": "Alice-0183"}}
+{"schema": "v1", "type": "update", "entity": "user", "id": 1841, "data": {"name": "Alicia-0184"}}
+{"schema": "v1", "type": "delete", "entity": "user", "id": 1851}
+{"schema": "v2", "type": "create", "entity": "user", "data": {"name": "Bob-0186", "email": "bob186@example.com"}, "metadata": {"source": "api"}}
+{"schema": "v2", "type": "create", "entity": "order", "data": {"items": [{"sku": "A1-0187", "qty": 1872}]}, "metadata": {"source": "web"}}
+{"schema": "v1", "type": "create", "entity": "order", "data": {"product": "Widget-0188", "count": 1885}}
+{"schema": "v2", "type": "update", "entity": "order", "id": 1990, "data": {"status": "shipped"}, "metadata": {"source": "system"}}
+{"schema": "v1", "type": "create", "entity": "user", "data": {"name": "Alice-0190"}}
+{"schema": "v1", "type": "update", "entity": "user", "id": 1911, "data": {"name": "Alicia-0191"}}
+{"schema": "v1", "type": "delete", "entity": "user", "id": 1921}
+{"schema": "v2", "type": "create", "entity": "user", "data": {"name": "Bob-0193", "email": "bob193@example.com"}, "metadata": {"source": "api"}}
+{"schema": "v2", "type": "create", "entity": "order", "data": {"items": [{"sku": "A1-0194", "qty": 1942}]}, "metadata": {"source": "web"}}
+{"schema": "v1", "type": "create", "entity": "order", "data": {"product": "Widget-0195", "count": 1955}}
+{"schema": "v2", "type": "update", "entity": "order", "id": 2060, "data": {"status": "shipped"}, "metadata": {"source": "system"}}
+{"schema": "v1", "type": "create", "entity": "user", "data": {"name": "Alice-0197"}}
+{"schema": "v1", "type": "update", "entity": "user", "id": 1981, "data": {"name": "Alicia-0198"}}
+{"schema": "v1", "type": "delete", "entity": "user", "id": 1991}
+{"schema": "v2", "type": "create", "entity": "user", "data": {"name": "Bob-0200", "email": "bob200@example.com"}, "metadata": {"source": "api"}}

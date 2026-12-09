@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "brand": {
+      "type": "string",
+      "enum": [
+        "Apple",
+        "Dell",
+        "Samsung"
+      ]
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "clothing",
+        "electronics",
+        "food"
+      ]
+    },
+    "color": {
+      "type": "string"
+    },
+    "item": {
+      "type": "string",
+      "enum": [
+        "apple",
+        "bread",
+        "jacket",
+        "laptop",
+        "pants",
+        "phone",
+        "shirt",
+        "tablet"
+      ]
+    },
+    "material": {
+      "type": "string",
+      "enum": [
+        "cotton",
+        "denim",
+        "leather"
+      ]
+    },
+    "organic": {
+      "type": "boolean"
+    },
+    "quantity": {
+      "type": "integer"
+    },
+    "size": {
+      "type": "string"
+    },
+    "specs": {
+      "type": "object",
+      "name": "Document_specs",
+      "properties": {
+        "color": {
+          "type": "string"
+        },
+        "cpu": {
+          "type": "string"
+        },
+        "ram": {
+          "type": "integer"
+        },
+        "screen": {
+          "type": "double"
+        },
+        "storage": {
+          "type": "integer"
+        }
+      }
+    },
+    "unit": {
+      "type": "string",
+      "enum": [
+        "kg",
+        "loaf"
+      ]
+    },
+    "waterproof": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "category",
+    "item"
+  ]
+}

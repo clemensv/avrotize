@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "brand": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string"
+    },
+    "color": {
+      "type": "string"
+    },
+    "item": {
+      "type": "string"
+    },
+    "material": {
+      "type": "string"
+    },
+    "organic": {
+      "type": "boolean"
+    },
+    "quantity": {
+      "type": "integer"
+    },
+    "size": {
+      "type": "string"
+    },
+    "specs": {
+      "type": "object",
+      "name": "Document_specs",
+      "properties": {
+        "color": {
+          "type": "string"
+        },
+        "cpu": {
+          "type": "string"
+        },
+        "ram": {
+          "type": "integer"
+        },
+        "screen": {
+          "type": "double"
+        },
+        "storage": {
+          "type": "integer"
+        }
+      }
+    },
+    "unit": {
+      "type": "string"
+    },
+    "waterproof": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "category",
+    "item"
+  ]
+}

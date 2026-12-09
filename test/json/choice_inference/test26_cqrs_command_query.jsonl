@@ -6,3 +6,195 @@
 {"messageType": "event", "event": "OrderCreated", "data": {"orderId": 124, "customerId": 1}, "timestamp": "2024-01-01T10:00:00Z", "sequence": 1}
 {"messageType": "event", "event": "OrderShipped", "data": {"orderId": 124, "trackingNumber": "TRK123"}, "timestamp": "2024-01-02T10:00:00Z", "sequence": 2}
 {"messageType": "event", "event": "InventoryUpdated", "data": {"sku": "X1", "newQuantity": 95}, "timestamp": "2024-01-01T10:05:00Z", "sequence": 3}
+{"messageType": "command", "command": "CreateOrder", "payload": {"customerId": 91, "items": ["A-0009", "B-0009"]}, "correlationId": "cmd-001-0009"}
+{"messageType": "command", "command": "CancelOrder", "payload": {"orderId": 223}, "correlationId": "cmd-002-0010", "reason": "customer request"}
+{"messageType": "command", "command": "UpdateInventory", "payload": {"sku": "X1-0011", "delta": 105}, "correlationId": "cmd-003-0011"}
+{"messageType": "query", "query": "GetOrderStatus", "parameters": {"orderId": 243}, "correlationId": "qry-001-0012"}
+{"messageType": "query", "query": "ListOrders", "parameters": {"customerId": 131, "limit": 140}, "correlationId": "qry-002-0013"}
+{"messageType": "event", "event": "OrderCreated", "data": {"orderId": 264, "customerId": 141}, "timestamp": "2024-01-01T10:00:00Z", "sequence": 141}
+{"messageType": "event", "event": "OrderShipped", "data": {"orderId": 274, "trackingNumber": "TRK123-0015"}, "timestamp": "2024-01-02T10:00:00Z", "sequence": 152}
+{"messageType": "event", "event": "InventoryUpdated", "data": {"sku": "X1-0016", "newQuantity": 255}, "timestamp": "2024-01-01T10:05:00Z", "sequence": 163}
+{"messageType": "command", "command": "CreateOrder", "payload": {"customerId": 171, "items": ["A-0017", "B-0017"]}, "correlationId": "cmd-001-0017"}
+{"messageType": "command", "command": "CancelOrder", "payload": {"orderId": 303}, "correlationId": "cmd-002-0018", "reason": "customer request"}
+{"messageType": "command", "command": "UpdateInventory", "payload": {"sku": "X1-0019", "delta": 185}, "correlationId": "cmd-003-0019"}
+{"messageType": "query", "query": "GetOrderStatus", "parameters": {"orderId": 323}, "correlationId": "qry-001-0020"}
+{"messageType": "query", "query": "ListOrders", "parameters": {"customerId": 211, "limit": 220}, "correlationId": "qry-002-0021"}
+{"messageType": "event", "event": "OrderCreated", "data": {"orderId": 344, "customerId": 221}, "timestamp": "2024-01-01T10:00:00Z", "sequence": 221}
+{"messageType": "event", "event": "OrderShipped", "data": {"orderId": 354, "trackingNumber": "TRK123-0023"}, "timestamp": "2024-01-02T10:00:00Z", "sequence": 232}
+{"messageType": "event", "event": "InventoryUpdated", "data": {"sku": "X1-0024", "newQuantity": 335}, "timestamp": "2024-01-01T10:05:00Z", "sequence": 243}
+{"messageType": "command", "command": "CreateOrder", "payload": {"customerId": 251, "items": ["A-0025", "B-0025"]}, "correlationId": "cmd-001-0025"}
+{"messageType": "command", "command": "CancelOrder", "payload": {"orderId": 383}, "correlationId": "cmd-002-0026", "reason": "customer request"}
+{"messageType": "command", "command": "UpdateInventory", "payload": {"sku": "X1-0027", "delta": 265}, "correlationId": "cmd-003-0027"}
+{"messageType": "query", "query": "GetOrderStatus", "parameters": {"orderId": 403}, "correlationId": "qry-001-0028"}
+{"messageType": "query", "query": "ListOrders", "parameters": {"customerId": 291, "limit": 300}, "correlationId": "qry-002-0029"}
+{"messageType": "event", "event": "OrderCreated", "data": {"orderId": 424, "customerId": 301}, "timestamp": "2024-01-01T10:00:00Z", "sequence": 301}
+{"messageType": "event", "event": "OrderShipped", "data": {"orderId": 434, "trackingNumber": "TRK123-0031"}, "timestamp": "2024-01-02T10:00:00Z", "sequence": 312}
+{"messageType": "event", "event": "InventoryUpdated", "data": {"sku": "X1-0032", "newQuantity": 415}, "timestamp": "2024-01-01T10:05:00Z", "sequence": 323}
+{"messageType": "command", "command": "CreateOrder", "payload": {"customerId": 331, "items": ["A-0033", "B-0033"]}, "correlationId": "cmd-001-0033"}
+{"messageType": "command", "command": "CancelOrder", "payload": {"orderId": 463}, "correlationId": "cmd-002-0034", "reason": "customer request"}
+{"messageType": "command", "command": "UpdateInventory", "payload": {"sku": "X1-0035", "delta": 345}, "correlationId": "cmd-003-0035"}
+{"messageType": "query", "query": "GetOrderStatus", "parameters": {"orderId": 483}, "correlationId": "qry-001-0036"}
+{"messageType": "query", "query": "ListOrders", "parameters": {"customerId": 371, "limit": 380}, "correlationId": "qry-002-0037"}
+{"messageType": "event", "event": "OrderCreated", "data": {"orderId": 504, "customerId": 381}, "timestamp": "2024-01-01T10:00:00Z", "sequence": 381}
+{"messageType": "event", "event": "OrderShipped", "data": {"orderId": 514, "trackingNumber": "TRK123-0039"}, "timestamp": "2024-01-02T10:00:00Z", "sequence": 392}
+{"messageType": "event", "event": "InventoryUpdated", "data": {"sku": "X1-0040", "newQuantity": 495}, "timestamp": "2024-01-01T10:05:00Z", "sequence": 403}
+{"messageType": "command", "command": "CreateOrder", "payload": {"customerId": 411, "items": ["A-0041", "B-0041"]}, "correlationId": "cmd-001-0041"}
+{"messageType": "command", "command": "CancelOrder", "payload": {"orderId": 543}, "correlationId": "cmd-002-0042", "reason": "customer request"}
+{"messageType": "command", "command": "UpdateInventory", "payload": {"sku": "X1-0043", "delta": 425}, "correlationId": "cmd-003-0043"}
+{"messageType": "query", "query": "GetOrderStatus", "parameters": {"orderId": 563}, "correlationId": "qry-001-0044"}
+{"messageType": "query", "query": "ListOrders", "parameters": {"customerId": 451, "limit": 460}, "correlationId": "qry-002-0045"}
+{"messageType": "event", "event": "OrderCreated", "data": {"orderId": 584, "customerId": 461}, "timestamp": "2024-01-01T10:00:00Z", "sequence": 461}
+{"messageType": "event", "event": "OrderShipped", "data": {"orderId": 594, "trackingNumber": "TRK123-0047"}, "timestamp": "2024-01-02T10:00:00Z", "sequence": 472}
+{"messageType": "event", "event": "InventoryUpdated", "data": {"sku": "X1-0048", "newQuantity": 575}, "timestamp": "2024-01-01T10:05:00Z", "sequence": 483}
+{"messageType": "command", "command": "CreateOrder", "payload": {"customerId": 491, "items": ["A-0049", "B-0049"]}, "correlationId": "cmd-001-0049"}
+{"messageType": "command", "command": "CancelOrder", "payload": {"orderId": 623}, "correlationId": "cmd-002-0050", "reason": "customer request"}
+{"messageType": "command", "command": "UpdateInventory", "payload": {"sku": "X1-0051", "delta": 505}, "correlationId": "cmd-003-0051"}
+{"messageType": "query", "query": "GetOrderStatus", "parameters": {"orderId": 643}, "correlationId": "qry-001-0052"}
+{"messageType": "query", "query": "ListOrders", "parameters": {"customerId": 531, "limit": 540}, "correlationId": "qry-002-0053"}
+{"messageType": "event", "event": "OrderCreated", "data": {"orderId": 664, "customerId": 541}, "timestamp": "2024-01-01T10:00:00Z", "sequence": 541}
+{"messageType": "event", "event": "OrderShipped", "data": {"orderId": 674, "trackingNumber": "TRK123-0055"}, "timestamp": "2024-01-02T10:00:00Z", "sequence": 552}
+{"messageType": "event", "event": "InventoryUpdated", "data": {"sku": "X1-0056", "newQuantity": 655}, "timestamp": "2024-01-01T10:05:00Z", "sequence": 563}
+{"messageType": "command", "command": "CreateOrder", "payload": {"customerId": 571, "items": ["A-0057", "B-0057"]}, "correlationId": "cmd-001-0057"}
+{"messageType": "command", "command": "CancelOrder", "payload": {"orderId": 703}, "correlationId": "cmd-002-0058", "reason": "customer request"}
+{"messageType": "command", "command": "UpdateInventory", "payload": {"sku": "X1-0059", "delta": 585}, "correlationId": "cmd-003-0059"}
+{"messageType": "query", "query": "GetOrderStatus", "parameters": {"orderId": 723}, "correlationId": "qry-001-0060"}
+{"messageType": "query", "query": "ListOrders", "parameters": {"customerId": 611, "limit": 620}, "correlationId": "qry-002-0061"}
+{"messageType": "event", "event": "OrderCreated", "data": {"orderId": 744, "customerId": 621}, "timestamp": "2024-01-01T10:00:00Z", "sequence": 621}
+{"messageType": "event", "event": "OrderShipped", "data": {"orderId": 754, "trackingNumber": "TRK123-0063"}, "timestamp": "2024-01-02T10:00:00Z", "sequence": 632}
+{"messageType": "event", "event": "InventoryUpdated", "data": {"sku": "X1-0064", "newQuantity": 735}, "timestamp": "2024-01-01T10:05:00Z", "sequence": 643}
+{"messageType": "command", "command": "CreateOrder", "payload": {"customerId": 651, "items": ["A-0065", "B-0065"]}, "correlationId": "cmd-001-0065"}
+{"messageType": "command", "command": "CancelOrder", "payload": {"orderId": 783}, "correlationId": "cmd-002-0066", "reason": "customer request"}
+{"messageType": "command", "command": "UpdateInventory", "payload": {"sku": "X1-0067", "delta": 665}, "correlationId": "cmd-003-0067"}
+{"messageType": "query", "query": "GetOrderStatus", "parameters": {"orderId": 803}, "correlationId": "qry-001-0068"}
+{"messageType": "query", "query": "ListOrders", "parameters": {"customerId": 691, "limit": 700}, "correlationId": "qry-002-0069"}
+{"messageType": "event", "event": "OrderCreated", "data": {"orderId": 824, "customerId": 701}, "timestamp": "2024-01-01T10:00:00Z", "sequence": 701}
+{"messageType": "event", "event": "OrderShipped", "data": {"orderId": 834, "trackingNumber": "TRK123-0071"}, "timestamp": "2024-01-02T10:00:00Z", "sequence": 712}
+{"messageType": "event", "event": "InventoryUpdated", "data": {"sku": "X1-0072", "newQuantity": 815}, "timestamp": "2024-01-01T10:05:00Z", "sequence": 723}
+{"messageType": "command", "command": "CreateOrder", "payload": {"customerId": 731, "items": ["A-0073", "B-0073"]}, "correlationId": "cmd-001-0073"}
+{"messageType": "command", "command": "CancelOrder", "payload": {"orderId": 863}, "correlationId": "cmd-002-0074", "reason": "customer request"}
+{"messageType": "command", "command": "UpdateInventory", "payload": {"sku": "X1-0075", "delta": 745}, "correlationId": "cmd-003-0075"}
+{"messageType": "query", "query": "GetOrderStatus", "parameters": {"orderId": 883}, "correlationId": "qry-001-0076"}
+{"messageType": "query", "query": "ListOrders", "parameters": {"customerId": 771, "limit": 780}, "correlationId": "qry-002-0077"}
+{"messageType": "event", "event": "OrderCreated", "data": {"orderId": 904, "customerId": 781}, "timestamp": "2024-01-01T10:00:00Z", "sequence": 781}
+{"messageType": "event", "event": "OrderShipped", "data": {"orderId": 914, "trackingNumber": "TRK123-0079"}, "timestamp": "2024-01-02T10:00:00Z", "sequence": 792}
+{"messageType": "event", "event": "InventoryUpdated", "data": {"sku": "X1-0080", "newQuantity": 895}, "timestamp": "2024-01-01T10:05:00Z", "sequence": 803}
+{"messageType": "command", "command": "CreateOrder", "payload": {"customerId": 811, "items": ["A-0081", "B-0081"]}, "correlationId": "cmd-001-0081"}
+{"messageType": "command", "command": "CancelOrder", "payload": {"orderId": 943}, "correlationId": "cmd-002-0082", "reason": "customer request"}
+{"messageType": "command", "command": "UpdateInventory", "payload": {"sku": "X1-0083", "delta": 825}, "correlationId": "cmd-003-0083"}
+{"messageType": "query", "query": "GetOrderStatus", "parameters": {"orderId": 963}, "correlationId": "qry-001-0084"}
+{"messageType": "query", "query": "ListOrders", "parameters": {"customerId": 851, "limit": 860}, "correlationId": "qry-002-0085"}
+{"messageType": "event", "event": "OrderCreated", "data": {"orderId": 984, "customerId": 861}, "timestamp": "2024-01-01T10:00:00Z", "sequence": 861}
+{"messageType": "event", "event": "OrderShipped", "data": {"orderId": 994, "trackingNumber": "TRK123-0087"}, "timestamp": "2024-01-02T10:00:00Z", "sequence": 872}
+{"messageType": "event", "event": "InventoryUpdated", "data": {"sku": "X1-0088", "newQuantity": 975}, "timestamp": "2024-01-01T10:05:00Z", "sequence": 883}
+{"messageType": "command", "command": "CreateOrder", "payload": {"customerId": 891, "items": ["A-0089", "B-0089"]}, "correlationId": "cmd-001-0089"}
+{"messageType": "command", "command": "CancelOrder", "payload": {"orderId": 1023}, "correlationId": "cmd-002-0090", "reason": "customer request"}
+{"messageType": "command", "command": "UpdateInventory", "payload": {"sku": "X1-0091", "delta": 905}, "correlationId": "cmd-003-0091"}
+{"messageType": "query", "query": "GetOrderStatus", "parameters": {"orderId": 1043}, "correlationId": "qry-001-0092"}
+{"messageType": "query", "query": "ListOrders", "parameters": {"customerId": 931, "limit": 940}, "correlationId": "qry-002-0093"}
+{"messageType": "event", "event": "OrderCreated", "data": {"orderId": 1064, "customerId": 941}, "timestamp": "2024-01-01T10:00:00Z", "sequence": 941}
+{"messageType": "event", "event": "OrderShipped", "data": {"orderId": 1074, "trackingNumber": "TRK123-0095"}, "timestamp": "2024-01-02T10:00:00Z", "sequence": 952}
+{"messageType": "event", "event": "InventoryUpdated", "data": {"sku": "X1-0096", "newQuantity": 1055}, "timestamp": "2024-01-01T10:05:00Z", "sequence": 963}
+{"messageType": "command", "command": "CreateOrder", "payload": {"customerId": 971, "items": ["A-0097", "B-0097"]}, "correlationId": "cmd-001-0097"}
+{"messageType": "command", "command": "CancelOrder", "payload": {"orderId": 1103}, "correlationId": "cmd-002-0098", "reason": "customer request"}
+{"messageType": "command", "command": "UpdateInventory", "payload": {"sku": "X1-0099", "delta": 985}, "correlationId": "cmd-003-0099"}
+{"messageType": "query", "query": "GetOrderStatus", "parameters": {"orderId": 1123}, "correlationId": "qry-001-0100"}
+{"messageType": "query", "query": "ListOrders", "parameters": {"customerId": 1011, "limit": 1020}, "correlationId": "qry-002-0101"}
+{"messageType": "event", "event": "OrderCreated", "data": {"orderId": 1144, "customerId": 1021}, "timestamp": "2024-01-01T10:00:00Z", "sequence": 1021}
+{"messageType": "event", "event": "OrderShipped", "data": {"orderId": 1154, "trackingNumber": "TRK123-0103"}, "timestamp": "2024-01-02T10:00:00Z", "sequence": 1032}
+{"messageType": "event", "event": "InventoryUpdated", "data": {"sku": "X1-0104", "newQuantity": 1135}, "timestamp": "2024-01-01T10:05:00Z", "sequence": 1043}
+{"messageType": "command", "command": "CreateOrder", "payload": {"customerId": 1051, "items": ["A-0105", "B-0105"]}, "correlationId": "cmd-001-0105"}
+{"messageType": "command", "command": "CancelOrder", "payload": {"orderId": 1183}, "correlationId": "cmd-002-0106", "reason": "customer request"}
+{"messageType": "command", "command": "UpdateInventory", "payload": {"sku": "X1-0107", "delta": 1065}, "correlationId": "cmd-003-0107"}
+{"messageType": "query", "query": "GetOrderStatus", "parameters": {"orderId": 1203}, "correlationId": "qry-001-0108"}
+{"messageType": "query", "query": "ListOrders", "parameters": {"customerId": 1091, "limit": 1100}, "correlationId": "qry-002-0109"}
+{"messageType": "event", "event": "OrderCreated", "data": {"orderId": 1224, "customerId": 1101}, "timestamp": "2024-01-01T10:00:00Z", "sequence": 1101}
+{"messageType": "event", "event": "OrderShipped", "data": {"orderId": 1234, "trackingNumber": "TRK123-0111"}, "timestamp": "2024-01-02T10:00:00Z", "sequence": 1112}
+{"messageType": "event", "event": "InventoryUpdated", "data": {"sku": "X1-0112", "newQuantity": 1215}, "timestamp": "2024-01-01T10:05:00Z", "sequence": 1123}
+{"messageType": "command", "command": "CreateOrder", "payload": {"customerId": 1131, "items": ["A-0113", "B-0113"]}, "correlationId": "cmd-001-0113"}
+{"messageType": "command", "command": "CancelOrder", "payload": {"orderId": 1263}, "correlationId": "cmd-002-0114", "reason": "customer request"}
+{"messageType": "command", "command": "UpdateInventory", "payload": {"sku": "X1-0115", "delta": 1145}, "correlationId": "cmd-003-0115"}
+{"messageType": "query", "query": "GetOrderStatus", "parameters": {"orderId": 1283}, "correlationId": "qry-001-0116"}
+{"messageType": "query", "query": "ListOrders", "parameters": {"customerId": 1171, "limit": 1180}, "correlationId": "qry-002-0117"}
+{"messageType": "event", "event": "OrderCreated", "data": {"orderId": 1304, "customerId": 1181}, "timestamp": "2024-01-01T10:00:00Z", "sequence": 1181}
+{"messageType": "event", "event": "OrderShipped", "data": {"orderId": 1314, "trackingNumber": "TRK123-0119"}, "timestamp": "2024-01-02T10:00:00Z", "sequence": 1192}
+{"messageType": "event", "event": "InventoryUpdated", "data": {"sku": "X1-0120", "newQuantity": 1295}, "timestamp": "2024-01-01T10:05:00Z", "sequence": 1203}
+{"messageType": "command", "command": "CreateOrder", "payload": {"customerId": 1211, "items": ["A-0121", "B-0121"]}, "correlationId": "cmd-001-0121"}
+{"messageType": "command", "command": "CancelOrder", "payload": {"orderId": 1343}, "correlationId": "cmd-002-0122", "reason": "customer request"}
+{"messageType": "command", "command": "UpdateInventory", "payload": {"sku": "X1-0123", "delta": 1225}, "correlationId": "cmd-003-0123"}
+{"messageType": "query", "query": "GetOrderStatus", "parameters": {"orderId": 1363}, "correlationId": "qry-001-0124"}
+{"messageType": "query", "query": "ListOrders", "parameters": {"customerId": 1251, "limit": 1260}, "correlationId": "qry-002-0125"}
+{"messageType": "event", "event": "OrderCreated", "data": {"orderId": 1384, "customerId": 1261}, "timestamp": "2024-01-01T10:00:00Z", "sequence": 1261}
+{"messageType": "event", "event": "OrderShipped", "data": {"orderId": 1394, "trackingNumber": "TRK123-0127"}, "timestamp": "2024-01-02T10:00:00Z", "sequence": 1272}
+{"messageType": "event", "event": "InventoryUpdated", "data": {"sku": "X1-0128", "newQuantity": 1375}, "timestamp": "2024-01-01T10:05:00Z", "sequence": 1283}
+{"messageType": "command", "command": "CreateOrder", "payload": {"customerId": 1291, "items": ["A-0129", "B-0129"]}, "correlationId": "cmd-001-0129"}
+{"messageType": "command", "command": "CancelOrder", "payload": {"orderId": 1423}, "correlationId": "cmd-002-0130", "reason": "customer request"}
+{"messageType": "command", "command": "UpdateInventory", "payload": {"sku": "X1-0131", "delta": 1305}, "correlationId": "cmd-003-0131"}
+{"messageType": "query", "query": "GetOrderStatus", "parameters": {"orderId": 1443}, "correlationId": "qry-001-0132"}
+{"messageType": "query", "query": "ListOrders", "parameters": {"customerId": 1331, "limit": 1340}, "correlationId": "qry-002-0133"}
+{"messageType": "event", "event": "OrderCreated", "data": {"orderId": 1464, "customerId": 1341}, "timestamp": "2024-01-01T10:00:00Z", "sequence": 1341}
+{"messageType": "event", "event": "OrderShipped", "data": {"orderId": 1474, "trackingNumber": "TRK123-0135"}, "timestamp": "2024-01-02T10:00:00Z", "sequence": 1352}
+{"messageType": "event", "event": "InventoryUpdated", "data": {"sku": "X1-0136", "newQuantity": 1455}, "timestamp": "2024-01-01T10:05:00Z", "sequence": 1363}
+{"messageType": "command", "command": "CreateOrder", "payload": {"customerId": 1371, "items": ["A-0137", "B-0137"]}, "correlationId": "cmd-001-0137"}
+{"messageType": "command", "command": "CancelOrder", "payload": {"orderId": 1503}, "correlationId": "cmd-002-0138", "reason": "customer request"}
+{"messageType": "command", "command": "UpdateInventory", "payload": {"sku": "X1-0139", "delta": 1385}, "correlationId": "cmd-003-0139"}
+{"messageType": "query", "query": "GetOrderStatus", "parameters": {"orderId": 1523}, "correlationId": "qry-001-0140"}
+{"messageType": "query", "query": "ListOrders", "parameters": {"customerId": 1411, "limit": 1420}, "correlationId": "qry-002-0141"}
+{"messageType": "event", "event": "OrderCreated", "data": {"orderId": 1544, "customerId": 1421}, "timestamp": "2024-01-01T10:00:00Z", "sequence": 1421}
+{"messageType": "event", "event": "OrderShipped", "data": {"orderId": 1554, "trackingNumber": "TRK123-0143"}, "timestamp": "2024-01-02T10:00:00Z", "sequence": 1432}
+{"messageType": "event", "event": "InventoryUpdated", "data": {"sku": "X1-0144", "newQuantity": 1535}, "timestamp": "2024-01-01T10:05:00Z", "sequence": 1443}
+{"messageType": "command", "command": "CreateOrder", "payload": {"customerId": 1451, "items": ["A-0145", "B-0145"]}, "correlationId": "cmd-001-0145"}
+{"messageType": "command", "command": "CancelOrder", "payload": {"orderId": 1583}, "correlationId": "cmd-002-0146", "reason": "customer request"}
+{"messageType": "command", "command": "UpdateInventory", "payload": {"sku": "X1-0147", "delta": 1465}, "correlationId": "cmd-003-0147"}
+{"messageType": "query", "query": "GetOrderStatus", "parameters": {"orderId": 1603}, "correlationId": "qry-001-0148"}
+{"messageType": "query", "query": "ListOrders", "parameters": {"customerId": 1491, "limit": 1500}, "correlationId": "qry-002-0149"}
+{"messageType": "event", "event": "OrderCreated", "data": {"orderId": 1624, "customerId": 1501}, "timestamp": "2024-01-01T10:00:00Z", "sequence": 1501}
+{"messageType": "event", "event": "OrderShipped", "data": {"orderId": 1634, "trackingNumber": "TRK123-0151"}, "timestamp": "2024-01-02T10:00:00Z", "sequence": 1512}
+{"messageType": "event", "event": "InventoryUpdated", "data": {"sku": "X1-0152", "newQuantity": 1615}, "timestamp": "2024-01-01T10:05:00Z", "sequence": 1523}
+{"messageType": "command", "command": "CreateOrder", "payload": {"customerId": 1531, "items": ["A-0153", "B-0153"]}, "correlationId": "cmd-001-0153"}
+{"messageType": "command", "command": "CancelOrder", "payload": {"orderId": 1663}, "correlationId": "cmd-002-0154", "reason": "customer request"}
+{"messageType": "command", "command": "UpdateInventory", "payload": {"sku": "X1-0155", "delta": 1545}, "correlationId": "cmd-003-0155"}
+{"messageType": "query", "query": "GetOrderStatus", "parameters": {"orderId": 1683}, "correlationId": "qry-001-0156"}
+{"messageType": "query", "query": "ListOrders", "parameters": {"customerId": 1571, "limit": 1580}, "correlationId": "qry-002-0157"}
+{"messageType": "event", "event": "OrderCreated", "data": {"orderId": 1704, "customerId": 1581}, "timestamp": "2024-01-01T10:00:00Z", "sequence": 1581}
+{"messageType": "event", "event": "OrderShipped", "data": {"orderId": 1714, "trackingNumber": "TRK123-0159"}, "timestamp": "2024-01-02T10:00:00Z", "sequence": 1592}
+{"messageType": "event", "event": "InventoryUpdated", "data": {"sku": "X1-0160", "newQuantity": 1695}, "timestamp": "2024-01-01T10:05:00Z", "sequence": 1603}
+{"messageType": "command", "command": "CreateOrder", "payload": {"customerId": 1611, "items": ["A-0161", "B-0161"]}, "correlationId": "cmd-001-0161"}
+{"messageType": "command", "command": "CancelOrder", "payload": {"orderId": 1743}, "correlationId": "cmd-002-0162", "reason": "customer request"}
+{"messageType": "command", "command": "UpdateInventory", "payload": {"sku": "X1-0163", "delta": 1625}, "correlationId": "cmd-003-0163"}
+{"messageType": "query", "query": "GetOrderStatus", "parameters": {"orderId": 1763}, "correlationId": "qry-001-0164"}
+{"messageType": "query", "query": "ListOrders", "parameters": {"customerId": 1651, "limit": 1660}, "correlationId": "qry-002-0165"}
+{"messageType": "event", "event": "OrderCreated", "data": {"orderId": 1784, "customerId": 1661}, "timestamp": "2024-01-01T10:00:00Z", "sequence": 1661}
+{"messageType": "event", "event": "OrderShipped", "data": {"orderId": 1794, "trackingNumber": "TRK123-0167"}, "timestamp": "2024-01-02T10:00:00Z", "sequence": 1672}
+{"messageType": "event", "event": "InventoryUpdated", "data": {"sku": "X1-0168", "newQuantity": 1775}, "timestamp": "2024-01-01T10:05:00Z", "sequence": 1683}
+{"messageType": "command", "command": "CreateOrder", "payload": {"customerId": 1691, "items": ["A-0169", "B-0169"]}, "correlationId": "cmd-001-0169"}
+{"messageType": "command", "command": "CancelOrder", "payload": {"orderId": 1823}, "correlationId": "cmd-002-0170", "reason": "customer request"}
+{"messageType": "command", "command": "UpdateInventory", "payload": {"sku": "X1-0171", "delta": 1705}, "correlationId": "cmd-003-0171"}
+{"messageType": "query", "query": "GetOrderStatus", "parameters": {"orderId": 1843}, "correlationId": "qry-001-0172"}
+{"messageType": "query", "query": "ListOrders", "parameters": {"customerId": 1731, "limit": 1740}, "correlationId": "qry-002-0173"}
+{"messageType": "event", "event": "OrderCreated", "data": {"orderId": 1864, "customerId": 1741}, "timestamp": "2024-01-01T10:00:00Z", "sequence": 1741}
+{"messageType": "event", "event": "OrderShipped", "data": {"orderId": 1874, "trackingNumber": "TRK123-0175"}, "timestamp": "2024-01-02T10:00:00Z", "sequence": 1752}
+{"messageType": "event", "event": "InventoryUpdated", "data": {"sku": "X1-0176", "newQuantity": 1855}, "timestamp": "2024-01-01T10:05:00Z", "sequence": 1763}
+{"messageType": "command", "command": "CreateOrder", "payload": {"customerId": 1771, "items": ["A-0177", "B-0177"]}, "correlationId": "cmd-001-0177"}
+{"messageType": "command", "command": "CancelOrder", "payload": {"orderId": 1903}, "correlationId": "cmd-002-0178", "reason": "customer request"}
+{"messageType": "command", "command": "UpdateInventory", "payload": {"sku": "X1-0179", "delta": 1785}, "correlationId": "cmd-003-0179"}
+{"messageType": "query", "query": "GetOrderStatus", "parameters": {"orderId": 1923}, "correlationId": "qry-001-0180"}
+{"messageType": "query", "query": "ListOrders", "parameters": {"customerId": 1811, "limit": 1820}, "correlationId": "qry-002-0181"}
+{"messageType": "event", "event": "OrderCreated", "data": {"orderId": 1944, "customerId": 1821}, "timestamp": "2024-01-01T10:00:00Z", "sequence": 1821}
+{"messageType": "event", "event": "OrderShipped", "data": {"orderId": 1954, "trackingNumber": "TRK123-0183"}, "timestamp": "2024-01-02T10:00:00Z", "sequence": 1832}
+{"messageType": "event", "event": "InventoryUpdated", "data": {"sku": "X1-0184", "newQuantity": 1935}, "timestamp": "2024-01-01T10:05:00Z", "sequence": 1843}
+{"messageType": "command", "command": "CreateOrder", "payload": {"customerId": 1851, "items": ["A-0185", "B-0185"]}, "correlationId": "cmd-001-0185"}
+{"messageType": "command", "command": "CancelOrder", "payload": {"orderId": 1983}, "correlationId": "cmd-002-0186", "reason": "customer request"}
+{"messageType": "command", "command": "UpdateInventory", "payload": {"sku": "X1-0187", "delta": 1865}, "correlationId": "cmd-003-0187"}
+{"messageType": "query", "query": "GetOrderStatus", "parameters": {"orderId": 2003}, "correlationId": "qry-001-0188"}
+{"messageType": "query", "query": "ListOrders", "parameters": {"customerId": 1891, "limit": 1900}, "correlationId": "qry-002-0189"}
+{"messageType": "event", "event": "OrderCreated", "data": {"orderId": 2024, "customerId": 1901}, "timestamp": "2024-01-01T10:00:00Z", "sequence": 1901}
+{"messageType": "event", "event": "OrderShipped", "data": {"orderId": 2034, "trackingNumber": "TRK123-0191"}, "timestamp": "2024-01-02T10:00:00Z", "sequence": 1912}
+{"messageType": "event", "event": "InventoryUpdated", "data": {"sku": "X1-0192", "newQuantity": 2015}, "timestamp": "2024-01-01T10:05:00Z", "sequence": 1923}
+{"messageType": "command", "command": "CreateOrder", "payload": {"customerId": 1931, "items": ["A-0193", "B-0193"]}, "correlationId": "cmd-001-0193"}
+{"messageType": "command", "command": "CancelOrder", "payload": {"orderId": 2063}, "correlationId": "cmd-002-0194", "reason": "customer request"}
+{"messageType": "command", "command": "UpdateInventory", "payload": {"sku": "X1-0195", "delta": 1945}, "correlationId": "cmd-003-0195"}
+{"messageType": "query", "query": "GetOrderStatus", "parameters": {"orderId": 2083}, "correlationId": "qry-001-0196"}
+{"messageType": "query", "query": "ListOrders", "parameters": {"customerId": 1971, "limit": 1980}, "correlationId": "qry-002-0197"}
+{"messageType": "event", "event": "OrderCreated", "data": {"orderId": 2104, "customerId": 1981}, "timestamp": "2024-01-01T10:00:00Z", "sequence": 1981}
+{"messageType": "event", "event": "OrderShipped", "data": {"orderId": 2114, "trackingNumber": "TRK123-0199"}, "timestamp": "2024-01-02T10:00:00Z", "sequence": 1992}
+{"messageType": "event", "event": "InventoryUpdated", "data": {"sku": "X1-0200", "newQuantity": 2095}, "timestamp": "2024-01-01T10:05:00Z", "sequence": 2003}

@@ -1,0 +1,242 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "choice",
+  "$extends": "#/definitions/DocumentBase",
+  "selector": "componentType",
+  "choices": {
+    "parameter": {
+      "type": {
+        "$ref": "#/definitions/parameter"
+      }
+    },
+    "requestBody": {
+      "type": {
+        "$ref": "#/definitions/requestBody"
+      }
+    },
+    "response": {
+      "type": {
+        "$ref": "#/definitions/response"
+      }
+    },
+    "schema": {
+      "type": {
+        "$ref": "#/definitions/schema"
+      }
+    },
+    "securityScheme": {
+      "type": {
+        "$ref": "#/definitions/securityScheme"
+      }
+    }
+  },
+  "definitions": {
+    "DocumentBase": {
+      "abstract": true,
+      "type": "object",
+      "name": "DocumentBase",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "componentType": {
+          "type": "string",
+          "enum": [
+            "parameter",
+            "requestBody",
+            "response",
+            "schema",
+            "securityScheme"
+          ]
+        }
+      },
+      "required": [
+        "name"
+      ]
+    },
+    "parameter": {
+      "type": "object",
+      "name": "parameter",
+      "properties": {
+        "in": {
+          "type": "string",
+          "enum": [
+            "path",
+            "query"
+          ]
+        },
+        "required": {
+          "type": "boolean"
+        },
+        "schema": {
+          "type": "object",
+          "name": "parameter_schema",
+          "properties": {
+            "default": {
+              "type": "integer"
+            },
+            "type": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "type"
+          ]
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "in",
+        "required",
+        "schema"
+      ]
+    },
+    "requestBody": {
+      "type": "object",
+      "name": "requestBody",
+      "properties": {
+        "content": {
+          "type": "object",
+          "name": "requestBody_content",
+          "properties": {
+            "application_json": {
+              "type": "object",
+              "name": "requestBody_content_application_json",
+              "properties": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "schema"
+              ],
+              "altnames": {
+                "json": "application/json"
+              }
+            }
+          },
+          "required": [
+            "application_json"
+          ]
+        },
+        "required": {
+          "type": "boolean"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "content",
+        "required"
+      ]
+    },
+    "response": {
+      "type": "object",
+      "name": "response",
+      "properties": {
+        "content": {
+          "type": "object",
+          "name": "response_content",
+          "properties": {
+            "application_json": {
+              "type": "object",
+              "name": "response_content_application_json",
+              "properties": {
+                "schema": {
+                  "type": "string",
+                  "enum": [
+                    "Error",
+                    "Result"
+                  ]
+                }
+              },
+              "required": [
+                "schema"
+              ],
+              "altnames": {
+                "json": "application/json"
+              }
+            }
+          },
+          "required": [
+            "application_json"
+          ]
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "content",
+        "description"
+      ]
+    },
+    "schema": {
+      "type": "object",
+      "name": "schema",
+      "properties": {
+        "properties": {
+          "type": "object",
+          "name": "schema_properties",
+          "properties": {
+            "id": {
+              "type": "string"
+            },
+            "name": {
+              "type": "string"
+            },
+            "orderId": {
+              "type": "string"
+            },
+            "total": {
+              "type": "string"
+            }
+          }
+        },
+        "required": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "id",
+              "orderId",
+              "total"
+            ]
+          }
+        },
+        "type": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "properties",
+        "required",
+        "type"
+      ]
+    },
+    "securityScheme": {
+      "type": "object",
+      "name": "securityScheme",
+      "properties": {
+        "bearerFormat": {
+          "type": "string"
+        },
+        "scheme": {
+          "type": "string"
+        },
+        "type": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "bearerFormat",
+        "scheme",
+        "type"
+      ]
+    }
+  }
+}

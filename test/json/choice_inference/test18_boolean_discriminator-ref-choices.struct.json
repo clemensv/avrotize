@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "$root": "#/definitions/DocumentValue",
+  "definitions": {
+    "false": {
+      "type": "object",
+      "name": "false",
+      "properties": {
+        "active": {
+          "type": "boolean",
+          "enum": [
+            false
+          ]
+        },
+        "discontinuedDate": {
+          "type": "date"
+        },
+        "name": {
+          "type": "string"
+        },
+        "reason": {
+          "type": "string"
+        },
+        "replacedBy": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "active",
+        "discontinuedDate",
+        "name"
+      ]
+    },
+    "true": {
+      "type": "object",
+      "name": "true",
+      "properties": {
+        "active": {
+          "type": "boolean",
+          "enum": [
+            true
+          ]
+        },
+        "lastSold": {
+          "type": "date"
+        },
+        "name": {
+          "type": "string"
+        },
+        "price": {
+          "type": "double"
+        },
+        "stock": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "active",
+        "name",
+        "price",
+        "stock"
+      ]
+    },
+    "DocumentValue": {
+      "type": [
+        {
+          "$ref": "#/definitions/false"
+        },
+        {
+          "$ref": "#/definitions/true"
+        }
+      ]
+    }
+  }
+}

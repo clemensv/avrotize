@@ -1,0 +1,98 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "event": {
+      "type": "choice",
+      "name": "Document_event",
+      "$extends": "#/definitions/Document_eventBase",
+      "selector": "_type",
+      "choices": {
+        "foul": {
+          "type": {
+            "$ref": "#/definitions/foul"
+          }
+        },
+        "play": {
+          "type": {
+            "$ref": "#/definitions/play"
+          }
+        }
+      }
+    },
+    "id": {
+      "type": "integer"
+    }
+  },
+  "required": [
+    "event",
+    "id"
+  ],
+  "definitions": {
+    "Document_eventBase": {
+      "abstract": true,
+      "type": "object",
+      "name": "Document_eventBase",
+      "properties": {
+        "_type": {
+          "type": "string"
+        }
+      }
+    },
+    "foul": {
+      "type": "object",
+      "name": "foul",
+      "properties": {
+        "foul": {
+          "type": "object",
+          "name": "foul_foul",
+          "properties": {
+            "severity": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "severity"
+          ]
+        }
+      },
+      "$extends": "#/definitions/Document_eventBase",
+      "required": [
+        "foul"
+      ]
+    },
+    "play": {
+      "type": "object",
+      "name": "play",
+      "properties": {
+        "play": {
+          "type": "object",
+          "name": "play_play",
+          "properties": {
+            "_subtype": {
+              "type": "string"
+            },
+            "destination": {
+              "type": "string"
+            },
+            "result": {
+              "type": "string"
+            },
+            "target": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "_subtype"
+          ]
+        }
+      },
+      "$extends": "#/definitions/Document_eventBase",
+      "required": [
+        "play"
+      ]
+    }
+  }
+}

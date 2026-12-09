@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "attempt": {
+      "type": "integer"
+    },
+    "duration_ms": {
+      "type": "integer"
+    },
+    "error": {
+      "type": "object",
+      "name": "Document_error",
+      "properties": {
+        "code": {
+          "type": "string",
+          "enum": [
+            "E001",
+            "E999"
+          ]
+        },
+        "stack": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "code"
+      ]
+    },
+    "fatal": {
+      "type": "boolean"
+    },
+    "host": {
+      "type": "string"
+    },
+    "key": {
+      "type": "string"
+    },
+    "level": {
+      "type": "string",
+      "enum": [
+        "debug",
+        "error",
+        "info",
+        "warn"
+      ]
+    },
+    "max": {
+      "type": "integer"
+    },
+    "method": {
+      "type": "string"
+    },
+    "msg": {
+      "type": "string"
+    },
+    "path": {
+      "type": "string"
+    },
+    "pid": {
+      "type": "integer"
+    },
+    "query": {
+      "type": "string"
+    },
+    "ttl": {
+      "type": "integer"
+    }
+  },
+  "required": [
+    "level",
+    "msg",
+    "pid"
+  ]
+}

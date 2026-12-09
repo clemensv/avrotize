@@ -1,0 +1,134 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "data": {
+      "type": "choice",
+      "name": "Document_data",
+      "$extends": "#/definitions/Document_dataBase",
+      "selector": "kind",
+      "choices": {
+        "order": {
+          "type": {
+            "$ref": "#/definitions/order"
+          }
+        },
+        "payment": {
+          "type": {
+            "$ref": "#/definitions/payment"
+          }
+        },
+        "user": {
+          "type": {
+            "$ref": "#/definitions/user"
+          }
+        }
+      }
+    },
+    "id": {
+      "type": "string"
+    },
+    "source": {
+      "type": "string"
+    },
+    "specversion": {
+      "type": "string"
+    },
+    "type": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "data",
+    "id",
+    "source",
+    "specversion",
+    "type"
+  ],
+  "definitions": {
+    "Document_dataBase": {
+      "abstract": true,
+      "type": "object",
+      "name": "Document_dataBase",
+      "properties": {
+        "kind": {
+          "type": "string"
+        }
+      }
+    },
+    "order": {
+      "type": "object",
+      "name": "order",
+      "properties": {
+        "discount": {
+          "type": "integer"
+        },
+        "items": {
+          "type": "integer"
+        },
+        "orderId": {
+          "type": "integer"
+        },
+        "total": {
+          "type": "double"
+        }
+      },
+      "$extends": "#/definitions/Document_dataBase",
+      "required": [
+        "items",
+        "orderId",
+        "total"
+      ]
+    },
+    "payment": {
+      "type": "object",
+      "name": "payment",
+      "properties": {
+        "amount": {
+          "type": "double"
+        },
+        "method": {
+          "type": "string"
+        },
+        "paymentId": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/Document_dataBase",
+      "required": [
+        "amount",
+        "method",
+        "paymentId"
+      ]
+    },
+    "user": {
+      "type": "object",
+      "name": "user",
+      "properties": {
+        "email": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "userId": {
+          "type": "integer"
+        },
+        "verified": {
+          "type": "boolean"
+        }
+      },
+      "$extends": "#/definitions/Document_dataBase",
+      "required": [
+        "email",
+        "name",
+        "userId"
+      ]
+    }
+  }
+}

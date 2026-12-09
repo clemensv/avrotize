@@ -5,3 +5,196 @@
 {"op": "d", "table": "users", "before": {"id": 2, "name": "Bob"}, "after": null, "ts_ms": 1704067204000}
 {"op": "r", "table": "users", "before": null, "after": {"id": 1, "name": "Alicia"}, "ts_ms": 1704067205000}
 {"op": "t", "table": "orders", "before": null, "after": null, "ts_ms": 1704067206000}
+{"op": "c", "table": "users", "before": null, "after": {"id": 81, "name": "Alice-0008"}, "ts_ms": 1704067200080}
+{"op": "c", "table": "users", "before": null, "after": {"id": 92, "name": "Bob-0009"}, "ts_ms": 1704067201090, "source": {"connector": "mysql"}}
+{"op": "u", "table": "users", "before": {"id": 101, "name": "Alice-0010"}, "after": {"id": 101, "name": "Alicia-0010"}, "ts_ms": 1704067202100}
+{"op": "u", "table": "orders", "before": {"id": 210, "status": "pending"}, "after": {"id": 210, "status": "confirmed"}, "ts_ms": 1704067203110}
+{"op": "d", "table": "users", "before": {"id": 122, "name": "Bob-0012"}, "after": null, "ts_ms": 1704067204120}
+{"op": "r", "table": "users", "before": null, "after": {"id": 131, "name": "Alicia-0013"}, "ts_ms": 1704067205130}
+{"op": "t", "table": "orders", "before": null, "after": null, "ts_ms": 1704067206140}
+{"op": "c", "table": "users", "before": null, "after": {"id": 151, "name": "Alice-0015"}, "ts_ms": 1704067200150}
+{"op": "c", "table": "users", "before": null, "after": {"id": 162, "name": "Bob-0016"}, "ts_ms": 1704067201160, "source": {"connector": "mysql"}}
+{"op": "u", "table": "users", "before": {"id": 171, "name": "Alice-0017"}, "after": {"id": 171, "name": "Alicia-0017"}, "ts_ms": 1704067202170}
+{"op": "u", "table": "orders", "before": {"id": 280, "status": "pending"}, "after": {"id": 280, "status": "confirmed"}, "ts_ms": 1704067203180}
+{"op": "d", "table": "users", "before": {"id": 192, "name": "Bob-0019"}, "after": null, "ts_ms": 1704067204190}
+{"op": "r", "table": "users", "before": null, "after": {"id": 201, "name": "Alicia-0020"}, "ts_ms": 1704067205200}
+{"op": "t", "table": "orders", "before": null, "after": null, "ts_ms": 1704067206210}
+{"op": "c", "table": "users", "before": null, "after": {"id": 221, "name": "Alice-0022"}, "ts_ms": 1704067200220}
+{"op": "c", "table": "users", "before": null, "after": {"id": 232, "name": "Bob-0023"}, "ts_ms": 1704067201230, "source": {"connector": "mysql"}}
+{"op": "u", "table": "users", "before": {"id": 241, "name": "Alice-0024"}, "after": {"id": 241, "name": "Alicia-0024"}, "ts_ms": 1704067202240}
+{"op": "u", "table": "orders", "before": {"id": 350, "status": "pending"}, "after": {"id": 350, "status": "confirmed"}, "ts_ms": 1704067203250}
+{"op": "d", "table": "users", "before": {"id": 262, "name": "Bob-0026"}, "after": null, "ts_ms": 1704067204260}
+{"op": "r", "table": "users", "before": null, "after": {"id": 271, "name": "Alicia-0027"}, "ts_ms": 1704067205270}
+{"op": "t", "table": "orders", "before": null, "after": null, "ts_ms": 1704067206280}
+{"op": "c", "table": "users", "before": null, "after": {"id": 291, "name": "Alice-0029"}, "ts_ms": 1704067200290}
+{"op": "c", "table": "users", "before": null, "after": {"id": 302, "name": "Bob-0030"}, "ts_ms": 1704067201300, "source": {"connector": "mysql"}}
+{"op": "u", "table": "users", "before": {"id": 311, "name": "Alice-0031"}, "after": {"id": 311, "name": "Alicia-0031"}, "ts_ms": 1704067202310}
+{"op": "u", "table": "orders", "before": {"id": 420, "status": "pending"}, "after": {"id": 420, "status": "confirmed"}, "ts_ms": 1704067203320}
+{"op": "d", "table": "users", "before": {"id": 332, "name": "Bob-0033"}, "after": null, "ts_ms": 1704067204330}
+{"op": "r", "table": "users", "before": null, "after": {"id": 341, "name": "Alicia-0034"}, "ts_ms": 1704067205340}
+{"op": "t", "table": "orders", "before": null, "after": null, "ts_ms": 1704067206350}
+{"op": "c", "table": "users", "before": null, "after": {"id": 361, "name": "Alice-0036"}, "ts_ms": 1704067200360}
+{"op": "c", "table": "users", "before": null, "after": {"id": 372, "name": "Bob-0037"}, "ts_ms": 1704067201370, "source": {"connector": "mysql"}}
+{"op": "u", "table": "users", "before": {"id": 381, "name": "Alice-0038"}, "after": {"id": 381, "name": "Alicia-0038"}, "ts_ms": 1704067202380}
+{"op": "u", "table": "orders", "before": {"id": 490, "status": "pending"}, "after": {"id": 490, "status": "confirmed"}, "ts_ms": 1704067203390}
+{"op": "d", "table": "users", "before": {"id": 402, "name": "Bob-0040"}, "after": null, "ts_ms": 1704067204400}
+{"op": "r", "table": "users", "before": null, "after": {"id": 411, "name": "Alicia-0041"}, "ts_ms": 1704067205410}
+{"op": "t", "table": "orders", "before": null, "after": null, "ts_ms": 1704067206420}
+{"op": "c", "table": "users", "before": null, "after": {"id": 431, "name": "Alice-0043"}, "ts_ms": 1704067200430}
+{"op": "c", "table": "users", "before": null, "after": {"id": 442, "name": "Bob-0044"}, "ts_ms": 1704067201440, "source": {"connector": "mysql"}}
+{"op": "u", "table": "users", "before": {"id": 451, "name": "Alice-0045"}, "after": {"id": 451, "name": "Alicia-0045"}, "ts_ms": 1704067202450}
+{"op": "u", "table": "orders", "before": {"id": 560, "status": "pending"}, "after": {"id": 560, "status": "confirmed"}, "ts_ms": 1704067203460}
+{"op": "d", "table": "users", "before": {"id": 472, "name": "Bob-0047"}, "after": null, "ts_ms": 1704067204470}
+{"op": "r", "table": "users", "before": null, "after": {"id": 481, "name": "Alicia-0048"}, "ts_ms": 1704067205480}
+{"op": "t", "table": "orders", "before": null, "after": null, "ts_ms": 1704067206490}
+{"op": "c", "table": "users", "before": null, "after": {"id": 501, "name": "Alice-0050"}, "ts_ms": 1704067200500}
+{"op": "c", "table": "users", "before": null, "after": {"id": 512, "name": "Bob-0051"}, "ts_ms": 1704067201510, "source": {"connector": "mysql"}}
+{"op": "u", "table": "users", "before": {"id": 521, "name": "Alice-0052"}, "after": {"id": 521, "name": "Alicia-0052"}, "ts_ms": 1704067202520}
+{"op": "u", "table": "orders", "before": {"id": 630, "status": "pending"}, "after": {"id": 630, "status": "confirmed"}, "ts_ms": 1704067203530}
+{"op": "d", "table": "users", "before": {"id": 542, "name": "Bob-0054"}, "after": null, "ts_ms": 1704067204540}
+{"op": "r", "table": "users", "before": null, "after": {"id": 551, "name": "Alicia-0055"}, "ts_ms": 1704067205550}
+{"op": "t", "table": "orders", "before": null, "after": null, "ts_ms": 1704067206560}
+{"op": "c", "table": "users", "before": null, "after": {"id": 571, "name": "Alice-0057"}, "ts_ms": 1704067200570}
+{"op": "c", "table": "users", "before": null, "after": {"id": 582, "name": "Bob-0058"}, "ts_ms": 1704067201580, "source": {"connector": "mysql"}}
+{"op": "u", "table": "users", "before": {"id": 591, "name": "Alice-0059"}, "after": {"id": 591, "name": "Alicia-0059"}, "ts_ms": 1704067202590}
+{"op": "u", "table": "orders", "before": {"id": 700, "status": "pending"}, "after": {"id": 700, "status": "confirmed"}, "ts_ms": 1704067203600}
+{"op": "d", "table": "users", "before": {"id": 612, "name": "Bob-0061"}, "after": null, "ts_ms": 1704067204610}
+{"op": "r", "table": "users", "before": null, "after": {"id": 621, "name": "Alicia-0062"}, "ts_ms": 1704067205620}
+{"op": "t", "table": "orders", "before": null, "after": null, "ts_ms": 1704067206630}
+{"op": "c", "table": "users", "before": null, "after": {"id": 641, "name": "Alice-0064"}, "ts_ms": 1704067200640}
+{"op": "c", "table": "users", "before": null, "after": {"id": 652, "name": "Bob-0065"}, "ts_ms": 1704067201650, "source": {"connector": "mysql"}}
+{"op": "u", "table": "users", "before": {"id": 661, "name": "Alice-0066"}, "after": {"id": 661, "name": "Alicia-0066"}, "ts_ms": 1704067202660}
+{"op": "u", "table": "orders", "before": {"id": 770, "status": "pending"}, "after": {"id": 770, "status": "confirmed"}, "ts_ms": 1704067203670}
+{"op": "d", "table": "users", "before": {"id": 682, "name": "Bob-0068"}, "after": null, "ts_ms": 1704067204680}
+{"op": "r", "table": "users", "before": null, "after": {"id": 691, "name": "Alicia-0069"}, "ts_ms": 1704067205690}
+{"op": "t", "table": "orders", "before": null, "after": null, "ts_ms": 1704067206700}
+{"op": "c", "table": "users", "before": null, "after": {"id": 711, "name": "Alice-0071"}, "ts_ms": 1704067200710}
+{"op": "c", "table": "users", "before": null, "after": {"id": 722, "name": "Bob-0072"}, "ts_ms": 1704067201720, "source": {"connector": "mysql"}}
+{"op": "u", "table": "users", "before": {"id": 731, "name": "Alice-0073"}, "after": {"id": 731, "name": "Alicia-0073"}, "ts_ms": 1704067202730}
+{"op": "u", "table": "orders", "before": {"id": 840, "status": "pending"}, "after": {"id": 840, "status": "confirmed"}, "ts_ms": 1704067203740}
+{"op": "d", "table": "users", "before": {"id": 752, "name": "Bob-0075"}, "after": null, "ts_ms": 1704067204750}
+{"op": "r", "table": "users", "before": null, "after": {"id": 761, "name": "Alicia-0076"}, "ts_ms": 1704067205760}
+{"op": "t", "table": "orders", "before": null, "after": null, "ts_ms": 1704067206770}
+{"op": "c", "table": "users", "before": null, "after": {"id": 781, "name": "Alice-0078"}, "ts_ms": 1704067200780}
+{"op": "c", "table": "users", "before": null, "after": {"id": 792, "name": "Bob-0079"}, "ts_ms": 1704067201790, "source": {"connector": "mysql"}}
+{"op": "u", "table": "users", "before": {"id": 801, "name": "Alice-0080"}, "after": {"id": 801, "name": "Alicia-0080"}, "ts_ms": 1704067202800}
+{"op": "u", "table": "orders", "before": {"id": 910, "status": "pending"}, "after": {"id": 910, "status": "confirmed"}, "ts_ms": 1704067203810}
+{"op": "d", "table": "users", "before": {"id": 822, "name": "Bob-0082"}, "after": null, "ts_ms": 1704067204820}
+{"op": "r", "table": "users", "before": null, "after": {"id": 831, "name": "Alicia-0083"}, "ts_ms": 1704067205830}
+{"op": "t", "table": "orders", "before": null, "after": null, "ts_ms": 1704067206840}
+{"op": "c", "table": "users", "before": null, "after": {"id": 851, "name": "Alice-0085"}, "ts_ms": 1704067200850}
+{"op": "c", "table": "users", "before": null, "after": {"id": 862, "name": "Bob-0086"}, "ts_ms": 1704067201860, "source": {"connector": "mysql"}}
+{"op": "u", "table": "users", "before": {"id": 871, "name": "Alice-0087"}, "after": {"id": 871, "name": "Alicia-0087"}, "ts_ms": 1704067202870}
+{"op": "u", "table": "orders", "before": {"id": 980, "status": "pending"}, "after": {"id": 980, "status": "confirmed"}, "ts_ms": 1704067203880}
+{"op": "d", "table": "users", "before": {"id": 892, "name": "Bob-0089"}, "after": null, "ts_ms": 1704067204890}
+{"op": "r", "table": "users", "before": null, "after": {"id": 901, "name": "Alicia-0090"}, "ts_ms": 1704067205900}
+{"op": "t", "table": "orders", "before": null, "after": null, "ts_ms": 1704067206910}
+{"op": "c", "table": "users", "before": null, "after": {"id": 921, "name": "Alice-0092"}, "ts_ms": 1704067200920}
+{"op": "c", "table": "users", "before": null, "after": {"id": 932, "name": "Bob-0093"}, "ts_ms": 1704067201930, "source": {"connector": "mysql"}}
+{"op": "u", "table": "users", "before": {"id": 941, "name": "Alice-0094"}, "after": {"id": 941, "name": "Alicia-0094"}, "ts_ms": 1704067202940}
+{"op": "u", "table": "orders", "before": {"id": 1050, "status": "pending"}, "after": {"id": 1050, "status": "confirmed"}, "ts_ms": 1704067203950}
+{"op": "d", "table": "users", "before": {"id": 962, "name": "Bob-0096"}, "after": null, "ts_ms": 1704067204960}
+{"op": "r", "table": "users", "before": null, "after": {"id": 971, "name": "Alicia-0097"}, "ts_ms": 1704067205970}
+{"op": "t", "table": "orders", "before": null, "after": null, "ts_ms": 1704067206980}
+{"op": "c", "table": "users", "before": null, "after": {"id": 991, "name": "Alice-0099"}, "ts_ms": 1704067200990}
+{"op": "c", "table": "users", "before": null, "after": {"id": 1002, "name": "Bob-0100"}, "ts_ms": 1704067202000, "source": {"connector": "mysql"}}
+{"op": "u", "table": "users", "before": {"id": 1011, "name": "Alice-0101"}, "after": {"id": 1011, "name": "Alicia-0101"}, "ts_ms": 1704067203010}
+{"op": "u", "table": "orders", "before": {"id": 1120, "status": "pending"}, "after": {"id": 1120, "status": "confirmed"}, "ts_ms": 1704067204020}
+{"op": "d", "table": "users", "before": {"id": 1032, "name": "Bob-0103"}, "after": null, "ts_ms": 1704067205030}
+{"op": "r", "table": "users", "before": null, "after": {"id": 1041, "name": "Alicia-0104"}, "ts_ms": 1704067206040}
+{"op": "t", "table": "orders", "before": null, "after": null, "ts_ms": 1704067207050}
+{"op": "c", "table": "users", "before": null, "after": {"id": 1061, "name": "Alice-0106"}, "ts_ms": 1704067201060}
+{"op": "c", "table": "users", "before": null, "after": {"id": 1072, "name": "Bob-0107"}, "ts_ms": 1704067202070, "source": {"connector": "mysql"}}
+{"op": "u", "table": "users", "before": {"id": 1081, "name": "Alice-0108"}, "after": {"id": 1081, "name": "Alicia-0108"}, "ts_ms": 1704067203080}
+{"op": "u", "table": "orders", "before": {"id": 1190, "status": "pending"}, "after": {"id": 1190, "status": "confirmed"}, "ts_ms": 1704067204090}
+{"op": "d", "table": "users", "before": {"id": 1102, "name": "Bob-0110"}, "after": null, "ts_ms": 1704067205100}
+{"op": "r", "table": "users", "before": null, "after": {"id": 1111, "name": "Alicia-0111"}, "ts_ms": 1704067206110}
+{"op": "t", "table": "orders", "before": null, "after": null, "ts_ms": 1704067207120}
+{"op": "c", "table": "users", "before": null, "after": {"id": 1131, "name": "Alice-0113"}, "ts_ms": 1704067201130}
+{"op": "c", "table": "users", "before": null, "after": {"id": 1142, "name": "Bob-0114"}, "ts_ms": 1704067202140, "source": {"connector": "mysql"}}
+{"op": "u", "table": "users", "before": {"id": 1151, "name": "Alice-0115"}, "after": {"id": 1151, "name": "Alicia-0115"}, "ts_ms": 1704067203150}
+{"op": "u", "table": "orders", "before": {"id": 1260, "status": "pending"}, "after": {"id": 1260, "status": "confirmed"}, "ts_ms": 1704067204160}
+{"op": "d", "table": "users", "before": {"id": 1172, "name": "Bob-0117"}, "after": null, "ts_ms": 1704067205170}
+{"op": "r", "table": "users", "before": null, "after": {"id": 1181, "name": "Alicia-0118"}, "ts_ms": 1704067206180}
+{"op": "t", "table": "orders", "before": null, "after": null, "ts_ms": 1704067207190}
+{"op": "c", "table": "users", "before": null, "after": {"id": 1201, "name": "Alice-0120"}, "ts_ms": 1704067201200}
+{"op": "c", "table": "users", "before": null, "after": {"id": 1212, "name": "Bob-0121"}, "ts_ms": 1704067202210, "source": {"connector": "mysql"}}
+{"op": "u", "table": "users", "before": {"id": 1221, "name": "Alice-0122"}, "after": {"id": 1221, "name": "Alicia-0122"}, "ts_ms": 1704067203220}
+{"op": "u", "table": "orders", "before": {"id": 1330, "status": "pending"}, "after": {"id": 1330, "status": "confirmed"}, "ts_ms": 1704067204230}
+{"op": "d", "table": "users", "before": {"id": 1242, "name": "Bob-0124"}, "after": null, "ts_ms": 1704067205240}
+{"op": "r", "table": "users", "before": null, "after": {"id": 1251, "name": "Alicia-0125"}, "ts_ms": 1704067206250}
+{"op": "t", "table": "orders", "before": null, "after": null, "ts_ms": 1704067207260}
+{"op": "c", "table": "users", "before": null, "after": {"id": 1271, "name": "Alice-0127"}, "ts_ms": 1704067201270}
+{"op": "c", "table": "users", "before": null, "after": {"id": 1282, "name": "Bob-0128"}, "ts_ms": 1704067202280, "source": {"connector": "mysql"}}
+{"op": "u", "table": "users", "before": {"id": 1291, "name": "Alice-0129"}, "after": {"id": 1291, "name": "Alicia-0129"}, "ts_ms": 1704067203290}
+{"op": "u", "table": "orders", "before": {"id": 1400, "status": "pending"}, "after": {"id": 1400, "status": "confirmed"}, "ts_ms": 1704067204300}
+{"op": "d", "table": "users", "before": {"id": 1312, "name": "Bob-0131"}, "after": null, "ts_ms": 1704067205310}
+{"op": "r", "table": "users", "before": null, "after": {"id": 1321, "name": "Alicia-0132"}, "ts_ms": 1704067206320}
+{"op": "t", "table": "orders", "before": null, "after": null, "ts_ms": 1704067207330}
+{"op": "c", "table": "users", "before": null, "after": {"id": 1341, "name": "Alice-0134"}, "ts_ms": 1704067201340}
+{"op": "c", "table": "users", "before": null, "after": {"id": 1352, "name": "Bob-0135"}, "ts_ms": 1704067202350, "source": {"connector": "mysql"}}
+{"op": "u", "table": "users", "before": {"id": 1361, "name": "Alice-0136"}, "after": {"id": 1361, "name": "Alicia-0136"}, "ts_ms": 1704067203360}
+{"op": "u", "table": "orders", "before": {"id": 1470, "status": "pending"}, "after": {"id": 1470, "status": "confirmed"}, "ts_ms": 1704067204370}
+{"op": "d", "table": "users", "before": {"id": 1382, "name": "Bob-0138"}, "after": null, "ts_ms": 1704067205380}
+{"op": "r", "table": "users", "before": null, "after": {"id": 1391, "name": "Alicia-0139"}, "ts_ms": 1704067206390}
+{"op": "t", "table": "orders", "before": null, "after": null, "ts_ms": 1704067207400}
+{"op": "c", "table": "users", "before": null, "after": {"id": 1411, "name": "Alice-0141"}, "ts_ms": 1704067201410}
+{"op": "c", "table": "users", "before": null, "after": {"id": 1422, "name": "Bob-0142"}, "ts_ms": 1704067202420, "source": {"connector": "mysql"}}
+{"op": "u", "table": "users", "before": {"id": 1431, "name": "Alice-0143"}, "after": {"id": 1431, "name": "Alicia-0143"}, "ts_ms": 1704067203430}
+{"op": "u", "table": "orders", "before": {"id": 1540, "status": "pending"}, "after": {"id": 1540, "status": "confirmed"}, "ts_ms": 1704067204440}
+{"op": "d", "table": "users", "before": {"id": 1452, "name": "Bob-0145"}, "after": null, "ts_ms": 1704067205450}
+{"op": "r", "table": "users", "before": null, "after": {"id": 1461, "name": "Alicia-0146"}, "ts_ms": 1704067206460}
+{"op": "t", "table": "orders", "before": null, "after": null, "ts_ms": 1704067207470}
+{"op": "c", "table": "users", "before": null, "after": {"id": 1481, "name": "Alice-0148"}, "ts_ms": 1704067201480}
+{"op": "c", "table": "users", "before": null, "after": {"id": 1492, "name": "Bob-0149"}, "ts_ms": 1704067202490, "source": {"connector": "mysql"}}
+{"op": "u", "table": "users", "before": {"id": 1501, "name": "Alice-0150"}, "after": {"id": 1501, "name": "Alicia-0150"}, "ts_ms": 1704067203500}
+{"op": "u", "table": "orders", "before": {"id": 1610, "status": "pending"}, "after": {"id": 1610, "status": "confirmed"}, "ts_ms": 1704067204510}
+{"op": "d", "table": "users", "before": {"id": 1522, "name": "Bob-0152"}, "after": null, "ts_ms": 1704067205520}
+{"op": "r", "table": "users", "before": null, "after": {"id": 1531, "name": "Alicia-0153"}, "ts_ms": 1704067206530}
+{"op": "t", "table": "orders", "before": null, "after": null, "ts_ms": 1704067207540}
+{"op": "c", "table": "users", "before": null, "after": {"id": 1551, "name": "Alice-0155"}, "ts_ms": 1704067201550}
+{"op": "c", "table": "users", "before": null, "after": {"id": 1562, "name": "Bob-0156"}, "ts_ms": 1704067202560, "source": {"connector": "mysql"}}
+{"op": "u", "table": "users", "before": {"id": 1571, "name": "Alice-0157"}, "after": {"id": 1571, "name": "Alicia-0157"}, "ts_ms": 1704067203570}
+{"op": "u", "table": "orders", "before": {"id": 1680, "status": "pending"}, "after": {"id": 1680, "status": "confirmed"}, "ts_ms": 1704067204580}
+{"op": "d", "table": "users", "before": {"id": 1592, "name": "Bob-0159"}, "after": null, "ts_ms": 1704067205590}
+{"op": "r", "table": "users", "before": null, "after": {"id": 1601, "name": "Alicia-0160"}, "ts_ms": 1704067206600}
+{"op": "t", "table": "orders", "before": null, "after": null, "ts_ms": 1704067207610}
+{"op": "c", "table": "users", "before": null, "after": {"id": 1621, "name": "Alice-0162"}, "ts_ms": 1704067201620}
+{"op": "c", "table": "users", "before": null, "after": {"id": 1632, "name": "Bob-0163"}, "ts_ms": 1704067202630, "source": {"connector": "mysql"}}
+{"op": "u", "table": "users", "before": {"id": 1641, "name": "Alice-0164"}, "after": {"id": 1641, "name": "Alicia-0164"}, "ts_ms": 1704067203640}
+{"op": "u", "table": "orders", "before": {"id": 1750, "status": "pending"}, "after": {"id": 1750, "status": "confirmed"}, "ts_ms": 1704067204650}
+{"op": "d", "table": "users", "before": {"id": 1662, "name": "Bob-0166"}, "after": null, "ts_ms": 1704067205660}
+{"op": "r", "table": "users", "before": null, "after": {"id": 1671, "name": "Alicia-0167"}, "ts_ms": 1704067206670}
+{"op": "t", "table": "orders", "before": null, "after": null, "ts_ms": 1704067207680}
+{"op": "c", "table": "users", "before": null, "after": {"id": 1691, "name": "Alice-0169"}, "ts_ms": 1704067201690}
+{"op": "c", "table": "users", "before": null, "after": {"id": 1702, "name": "Bob-0170"}, "ts_ms": 1704067202700, "source": {"connector": "mysql"}}
+{"op": "u", "table": "users", "before": {"id": 1711, "name": "Alice-0171"}, "after": {"id": 1711, "name": "Alicia-0171"}, "ts_ms": 1704067203710}
+{"op": "u", "table": "orders", "before": {"id": 1820, "status": "pending"}, "after": {"id": 1820, "status": "confirmed"}, "ts_ms": 1704067204720}
+{"op": "d", "table": "users", "before": {"id": 1732, "name": "Bob-0173"}, "after": null, "ts_ms": 1704067205730}
+{"op": "r", "table": "users", "before": null, "after": {"id": 1741, "name": "Alicia-0174"}, "ts_ms": 1704067206740}
+{"op": "t", "table": "orders", "before": null, "after": null, "ts_ms": 1704067207750}
+{"op": "c", "table": "users", "before": null, "after": {"id": 1761, "name": "Alice-0176"}, "ts_ms": 1704067201760}
+{"op": "c", "table": "users", "before": null, "after": {"id": 1772, "name": "Bob-0177"}, "ts_ms": 1704067202770, "source": {"connector": "mysql"}}
+{"op": "u", "table": "users", "before": {"id": 1781, "name": "Alice-0178"}, "after": {"id": 1781, "name": "Alicia-0178"}, "ts_ms": 1704067203780}
+{"op": "u", "table": "orders", "before": {"id": 1890, "status": "pending"}, "after": {"id": 1890, "status": "confirmed"}, "ts_ms": 1704067204790}
+{"op": "d", "table": "users", "before": {"id": 1802, "name": "Bob-0180"}, "after": null, "ts_ms": 1704067205800}
+{"op": "r", "table": "users", "before": null, "after": {"id": 1811, "name": "Alicia-0181"}, "ts_ms": 1704067206810}
+{"op": "t", "table": "orders", "before": null, "after": null, "ts_ms": 1704067207820}
+{"op": "c", "table": "users", "before": null, "after": {"id": 1831, "name": "Alice-0183"}, "ts_ms": 1704067201830}
+{"op": "c", "table": "users", "before": null, "after": {"id": 1842, "name": "Bob-0184"}, "ts_ms": 1704067202840, "source": {"connector": "mysql"}}
+{"op": "u", "table": "users", "before": {"id": 1851, "name": "Alice-0185"}, "after": {"id": 1851, "name": "Alicia-0185"}, "ts_ms": 1704067203850}
+{"op": "u", "table": "orders", "before": {"id": 1960, "status": "pending"}, "after": {"id": 1960, "status": "confirmed"}, "ts_ms": 1704067204860}
+{"op": "d", "table": "users", "before": {"id": 1872, "name": "Bob-0187"}, "after": null, "ts_ms": 1704067205870}
+{"op": "r", "table": "users", "before": null, "after": {"id": 1881, "name": "Alicia-0188"}, "ts_ms": 1704067206880}
+{"op": "t", "table": "orders", "before": null, "after": null, "ts_ms": 1704067207890}
+{"op": "c", "table": "users", "before": null, "after": {"id": 1901, "name": "Alice-0190"}, "ts_ms": 1704067201900}
+{"op": "c", "table": "users", "before": null, "after": {"id": 1912, "name": "Bob-0191"}, "ts_ms": 1704067202910, "source": {"connector": "mysql"}}
+{"op": "u", "table": "users", "before": {"id": 1921, "name": "Alice-0192"}, "after": {"id": 1921, "name": "Alicia-0192"}, "ts_ms": 1704067203920}
+{"op": "u", "table": "orders", "before": {"id": 2030, "status": "pending"}, "after": {"id": 2030, "status": "confirmed"}, "ts_ms": 1704067204930}
+{"op": "d", "table": "users", "before": {"id": 1942, "name": "Bob-0194"}, "after": null, "ts_ms": 1704067205940}
+{"op": "r", "table": "users", "before": null, "after": {"id": 1951, "name": "Alicia-0195"}, "ts_ms": 1704067206950}
+{"op": "t", "table": "orders", "before": null, "after": null, "ts_ms": 1704067207960}
+{"op": "c", "table": "users", "before": null, "after": {"id": 1971, "name": "Alice-0197"}, "ts_ms": 1704067201970}
+{"op": "c", "table": "users", "before": null, "after": {"id": 1982, "name": "Bob-0198"}, "ts_ms": 1704067202980, "source": {"connector": "mysql"}}
+{"op": "u", "table": "users", "before": {"id": 1991, "name": "Alice-0199"}, "after": {"id": 1991, "name": "Alicia-0199"}, "ts_ms": 1704067203990}
+{"op": "u", "table": "orders", "before": {"id": 2100, "status": "pending"}, "after": {"id": 2100, "status": "confirmed"}, "ts_ms": 1704067205000}

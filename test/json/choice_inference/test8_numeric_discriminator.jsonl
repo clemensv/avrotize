@@ -6,3 +6,195 @@
 {"code": 1, "x": -5, "y": 10}
 {"code": 3, "radius": 25, "center": {"x": 10, "y": 10}, "filled": true}
 {"code": 2, "name": "waypoint", "coordinates": [50, 75]}
+{"code": 1, "x": 100, "y": 110}
+{"code": 1, "x": 115, "y": 125, "z": 105}
+{"code": 2, "name": "origin-0011", "coordinates": [110, 110]}
+{"code": 2, "name": "target-0012", "coordinates": [220, 320], "label": "destination-0012"}
+{"code": 3, "radius": 180, "center": {"x": 130, "y": 130}}
+{"code": 1, "x": 135, "y": 150}
+{"code": 3, "radius": 175, "center": {"x": 160, "y": 160}, "filled": true}
+{"code": 2, "name": "waypoint-0016", "coordinates": [210, 235]}
+{"code": 1, "x": 180, "y": 190}
+{"code": 1, "x": 195, "y": 205, "z": 185}
+{"code": 2, "name": "origin-0019", "coordinates": [190, 190]}
+{"code": 2, "name": "target-0020", "coordinates": [300, 400], "label": "destination-0020"}
+{"code": 3, "radius": 260, "center": {"x": 210, "y": 210}}
+{"code": 1, "x": 215, "y": 230}
+{"code": 3, "radius": 255, "center": {"x": 240, "y": 240}, "filled": true}
+{"code": 2, "name": "waypoint-0024", "coordinates": [290, 315]}
+{"code": 1, "x": 260, "y": 270}
+{"code": 1, "x": 275, "y": 285, "z": 265}
+{"code": 2, "name": "origin-0027", "coordinates": [270, 270]}
+{"code": 2, "name": "target-0028", "coordinates": [380, 480], "label": "destination-0028"}
+{"code": 3, "radius": 340, "center": {"x": 290, "y": 290}}
+{"code": 1, "x": 295, "y": 310}
+{"code": 3, "radius": 335, "center": {"x": 320, "y": 320}, "filled": true}
+{"code": 2, "name": "waypoint-0032", "coordinates": [370, 395]}
+{"code": 1, "x": 340, "y": 350}
+{"code": 1, "x": 355, "y": 365, "z": 345}
+{"code": 2, "name": "origin-0035", "coordinates": [350, 350]}
+{"code": 2, "name": "target-0036", "coordinates": [460, 560], "label": "destination-0036"}
+{"code": 3, "radius": 420, "center": {"x": 370, "y": 370}}
+{"code": 1, "x": 375, "y": 390}
+{"code": 3, "radius": 415, "center": {"x": 400, "y": 400}, "filled": true}
+{"code": 2, "name": "waypoint-0040", "coordinates": [450, 475]}
+{"code": 1, "x": 420, "y": 430}
+{"code": 1, "x": 435, "y": 445, "z": 425}
+{"code": 2, "name": "origin-0043", "coordinates": [430, 430]}
+{"code": 2, "name": "target-0044", "coordinates": [540, 640], "label": "destination-0044"}
+{"code": 3, "radius": 500, "center": {"x": 450, "y": 450}}
+{"code": 1, "x": 455, "y": 470}
+{"code": 3, "radius": 495, "center": {"x": 480, "y": 480}, "filled": true}
+{"code": 2, "name": "waypoint-0048", "coordinates": [530, 555]}
+{"code": 1, "x": 500, "y": 510}
+{"code": 1, "x": 515, "y": 525, "z": 505}
+{"code": 2, "name": "origin-0051", "coordinates": [510, 510]}
+{"code": 2, "name": "target-0052", "coordinates": [620, 720], "label": "destination-0052"}
+{"code": 3, "radius": 580, "center": {"x": 530, "y": 530}}
+{"code": 1, "x": 535, "y": 550}
+{"code": 3, "radius": 575, "center": {"x": 560, "y": 560}, "filled": true}
+{"code": 2, "name": "waypoint-0056", "coordinates": [610, 635]}
+{"code": 1, "x": 580, "y": 590}
+{"code": 1, "x": 595, "y": 605, "z": 585}
+{"code": 2, "name": "origin-0059", "coordinates": [590, 590]}
+{"code": 2, "name": "target-0060", "coordinates": [700, 800], "label": "destination-0060"}
+{"code": 3, "radius": 660, "center": {"x": 610, "y": 610}}
+{"code": 1, "x": 615, "y": 630}
+{"code": 3, "radius": 655, "center": {"x": 640, "y": 640}, "filled": true}
+{"code": 2, "name": "waypoint-0064", "coordinates": [690, 715]}
+{"code": 1, "x": 660, "y": 670}
+{"code": 1, "x": 675, "y": 685, "z": 665}
+{"code": 2, "name": "origin-0067", "coordinates": [670, 670]}
+{"code": 2, "name": "target-0068", "coordinates": [780, 880], "label": "destination-0068"}
+{"code": 3, "radius": 740, "center": {"x": 690, "y": 690}}
+{"code": 1, "x": 695, "y": 710}
+{"code": 3, "radius": 735, "center": {"x": 720, "y": 720}, "filled": true}
+{"code": 2, "name": "waypoint-0072", "coordinates": [770, 795]}
+{"code": 1, "x": 740, "y": 750}
+{"code": 1, "x": 755, "y": 765, "z": 745}
+{"code": 2, "name": "origin-0075", "coordinates": [750, 750]}
+{"code": 2, "name": "target-0076", "coordinates": [860, 960], "label": "destination-0076"}
+{"code": 3, "radius": 820, "center": {"x": 770, "y": 770}}
+{"code": 1, "x": 775, "y": 790}
+{"code": 3, "radius": 815, "center": {"x": 800, "y": 800}, "filled": true}
+{"code": 2, "name": "waypoint-0080", "coordinates": [850, 875]}
+{"code": 1, "x": 820, "y": 830}
+{"code": 1, "x": 835, "y": 845, "z": 825}
+{"code": 2, "name": "origin-0083", "coordinates": [830, 830]}
+{"code": 2, "name": "target-0084", "coordinates": [940, 1040], "label": "destination-0084"}
+{"code": 3, "radius": 900, "center": {"x": 850, "y": 850}}
+{"code": 1, "x": 855, "y": 870}
+{"code": 3, "radius": 895, "center": {"x": 880, "y": 880}, "filled": true}
+{"code": 2, "name": "waypoint-0088", "coordinates": [930, 955]}
+{"code": 1, "x": 900, "y": 910}
+{"code": 1, "x": 915, "y": 925, "z": 905}
+{"code": 2, "name": "origin-0091", "coordinates": [910, 910]}
+{"code": 2, "name": "target-0092", "coordinates": [1020, 1120], "label": "destination-0092"}
+{"code": 3, "radius": 980, "center": {"x": 930, "y": 930}}
+{"code": 1, "x": 935, "y": 950}
+{"code": 3, "radius": 975, "center": {"x": 960, "y": 960}, "filled": true}
+{"code": 2, "name": "waypoint-0096", "coordinates": [1010, 1035]}
+{"code": 1, "x": 980, "y": 990}
+{"code": 1, "x": 995, "y": 1005, "z": 985}
+{"code": 2, "name": "origin-0099", "coordinates": [990, 990]}
+{"code": 2, "name": "target-0100", "coordinates": [1100, 1200], "label": "destination-0100"}
+{"code": 3, "radius": 1060, "center": {"x": 1010, "y": 1010}}
+{"code": 1, "x": 1015, "y": 1030}
+{"code": 3, "radius": 1055, "center": {"x": 1040, "y": 1040}, "filled": true}
+{"code": 2, "name": "waypoint-0104", "coordinates": [1090, 1115]}
+{"code": 1, "x": 1060, "y": 1070}
+{"code": 1, "x": 1075, "y": 1085, "z": 1065}
+{"code": 2, "name": "origin-0107", "coordinates": [1070, 1070]}
+{"code": 2, "name": "target-0108", "coordinates": [1180, 1280], "label": "destination-0108"}
+{"code": 3, "radius": 1140, "center": {"x": 1090, "y": 1090}}
+{"code": 1, "x": 1095, "y": 1110}
+{"code": 3, "radius": 1135, "center": {"x": 1120, "y": 1120}, "filled": true}
+{"code": 2, "name": "waypoint-0112", "coordinates": [1170, 1195]}
+{"code": 1, "x": 1140, "y": 1150}
+{"code": 1, "x": 1155, "y": 1165, "z": 1145}
+{"code": 2, "name": "origin-0115", "coordinates": [1150, 1150]}
+{"code": 2, "name": "target-0116", "coordinates": [1260, 1360], "label": "destination-0116"}
+{"code": 3, "radius": 1220, "center": {"x": 1170, "y": 1170}}
+{"code": 1, "x": 1175, "y": 1190}
+{"code": 3, "radius": 1215, "center": {"x": 1200, "y": 1200}, "filled": true}
+{"code": 2, "name": "waypoint-0120", "coordinates": [1250, 1275]}
+{"code": 1, "x": 1220, "y": 1230}
+{"code": 1, "x": 1235, "y": 1245, "z": 1225}
+{"code": 2, "name": "origin-0123", "coordinates": [1230, 1230]}
+{"code": 2, "name": "target-0124", "coordinates": [1340, 1440], "label": "destination-0124"}
+{"code": 3, "radius": 1300, "center": {"x": 1250, "y": 1250}}
+{"code": 1, "x": 1255, "y": 1270}
+{"code": 3, "radius": 1295, "center": {"x": 1280, "y": 1280}, "filled": true}
+{"code": 2, "name": "waypoint-0128", "coordinates": [1330, 1355]}
+{"code": 1, "x": 1300, "y": 1310}
+{"code": 1, "x": 1315, "y": 1325, "z": 1305}
+{"code": 2, "name": "origin-0131", "coordinates": [1310, 1310]}
+{"code": 2, "name": "target-0132", "coordinates": [1420, 1520], "label": "destination-0132"}
+{"code": 3, "radius": 1380, "center": {"x": 1330, "y": 1330}}
+{"code": 1, "x": 1335, "y": 1350}
+{"code": 3, "radius": 1375, "center": {"x": 1360, "y": 1360}, "filled": true}
+{"code": 2, "name": "waypoint-0136", "coordinates": [1410, 1435]}
+{"code": 1, "x": 1380, "y": 1390}
+{"code": 1, "x": 1395, "y": 1405, "z": 1385}
+{"code": 2, "name": "origin-0139", "coordinates": [1390, 1390]}
+{"code": 2, "name": "target-0140", "coordinates": [1500, 1600], "label": "destination-0140"}
+{"code": 3, "radius": 1460, "center": {"x": 1410, "y": 1410}}
+{"code": 1, "x": 1415, "y": 1430}
+{"code": 3, "radius": 1455, "center": {"x": 1440, "y": 1440}, "filled": true}
+{"code": 2, "name": "waypoint-0144", "coordinates": [1490, 1515]}
+{"code": 1, "x": 1460, "y": 1470}
+{"code": 1, "x": 1475, "y": 1485, "z": 1465}
+{"code": 2, "name": "origin-0147", "coordinates": [1470, 1470]}
+{"code": 2, "name": "target-0148", "coordinates": [1580, 1680], "label": "destination-0148"}
+{"code": 3, "radius": 1540, "center": {"x": 1490, "y": 1490}}
+{"code": 1, "x": 1495, "y": 1510}
+{"code": 3, "radius": 1535, "center": {"x": 1520, "y": 1520}, "filled": true}
+{"code": 2, "name": "waypoint-0152", "coordinates": [1570, 1595]}
+{"code": 1, "x": 1540, "y": 1550}
+{"code": 1, "x": 1555, "y": 1565, "z": 1545}
+{"code": 2, "name": "origin-0155", "coordinates": [1550, 1550]}
+{"code": 2, "name": "target-0156", "coordinates": [1660, 1760], "label": "destination-0156"}
+{"code": 3, "radius": 1620, "center": {"x": 1570, "y": 1570}}
+{"code": 1, "x": 1575, "y": 1590}
+{"code": 3, "radius": 1615, "center": {"x": 1600, "y": 1600}, "filled": true}
+{"code": 2, "name": "waypoint-0160", "coordinates": [1650, 1675]}
+{"code": 1, "x": 1620, "y": 1630}
+{"code": 1, "x": 1635, "y": 1645, "z": 1625}
+{"code": 2, "name": "origin-0163", "coordinates": [1630, 1630]}
+{"code": 2, "name": "target-0164", "coordinates": [1740, 1840], "label": "destination-0164"}
+{"code": 3, "radius": 1700, "center": {"x": 1650, "y": 1650}}
+{"code": 1, "x": 1655, "y": 1670}
+{"code": 3, "radius": 1695, "center": {"x": 1680, "y": 1680}, "filled": true}
+{"code": 2, "name": "waypoint-0168", "coordinates": [1730, 1755]}
+{"code": 1, "x": 1700, "y": 1710}
+{"code": 1, "x": 1715, "y": 1725, "z": 1705}
+{"code": 2, "name": "origin-0171", "coordinates": [1710, 1710]}
+{"code": 2, "name": "target-0172", "coordinates": [1820, 1920], "label": "destination-0172"}
+{"code": 3, "radius": 1780, "center": {"x": 1730, "y": 1730}}
+{"code": 1, "x": 1735, "y": 1750}
+{"code": 3, "radius": 1775, "center": {"x": 1760, "y": 1760}, "filled": true}
+{"code": 2, "name": "waypoint-0176", "coordinates": [1810, 1835]}
+{"code": 1, "x": 1780, "y": 1790}
+{"code": 1, "x": 1795, "y": 1805, "z": 1785}
+{"code": 2, "name": "origin-0179", "coordinates": [1790, 1790]}
+{"code": 2, "name": "target-0180", "coordinates": [1900, 2000], "label": "destination-0180"}
+{"code": 3, "radius": 1860, "center": {"x": 1810, "y": 1810}}
+{"code": 1, "x": 1815, "y": 1830}
+{"code": 3, "radius": 1855, "center": {"x": 1840, "y": 1840}, "filled": true}
+{"code": 2, "name": "waypoint-0184", "coordinates": [1890, 1915]}
+{"code": 1, "x": 1860, "y": 1870}
+{"code": 1, "x": 1875, "y": 1885, "z": 1865}
+{"code": 2, "name": "origin-0187", "coordinates": [1870, 1870]}
+{"code": 2, "name": "target-0188", "coordinates": [1980, 2080], "label": "destination-0188"}
+{"code": 3, "radius": 1940, "center": {"x": 1890, "y": 1890}}
+{"code": 1, "x": 1895, "y": 1910}
+{"code": 3, "radius": 1935, "center": {"x": 1920, "y": 1920}, "filled": true}
+{"code": 2, "name": "waypoint-0192", "coordinates": [1970, 1995]}
+{"code": 1, "x": 1940, "y": 1950}
+{"code": 1, "x": 1955, "y": 1965, "z": 1945}
+{"code": 2, "name": "origin-0195", "coordinates": [1950, 1950]}
+{"code": 2, "name": "target-0196", "coordinates": [2060, 2160], "label": "destination-0196"}
+{"code": 3, "radius": 2020, "center": {"x": 1970, "y": 1970}}
+{"code": 1, "x": 1975, "y": 1990}
+{"code": 3, "radius": 2015, "center": {"x": 2000, "y": 2000}, "filled": true}
+{"code": 2, "name": "waypoint-0200", "coordinates": [2050, 2075]}

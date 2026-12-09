@@ -1,0 +1,150 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "choice",
+  "$extends": "#/definitions/DocumentBase",
+  "selector": "op",
+  "choices": {
+    "add": {
+      "type": {
+        "$ref": "#/definitions/add"
+      }
+    },
+    "copy": {
+      "type": {
+        "$ref": "#/definitions/copy"
+      }
+    },
+    "move": {
+      "type": {
+        "$ref": "#/definitions/move"
+      }
+    },
+    "remove": {
+      "type": {
+        "$ref": "#/definitions/remove"
+      }
+    },
+    "replace": {
+      "type": {
+        "$ref": "#/definitions/replace"
+      }
+    },
+    "test": {
+      "type": {
+        "$ref": "#/definitions/test"
+      }
+    }
+  },
+  "definitions": {
+    "DocumentBase": {
+      "abstract": true,
+      "type": "object",
+      "name": "DocumentBase",
+      "properties": {
+        "path": {
+          "type": "string"
+        },
+        "op": {
+          "type": "string",
+          "enum": [
+            "add",
+            "copy",
+            "move",
+            "remove",
+            "replace",
+            "test"
+          ]
+        }
+      },
+      "required": [
+        "path"
+      ]
+    },
+    "add": {
+      "type": "object",
+      "name": "add",
+      "properties": {
+        "value": {
+          "type": [
+            "integer",
+            "string"
+          ]
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "value"
+      ]
+    },
+    "copy": {
+      "type": "object",
+      "name": "copy",
+      "properties": {
+        "from": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "from"
+      ]
+    },
+    "move": {
+      "type": "object",
+      "name": "move",
+      "properties": {
+        "from": {
+          "type": "string"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "from"
+      ]
+    },
+    "remove": {
+      "type": "object",
+      "name": "remove",
+      "properties": {},
+      "$extends": "#/definitions/DocumentBase"
+    },
+    "replace": {
+      "type": "object",
+      "name": "replace",
+      "properties": {
+        "old": {
+          "type": [
+            "integer",
+            "string"
+          ]
+        },
+        "value": {
+          "type": [
+            "integer",
+            "string"
+          ]
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "old",
+        "value"
+      ]
+    },
+    "test": {
+      "type": "object",
+      "name": "test",
+      "properties": {
+        "value": {
+          "type": "integer"
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "value"
+      ]
+    }
+  }
+}

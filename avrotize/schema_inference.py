@@ -12,7 +12,7 @@ import re
 import xml.etree.ElementTree as ET
 from typing import Any, Dict, List, Tuple, Callable
 
-from avrotize.common import avro_name, get_tree_hash
+from avrotize.common import avro_name, get_tree_hash, unique_name
 
 JsonNode = Dict[str, 'JsonNode'] | List['JsonNode'] | str | bool | int | float | None
 
@@ -358,7 +358,7 @@ class AvroSchemaInferrer(SchemaInferrer):
         Returns an Avro union schema if a discriminated union is detected,
         or None to fall back to standard inference.
         """
-        from avrotize.choice_inference import infer_choice_type
+        from avrotize.choice_inference import NativeDiscriminatorValue, infer_choice_type
         from avrotize.common import avro_name
         
         result = infer_choice_type(values)
@@ -381,7 +381,8 @@ class AvroSchemaInferrer(SchemaInferrer):
             
             # Build variant types from nested clusters
             variant_types = []
-            for value in sorted(nested.values):
+            used_variant_names: set[str] = set()
+            for value in sorted(nested.values, key=lambda value: (type(value).__name__, str(value))):
                 # Find cluster for this value
                 cluster_docs = [c for c in nested.nested_clusters 
                                if any(d.field_values.get(nested.discriminator_field) == value 
@@ -391,7 +392,7 @@ class AvroSchemaInferrer(SchemaInferrer):
                 cluster = cluster_docs[0]
                 
                 # Build variant record - preserve original casing
-                variant_name = avro_name(value)
+                variant_name = unique_name(avro_name(str(value)), used_variant_names)
                 variant_namespace = self.namespace + '.' + avro_name(type_name) + 'Types' if self.namespace else avro_name(type_name) + 'Types'
                 
                 # Get fields from cluster's representative document
@@ -399,10 +400,11 @@ class AvroSchemaInferrer(SchemaInferrer):
                 variant_fields = []
                 
                 # Add discriminator field with default value
+                native_value = value.value if isinstance(value, NativeDiscriminatorValue) else value
                 variant_fields.append({
                     "name": avro_name(nested.discriminator_field),
-                    "type": "string",
-                    "default": value
+                    "type": self.python_type_to_avro_type(nested.discriminator_field, native_value),
+                    "default": native_value
                 })
                 
                 # Add other fields
@@ -481,7 +483,8 @@ class AvroSchemaInferrer(SchemaInferrer):
         if result.discriminator_field:
             variant_types = []
             
-            for value in sorted(result.discriminator_values):
+            used_variant_names = set()
+            for value in sorted(result.discriminator_values, key=lambda value: (type(value).__name__, str(value))):
                 # Find cluster for this value
                 cluster_docs = [c for c in result.clusters 
                                if any(d.field_values.get(result.discriminator_field) == value 
@@ -491,7 +494,7 @@ class AvroSchemaInferrer(SchemaInferrer):
                 cluster = cluster_docs[0]
                 
                 # Build variant record - preserve original casing
-                variant_name = avro_name(value)
+                variant_name = unique_name(avro_name(str(value)), used_variant_names)
                 variant_namespace = self.namespace + '.' + avro_name(type_name) + 'Types' if self.namespace else avro_name(type_name) + 'Types'
                 
                 variant_doc = cluster.documents[0].data if cluster.documents else {}
@@ -499,10 +502,11 @@ class AvroSchemaInferrer(SchemaInferrer):
                 
                 # Add discriminator field with default value first
                 disc_safe = avro_name(result.discriminator_field)
+                native_value = value.value if isinstance(value, NativeDiscriminatorValue) else value
                 variant_fields.append({
                     "name": disc_safe,
-                    "type": "string",
-                    "default": value
+                    "type": self.python_type_to_avro_type(result.discriminator_field, native_value),
+                    "default": native_value
                 })
                 
                 # Add other fields
@@ -510,16 +514,14 @@ class AvroSchemaInferrer(SchemaInferrer):
                     if field_name == result.discriminator_field:
                         continue
                     safe_name = avro_name(field_name)
-                    # Find first non-null value from cluster documents for type inference
-                    field_value = None
-                    for doc in cluster.documents:
-                        val = doc.data.get(field_name)
-                        if val is not None:
-                            field_value = val
-                            break
-                    if field_value is None:
-                        field_value = variant_doc.get(field_name)
-                    field_type = self.python_type_to_avro_type(f"{type_name}.{safe_name}", field_value)
+                    field_values = [
+                        doc.data[field_name] for doc in cluster.documents
+                        if field_name in doc.data
+                    ]
+                    field_types = self.consolidated_type_list(
+                        f"{type_name}.{variant_name}.{safe_name}",
+                        field_values, self.python_type_to_avro_type)
+                    field_type = field_types[0] if len(field_types) == 1 else field_types
                     
                     is_required = field_name in cluster.required_fields
                     if not is_required:
@@ -627,11 +629,283 @@ class AvroSchemaInferrer(SchemaInferrer):
 
 
 class JsonStructureSchemaInferrer(SchemaInferrer):
-    """Infers JSON Structure schemas from JSON and XML data."""
+    """Infers JSON Structure schemas from all observed JSON and XML values."""
 
-    # JSON Structure primitive type mapping
-    # Use 'integer' for general integers (accepts native JSON numbers)
-    # int64/uint64 etc. are string-encoded for JSON safety with large numbers
+    def __init__(self, namespace: str = '', type_name_prefix: str = '', base_id: str = '',
+                 infer_choices: bool = False, choice_depth: int = 1, infer_enums: bool = False,
+                 enum_max_values: int = 50, enum_max_ratio: float = 0.1):
+        super().__init__(namespace, type_name_prefix)
+        self.base_id = base_id or 'https://example.com/'
+        self.definitions: Dict[str, Any] = {}
+        self._definition_names: set[str] = set()
+        self.infer_choices = infer_choices
+        self.choice_depth = choice_depth
+        self.infer_enums = infer_enums
+        self.enum_max_values = enum_max_values
+        self.enum_max_ratio = enum_max_ratio
+
+    def _definition_name(self, hint: str) -> str:
+        return unique_name(avro_name(hint), self._definition_names)
+
+    def _define(self, hint: str, schema: Dict[str, Any]) -> Dict[str, str]:
+        name = self._definition_name(hint)
+        definition = copy.deepcopy(schema)
+        if not isinstance(definition.get("type"), list):
+            definition["name"] = name
+        self.definitions[name] = definition
+        return {"$ref": f"#/definitions/{name}"}
+
+    def _union(self, type_name: str, schemas: List[Dict[str, Any]]) -> Dict[str, Any]:
+        if len(schemas) == 1:
+            return schemas[0]
+        members: List[Any] = []
+        for schema in schemas:
+            if set(schema) == {"type"}:
+                member = schema["type"]
+                additions = member if isinstance(member, list) else [member]
+            else:
+                hint = schema.get("name", f"{type_name}_{schema['type']}")
+                additions = [self._define(hint, schema)]
+            for addition in additions:
+                if addition not in members:
+                    members.append(addition)
+        return {"type": members}
+
+    def _make_jstruct_nullable(self, type_schema: Dict[str, Any] | str) -> Dict[str, Any]:
+        schema = {"type": type_schema} if isinstance(type_schema, str) else type_schema
+        return self._union("Nullable", [schema, {"type": "null"}])
+
+    def _infer_type_from_values(self, values: List[Any]) -> Dict[str, Any] | str | None:
+        if values and all(isinstance(value, str) for value in values):
+            string_types = {self._infer_string_type(value) for value in values}
+            if len(string_types) == 1 and "string" not in string_types:
+                return next(iter(string_types))
+            if string_types == {"string"}:
+                is_enum, enum_values = self._is_enum_candidate(values)
+                if is_enum:
+                    return {"type": "string", "enum": enum_values}
+            return "string"
+        if values and all(type(value) is int for value in values):
+            if min(values) < -2147483648 or max(values) > 2147483647:
+                # Large integer types are string-encoded; retain the numeric wire format.
+                return "double"
+            return "integer"
+        return None
+
+    def _infer_values(self, type_name: str, values: List[Any], depth: int = 0) -> Dict[str, Any]:
+        if not values:
+            return {"type": "any"}
+        groups: Dict[str, List[Any]] = {}
+        for value in values:
+            if value is None:
+                kind = "null"
+            elif isinstance(value, bool):
+                kind = "boolean"
+            elif isinstance(value, (int, float)):
+                kind = "number"
+            elif isinstance(value, str):
+                kind = "string"
+            elif isinstance(value, dict):
+                kind = "object"
+            elif isinstance(value, list):
+                kind = "array"
+            elif isinstance(value, bytes):
+                kind = "binary"
+            else:
+                raise TypeError(f"Unsupported value at {type_name}: {type(value).__name__}")
+            groups.setdefault(kind, []).append(value)
+
+        schemas = []
+        for kind in ("boolean", "number", "string", "object", "array", "binary", "null"):
+            samples = groups.get(kind)
+            if samples is None:
+                continue
+            if kind == "object":
+                schema = None
+                if self.infer_choices and depth < self.choice_depth:
+                    schema = self._infer_choice_type(type_name, samples, depth)
+                if schema is None:
+                    schema = self._infer_object_type_from_values(type_name, samples, depth)
+            elif kind == "array":
+                items = [item for sample in samples for item in sample]
+                schema = {"type": "array", "items": self._infer_values(type_name, items, depth)}
+            elif kind in ("number", "string"):
+                inferred = self._infer_type_from_values(samples)
+                schema = inferred if isinstance(inferred, dict) else {"type": inferred or "double"}
+            else:
+                schema = {"type": kind}
+            schemas.append(schema)
+        return self._union(type_name, schemas)
+
+    def _property_names(self, objects: List[Dict[str, Any]]) -> Dict[str, str]:
+        originals = sorted({key for obj in objects for key in obj})
+        used = {name for name in originals if avro_name(name) == name}
+        names = {name: name for name in used}
+        for name in originals:
+            if name not in names:
+                names[name] = unique_name(avro_name(name), used)
+        return names
+
+    def _infer_object_type_from_values(
+        self, type_name: str, obj_values: List[Dict], depth: int = 0,
+        field_names: Dict[str, str] | None = None,
+    ) -> Dict[str, Any]:
+        names = field_names if field_names is not None else self._property_names(obj_values)
+        field_values: Dict[str, List[Any]] = {}
+        for obj in obj_values:
+            for key, value in obj.items():
+                field_values.setdefault(key, []).append(value)
+        if not field_values:
+            return {"type": "map", "name": avro_name(type_name), "values": {"type": "any"}}
+
+        properties = {}
+        required = []
+        for original in sorted(field_values):
+            canonical = names[original]
+            samples = field_values[original]
+            prop = self._infer_values(f"{type_name}.{canonical}", samples, depth)
+            if original != canonical:
+                prop["altnames"] = {self.altnames_key: original}
+            properties[canonical] = prop
+            if len(samples) == len(obj_values):
+                required.append(canonical)
+        schema: Dict[str, Any] = {
+            "type": "object", "name": avro_name(type_name), "properties": properties,
+        }
+        if required:
+            schema["required"] = required
+        return schema
+
+    def _infer_choice_type(
+        self, type_name: str, values: List[Any], depth: int = 0,
+    ) -> Dict[str, Any] | None:
+        from avrotize.choice_inference import infer_choice_type
+
+        result = infer_choice_type(values)
+        if not result.is_choice or result.nested_discriminator:
+            # Nested objects are inferred recursively at their own wire location.
+            return None
+        return self._build_choice_from_inference(type_name, result, values, depth)
+
+    def _build_choice_from_inference(
+        self, type_name: str, result: Any, values: List[Any], depth: int,
+    ) -> Dict[str, Any] | None:
+        discriminator = result.discriminator_field
+        groups: List[Tuple[Any, List[Dict[str, Any]]]] = []
+        if discriminator is not None:
+            by_value: Dict[Tuple[str, str], List[Dict[str, Any]]] = {}
+            for value in values:
+                if discriminator not in value or type(value[discriminator]) not in (str, bool, int, float):
+                    return None
+                label = value[discriminator]
+                identity = (type(label).__name__, json.dumps(label))
+                by_value.setdefault(identity, []).append(value)
+            groups = [(samples[0][discriminator], samples)
+                      for _, samples in sorted(by_value.items())]
+        elif all(values):
+            clusters = sorted(result.clusters, key=lambda cluster: tuple(sorted(cluster.merged_signature)))
+            groups = [(None, [doc.data for doc in cluster.documents]) for cluster in clusters]
+        if len(groups) < 2:
+            return None
+
+        inline = discriminator is not None and all(isinstance(label, str) for label, _ in groups)
+        names = self._property_names(values)
+        base_name = self._definition_name(f"{type_name}Base") if inline else None
+        variants = []
+        for index, (label, samples) in enumerate(groups):
+            hint = label if isinstance(label, str) else json.dumps(label)
+            if discriminator is None:
+                hint = f"{type_name}Variant{index + 1}"
+            name = self._definition_name(hint)
+            variant = self._infer_object_type_from_values(name, samples, depth + 1, names)
+            if discriminator is not None and not inline:
+                prop = variant["properties"][names[discriminator]]
+                prop["enum"] = [label]
+            variants.append((label, name, variant))
+
+        if not inline:
+            for _, name, variant in variants:
+                self.definitions[name] = variant
+            return {"type": [{"$ref": f"#/definitions/{name}"} for _, name, _ in variants]}
+
+        disc_safe = names[discriminator]
+        first = variants[0][2]
+        common = set.intersection(*(set(variant["properties"]) for _, _, variant in variants))
+        common.discard(disc_safe)
+        common = {
+            name for name in common
+            if all(
+                variant["properties"][name] == first["properties"][name]
+                and (name in variant.get("required", [])) == (name in first.get("required", []))
+                for _, _, variant in variants
+            )
+        }
+        base_properties = {name: first["properties"][name] for name in sorted(common)}
+        disc_schema = self._infer_type_from_values([value[discriminator] for value in values])
+        base_properties[disc_safe] = disc_schema if isinstance(disc_schema, dict) else {"type": "string"}
+        if discriminator != disc_safe:
+            base_properties[disc_safe]["altnames"] = {self.altnames_key: discriminator}
+        base: Dict[str, Any] = {
+            "abstract": True, "type": "object", "name": base_name, "properties": base_properties,
+        }
+        base_required = sorted(common & set(first.get("required", [])))
+        if base_required:
+            base["required"] = base_required
+        self.definitions[base_name] = base
+
+        choices = {}
+        for label, name, variant in variants:
+            variant["$extends"] = f"#/definitions/{base_name}"
+            variant["properties"] = {
+                key: prop for key, prop in variant["properties"].items()
+                if key not in common and key != disc_safe
+            }
+            required = [key for key in variant.get("required", []) if key not in common and key != disc_safe]
+            variant.pop("required", None)
+            if required:
+                variant["required"] = required
+            self.definitions[name] = variant
+            choices[label] = {"type": {"$ref": f"#/definitions/{name}"}}
+        return {
+            "type": "choice", "name": avro_name(type_name),
+            "$extends": f"#/definitions/{base_name}", "selector": disc_safe, "choices": choices,
+        }
+
+    def python_type_to_jstruct_type(self, type_name: str, python_value: Any) -> Dict[str, Any] | str:
+        schema = self._infer_values(type_name, [python_value])
+        return schema["type"] if set(schema) == {"type"} and isinstance(schema["type"], str) else schema
+
+    def consolidated_jstruct_type_list(self, type_name: str, python_values: list) -> List[Any]:
+        return [self._infer_values(type_name, python_values)] if python_values else []
+
+    def infer_from_json_values(self, type_name: str, values: List[Any]) -> Dict[str, Any]:
+        self.definitions = {}
+        self._definition_names = {avro_name(type_name)}
+        return self._wrap_schema(self._infer_values(type_name, values), type_name)
+
+    def infer_from_xml_values(self, type_name: str, xml_strings: List[str]) -> Dict[str, Any]:
+        structures = []
+        for xml in xml_strings:
+            structure = self._parse_xml_to_dict(xml)
+            if structure is not None:
+                structures.append(structure)
+        return self.infer_from_json_values(type_name, structures)
+
+    def _wrap_schema(self, schema: Dict[str, Any], type_name: str) -> Dict[str, Any]:
+        name = avro_name(type_name)
+        result = {
+            "$schema": "https://json-structure.org/meta/core/v0/#",
+            "$id": f"{self.base_id.rstrip('/')}/{name}",
+            "name": name,
+        }
+        if isinstance(schema.get("type"), list):
+            result["$root"] = self._define(f"{name}Value", schema)["$ref"]
+        else:
+            result.update(schema)
+        if self.definitions:
+            result["definitions"] = self.definitions
+        return result
+
     PYTHON_TO_JSTRUCT_TYPES = {
         int: "integer",
         float: "double",
@@ -640,36 +914,14 @@ class JsonStructureSchemaInferrer(SchemaInferrer):
         bytes: "binary"
     }
 
-    def __init__(self, namespace: str = '', type_name_prefix: str = '', base_id: str = '',
-                 infer_choices: bool = False, choice_depth: int = 1, infer_enums: bool = False,
-                 enum_max_values: int = 50, enum_max_ratio: float = 0.1):
-        """Initialize the JSON Structure schema inferrer.
-
-        Args:
-            namespace: Namespace for generated types
-            type_name_prefix: Prefix for generated type names
-            base_id: Base URI for $id generation
-            infer_choices: Whether to detect discriminated unions (choice types)
-            choice_depth: Maximum nesting depth for recursive choice inference (1 = root only)
-            infer_enums: Whether to detect enum types from repeated string values
-            enum_max_values: Maximum unique values to consider as enum (default 50)
-            enum_max_ratio: Maximum ratio of unique values to samples (default 0.1 = 10%)
-        """
-        super().__init__(namespace, type_name_prefix)
-        self.base_id = base_id or 'https://example.com/'
-        self.definitions: Dict[str, Any] = {}
-        self.infer_choices = infer_choices
-        self.choice_depth = choice_depth
-        self.current_depth = 0  # Track current recursion depth
-        self.infer_enums = infer_enums
-        self.enum_max_values = enum_max_values
-        self.enum_max_ratio = enum_max_ratio
-
-    # Regex patterns for temporal types - compiled once for performance
     _DATETIME_PATTERN = re.compile(r'^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(\.\d+)?(Z|[+-]\d{2}:?\d{2})?$')
+
     _DATE_PATTERN = re.compile(r'^\d{4}-\d{2}-\d{2}$')
+
     _TIME_PATTERN = re.compile(r'^\d{2}:\d{2}:\d{2}(\.\d+)?(Z|[+-]\d{2}:?\d{2})?$')
+
     _ID_PATTERN = re.compile(r'^[A-Z]{2,5}-[A-Z]{2,5}-[A-Z0-9]+$')
+
     _NUMERIC_STRING_PATTERN = re.compile(r'^-?\d+\.?\d*$')
 
     def _infer_string_type(self, value: str) -> str:
@@ -688,91 +940,6 @@ class JsonStructureSchemaInferrer(SchemaInferrer):
         if self._TIME_PATTERN.match(value):
             return 'time'
         return 'string'
-
-    def _make_jstruct_nullable(self, type_schema: Dict[str, Any] | str) -> Dict[str, Any]:
-        """Make a JSON Structure type nullable by adding null to the type union.
-        
-        Args:
-            type_schema: The type schema to make nullable
-            
-        Returns:
-            A type schema that accepts null values
-        """
-        if isinstance(type_schema, str):
-            if type_schema == "null":
-                return {"type": "null"}
-            return {"type": [type_schema, "null"]}
-        elif isinstance(type_schema, dict):
-            current_type = type_schema.get("type")
-            if current_type == "null":
-                return type_schema
-            elif isinstance(current_type, list):
-                if "null" not in current_type:
-                    type_schema["type"] = current_type + ["null"]
-                return type_schema
-            elif isinstance(current_type, str):
-                type_schema["type"] = [current_type, "null"]
-                return type_schema
-            else:
-                # Complex type, wrap it
-                type_schema["type"] = [type_schema.get("type", "string"), "null"]
-                return type_schema
-        return {"type": ["string", "null"]}
-
-    def _infer_type_from_values(self, values: List[Any]) -> Dict[str, Any] | str | None:
-        """Analyze multiple values to determine the best type.
-        
-        For string values: detect datetime, date, time patterns, or enum candidates.
-        For numeric values: use the largest value to determine int32 vs larger types.
-        
-        Args:
-            values: List of values for the same field
-
-            
-        Returns:
-            Type schema if a specialized type was detected, None otherwise
-        """
-        if not values:
-            return None
-        
-        # Filter out None values
-        non_null_values = [v for v in values if v is not None]
-        if not non_null_values:
-            return None
-        
-        # All strings? Check for temporal types or enum
-        string_values = [v for v in non_null_values if isinstance(v, str)]
-        if len(string_values) == len(non_null_values) and string_values:
-            # First check enum (high cardinality constraint means rare values)
-            is_enum, enum_values = self._is_enum_candidate(string_values)
-            if is_enum:
-                return {"type": "string", "enum": enum_values}
-            
-            # Check for temporal patterns - need consistency
-            inferred_types = [self._infer_string_type(v) for v in string_values]
-            type_counts = {}
-            for t in inferred_types:
-                type_counts[t] = type_counts.get(t, 0) + 1
-            
-            # If >80% of values are same temporal type, use it
-            for temporal_type in ['datetime', 'date', 'time']:
-                if type_counts.get(temporal_type, 0) / len(string_values) >= 0.8:
-                    return temporal_type
-            
-            return None  # Plain string
-        
-        # All integers? Check for range to pick type
-        int_values = [v for v in non_null_values if isinstance(v, int) and not isinstance(v, bool)]
-        if len(int_values) == len(non_null_values) and int_values:
-            min_val = min(int_values)
-            max_val = max(int_values)
-            # int32 range: -2147483648 to 2147483647
-            if min_val >= -2147483648 and max_val <= 2147483647:
-                return None  # Default integer inference handles this
-            else:
-                return 'double'  # Large values need double
-        
-        return None
 
     def _is_enum_candidate(self, values: List[Any]) -> tuple[bool, List[str]]:
         """Check if a list of values represents an enum type.
@@ -829,571 +996,6 @@ class JsonStructureSchemaInferrer(SchemaInferrer):
                 return False, []
         
         return True, sorted(unique_values)
-
-    def _infer_object_type_from_values(self, type_name: str, obj_values: List[Dict]) -> Dict[str, Any]:
-        """Infer object type from multiple object values with multi-value analysis.
-        
-        This collects all values for each field across the objects and applies:
-        - Enum detection for repeated string values
-        - Datetime/date/time pattern detection
-        - Proper numeric range analysis
-        
-        Args:
-            type_name: Name for the generated type
-            obj_values: List of dict values to analyze
-            
-        Returns:
-            Object schema with enhanced type inference
-        """
-        if not obj_values:
-            return {"type": "object", "name": avro_name(type_name), "properties": {}}
-        
-        # Collect all values for each field
-        field_values: Dict[str, List[Any]] = {}
-        field_presence: Dict[str, int] = {}  # Count how many objects have this field
-        
-        for obj in obj_values:
-            for key, value in obj.items():
-                if key not in field_values:
-                    field_values[key] = []
-                    field_presence[key] = 0
-                field_values[key].append(value)
-                field_presence[key] += 1
-        
-        properties: Dict[str, Any] = {}
-        required: List[str] = []
-        total_objects = len(obj_values)
-        
-        for field_name in sorted(field_values.keys()):
-            safe_name = avro_name(field_name)
-            values = field_values[field_name]
-            
-            # Check if this field is required (present in all objects)
-            is_required = field_presence[field_name] == total_objects
-            
-            # Check if any value is null - if so, the type must be nullable
-            has_null_values = any(v is None for v in values)
-            
-            # Try multi-value type inference first
-            inferred_type = self._infer_type_from_values(values)
-            
-            if inferred_type is not None:
-                if isinstance(inferred_type, str):
-                    properties[safe_name] = {"type": inferred_type}
-                else:
-                    properties[safe_name] = inferred_type
-            else:
-                # Check if all values are lists - if so, flatten and analyze combined items
-                non_null_values = [v for v in values if v is not None]
-                if non_null_values and all(isinstance(v, list) for v in non_null_values):
-                    # Flatten all list items together for analysis
-                    all_items = [item for lst in non_null_values for item in lst]
-                    if all_items and all(isinstance(item, dict) for item in all_items):
-                        # Use multi-value object inference on combined items
-                        items_schema = self._infer_object_type_from_values(
-                            f"{type_name}.{safe_name}", all_items)
-                        properties[safe_name] = {"type": "array", "items": items_schema}
-                    elif all_items:
-                        # Use consolidated type list on combined items
-                        item_types = self.consolidated_jstruct_type_list(
-                            f"{type_name}.{safe_name}", all_items)
-                        if len(item_types) == 1:
-                            items = item_types[0]
-                        else:
-                            choices_map: Dict[str, Any] = {}
-                            for it in item_types:
-                                if isinstance(it, str):
-                                    choices_map[it] = {"type": it}
-                                elif isinstance(it, dict):
-                                    name = it.get("name", f"type{len(choices_map)}")
-                                    choices_map[name] = it
-                            items = {"type": "choice", "choices": choices_map}
-                        if isinstance(items, str):
-                            properties[safe_name] = {"type": "array", "items": {"type": items}}
-                        else:
-                            properties[safe_name] = {"type": "array", "items": items}
-                    else:
-                        properties[safe_name] = {"type": "array", "items": {"type": "string"}}
-                elif non_null_values and all(isinstance(v, dict) for v in non_null_values):
-                    # All values are objects - use multi-value object inference
-                    properties[safe_name] = self._infer_object_type_from_values(
-                        f"{type_name}.{safe_name}", non_null_values)
-                else:
-                    # Fall back to standard single-value inference
-                    # Find first non-null value
-                    sample_value = None
-                    for v in values:
-                        if v is not None:
-                            sample_value = v
-                            break
-                    
-                    if sample_value is None:
-                        properties[safe_name] = {"type": "null"}
-                    else:
-                        prop_type = self.python_type_to_jstruct_type(
-                            f"{type_name}.{safe_name}", sample_value)
-                        if isinstance(prop_type, str):
-                            properties[safe_name] = {"type": prop_type}
-                        else:
-                            properties[safe_name] = prop_type
-            
-            # Make type nullable if any value was null
-            if has_null_values and properties[safe_name].get("type") != "null":
-                properties[safe_name] = self._make_jstruct_nullable(properties[safe_name])
-            
-            # Add altnames if field was transformed
-            if field_name != safe_name:
-                properties[safe_name]["altnames"] = {self.altnames_key: field_name}
-            
-            # Track required fields - don't require fields that can be null
-            if is_required and not has_null_values and properties[safe_name].get("type") != "null":
-                required.append(safe_name)
-        
-        result: Dict[str, Any] = {
-            "type": "object",
-            "name": avro_name(type_name),
-            "properties": properties
-        }
-        if required:
-            result["required"] = required
-        
-        return result
-
-    def _apply_recursive_choice_inference(self, type_name: str, schema: Dict[str, Any], 
-                                           source_values: List[Any], depth: int) -> Dict[str, Any]:
-        """Recursively apply choice inference to nested object properties.
-        
-        For each property in the object, collects all values from source data
-        and checks if they form a discriminated union.
-        
-        Args:
-            type_name: Name for the current type
-            schema: The schema to enhance with choice types
-            source_values: Original Python values (dicts) to analyze
-            depth: Current recursion depth
-            
-        Returns:
-            Enhanced schema with choice types where detected
-        """
-        if not self.infer_choices:
-            return schema
-        if depth >= self.choice_depth:
-            return schema
-        if not isinstance(schema, dict) or schema.get("type") != "object":
-            return schema
-        
-        properties = schema.get("properties", {})
-        if not properties:
-            return schema
-        
-        from avrotize.choice_inference import infer_choice_type
-        
-        # For each property, collect values from all source objects and check for choices
-        enhanced_properties: Dict[str, Any] = {}
-        for prop_name, prop_schema in properties.items():
-            # Collect all values for this property across all source objects
-            prop_values = []
-            for source in source_values:
-                if isinstance(source, dict) and prop_name in source:
-                    prop_values.append(source[prop_name])
-                elif isinstance(source, dict):
-                    # Check for altnames - property might have been renamed
-                    altname = prop_schema.get("altnames", {}).get(self.altnames_key)
-                    if altname and altname in source:
-                        prop_values.append(source[altname])
-            
-            if len(prop_values) < 2:
-                enhanced_properties[prop_name] = prop_schema
-                continue
-            
-            # Check if property values are all dicts (potential choice type)
-            if not all(isinstance(v, dict) for v in prop_values):
-                # Also recursively process arrays of objects
-                if all(isinstance(v, list) for v in prop_values):
-                    # Flatten array items and check for choices
-                    all_items = [item for v in prop_values for item in v if isinstance(item, dict)]
-                    if len(all_items) >= 2:
-                        result = infer_choice_type(all_items)
-                        if result.is_choice:
-                            # Generate choice type for array items
-                            choice_schema = self._build_choice_from_inference(
-                                f"{type_name}.{prop_name}", result, all_items, depth + 1)
-                            if choice_schema:
-                                enhanced_properties[prop_name] = {
-                                    "type": "array",
-                                    "items": choice_schema
-                                }
-                                continue
-                enhanced_properties[prop_name] = prop_schema
-                continue
-            
-            # Check for discriminated union in property values
-            result = infer_choice_type(prop_values)
-            if result.is_choice:
-                # Generate choice type
-                choice_schema = self._build_choice_from_inference(
-                    f"{type_name}.{prop_name}", result, prop_values, depth + 1)
-                if choice_schema:
-                    enhanced_properties[prop_name] = choice_schema
-                    continue
-            
-            # Not a choice - but still recursively process nested objects
-            if isinstance(prop_schema, dict) and prop_schema.get("type") == "object":
-                enhanced_properties[prop_name] = self._apply_recursive_choice_inference(
-                    f"{type_name}.{prop_name}", prop_schema, prop_values, depth + 1)
-            else:
-                enhanced_properties[prop_name] = prop_schema
-        
-        schema["properties"] = enhanced_properties
-        return schema
-    
-    def _build_choice_from_inference(self, type_name: str, result: Any, 
-                                      values: List[Any], depth: int) -> Dict[str, Any] | None:
-        """Build a choice schema from choice inference result.
-        
-        This is similar to _infer_choice_type but works at any depth level
-        and can be called recursively.
-        
-        Args:
-            type_name: Name for the choice type
-            result: ChoiceInferenceResult from infer_choice_type
-            values: Source values for this property
-            depth: Current depth for further recursion
-            
-        Returns:
-            Choice schema or None if unable to build
-        """
-        if not result.is_choice or not result.discriminator_field:
-            return None
-        
-        # Detect envelope pattern: discriminator value matches a property name
-        # e.g., {_subtype: "kickOff", kickOff: {...}, ...}
-        # This pattern is NOT a JSON Structure choice - it's an object with optional properties
-        envelope_matches = 0
-        total_variants = 0
-        for cluster in result.clusters:
-            if not cluster.documents:
-                continue
-            doc = cluster.documents[0]
-            disc_value = doc.field_values.get(result.discriminator_field)
-            if disc_value and isinstance(disc_value, str):
-                total_variants += 1
-                # Check if discriminator value matches a property name (case-insensitive)
-                all_props = set(doc.data.keys()) - {result.discriminator_field}
-                if any(prop.lower() == disc_value.lower() for prop in all_props):
-                    envelope_matches += 1
-        
-        # If >50% of variants match envelope pattern, skip choice creation
-        if total_variants > 0 and envelope_matches / total_variants > 0.5:
-            return None
-        
-        choices_map: Dict[str, Any] = {}
-        
-        for cluster in result.clusters:
-            if not cluster.documents:
-                continue
-            
-            # Get discriminator value for this cluster
-            disc_value = None
-            for doc in cluster.documents:
-                disc_value = doc.field_values.get(result.discriminator_field)
-                if disc_value:
-                    break
-            
-            if not disc_value or not isinstance(disc_value, str):
-                continue
-            
-            # Build variant name - preserve original casing
-            variant_name = avro_name(disc_value)
-            
-            # Get representative document for this variant
-            variant_doc = cluster.documents[0].data if cluster.documents else {}
-            
-            # Build properties for this variant
-            properties: Dict[str, Any] = {}
-            required: List[str] = []
-            
-            # Add discriminator field with default value
-            disc_safe_name = avro_name(result.discriminator_field)
-            properties[disc_safe_name] = {
-                "type": "string",
-                "default": disc_value
-            }
-            if result.discriminator_field != disc_safe_name:
-                properties[disc_safe_name]["altnames"] = {self.altnames_key: result.discriminator_field}
-            required.append(disc_safe_name)
-            
-            # Collect all values for each field across this cluster's documents
-            cluster_values_by_field: Dict[str, List[Any]] = {}
-            for doc in cluster.documents:
-                for field_name, field_value in doc.data.items():
-                    if field_name == result.discriminator_field:
-                        continue
-                    if field_name not in cluster_values_by_field:
-                        cluster_values_by_field[field_name] = []
-                    cluster_values_by_field[field_name].append(field_value)
-            
-            # Build field schemas with potential recursive choice inference
-            for field_name in sorted(cluster.merged_signature):
-                if field_name == result.discriminator_field:
-                    continue
-                safe_name = avro_name(field_name)
-                
-                # Collect all values for this field
-                field_values = cluster_values_by_field.get(field_name, [])
-                
-                # Check if field values form a discriminated union (only if we're within depth limit)
-                if depth < self.choice_depth and len(field_values) >= 2:
-                    # Filter to dict values only for choice inference
-                    dict_values = [v for v in field_values if isinstance(v, dict)]
-                    if len(dict_values) >= 2:
-                        from avrotize.choice_inference import infer_choice_type as _infer
-                        nested_choice_result = _infer(dict_values)
-                        if nested_choice_result.is_choice:
-                            # Build nested choice type
-                            nested_choice = self._build_choice_from_inference(
-                                f"{type_name}.{safe_name}", nested_choice_result, dict_values, depth + 1)
-                            if nested_choice:
-                                properties[safe_name] = nested_choice
-                                if field_name != safe_name:
-                                    if "altnames" not in properties[safe_name]:
-                                        properties[safe_name]["altnames"] = {}
-                                    properties[safe_name]["altnames"][self.altnames_key] = field_name
-                                required.append(safe_name)
-                                continue
-                
-                # Check if field values form an enum (small set of repeated string values)
-                is_enum, enum_values = self._is_enum_candidate(field_values)
-                if is_enum:
-                    properties[safe_name] = {
-                        "type": "string",
-                        "enum": enum_values
-                    }
-                    if field_name != safe_name:
-                        properties[safe_name]["altnames"] = {self.altnames_key: field_name}
-                    if field_name in cluster.required_fields:
-                        required.append(safe_name)
-                    continue
-                
-                # Try multi-value type inference (datetime detection, numeric range)
-                inferred_type = self._infer_type_from_values(field_values)
-                if inferred_type is not None:
-                    if isinstance(inferred_type, str):
-                        properties[safe_name] = {"type": inferred_type}
-                    else:
-                        properties[safe_name] = inferred_type
-                    if field_name != safe_name:
-                        if "altnames" not in properties[safe_name]:
-                            properties[safe_name]["altnames"] = {}
-                        properties[safe_name]["altnames"][self.altnames_key] = field_name
-                    if field_name in cluster.required_fields:
-                        required.append(safe_name)
-                    continue
-                
-                # No choice detected or depth limit reached - use standard type inference
-                # Find first non-null value from cluster values for type inference
-                field_value = None
-                for fv in field_values:
-                    if fv is not None:
-                        field_value = fv
-                        break
-                # Fall back to first doc value if all are null
-                if field_value is None:
-                    field_value = variant_doc.get(field_name)
-                field_type = self.python_type_to_jstruct_type(f"{type_name}.{safe_name}", field_value)
-                
-                # Still apply recursive processing for nested objects
-                if depth < self.choice_depth and len(field_values) >= 2 and isinstance(field_type, dict) and field_type.get("type") == "object":
-                    field_type = self._apply_recursive_choice_inference(
-                        f"{type_name}.{safe_name}", field_type, field_values, depth + 1)
-                
-                if isinstance(field_type, str):
-                    properties[safe_name] = {"type": field_type}
-                else:
-                    properties[safe_name] = field_type
-                
-                if field_name != safe_name:
-                    if "altnames" not in properties[safe_name]:
-                        properties[safe_name]["altnames"] = {}
-                    properties[safe_name]["altnames"][self.altnames_key] = field_name
-                
-                # Use cluster.required_fields to determine if field appears in all documents
-                if field_name in cluster.required_fields:
-                    required.append(safe_name)
-            
-            variant_schema: Dict[str, Any] = {
-                "type": "object",
-                "name": variant_name,
-                "properties": properties
-            }
-            if required:
-                variant_schema["required"] = required
-            
-            choices_map[variant_name] = variant_schema
-        
-        if not choices_map:
-            return None
-        
-        # For inline unions with selector, we need $extends pointing to a base type
-        # Compute common fields across all variants to create a proper base type
-        disc_safe = avro_name(result.discriminator_field)
-        all_variant_props = [c.get("properties", {}) for c in choices_map.values()]
-        if all_variant_props:
-            common_prop_names = set(all_variant_props[0].keys())
-            for props in all_variant_props[1:]:
-                common_prop_names &= set(props.keys())
-            # Exclude discriminator from common props - each variant has a different default
-            common_prop_names.discard(disc_safe)
-            
-            # Build base type with common properties
-            base_name = avro_name(f"{type_name.rsplit('.', 1)[-1]}Base")
-            base_properties: Dict[str, Any] = {}
-            for prop_name in sorted(common_prop_names):
-                # Take property schema from first variant
-                base_properties[prop_name] = all_variant_props[0][prop_name]
-            
-            base_type: Dict[str, Any] = {
-                "abstract": True,
-                "type": "object",
-                "name": base_name,
-                "properties": base_properties
-            }
-            
-            definitions: Dict[str, Any] = {base_name: base_type}
-            new_choices_map: Dict[str, Any] = {}
-            
-            for variant_name, variant_schema in choices_map.items():
-                # Remove common properties from variant (they're in base)
-                variant_props = variant_schema.get("properties", {})
-                variant_specific_props = {k: v for k, v in variant_props.items() if k not in common_prop_names}
-                variant_required = [r for r in variant_schema.get("required", []) if r not in common_prop_names]
-                
-                variant_record: Dict[str, Any] = {
-                    "type": "object",
-                    "name": variant_name,
-                    "$extends": f"#/definitions/{base_name}",
-                    "properties": variant_specific_props
-                }
-                if variant_required:
-                    variant_record["required"] = variant_required
-                
-                definitions[variant_name] = variant_record
-                new_choices_map[variant_name] = {"type": {"$ref": f"#/definitions/{variant_name}"}}
-            
-            return {
-                "type": "choice",
-                "name": avro_name(type_name.rsplit('.', 1)[-1]),
-                "$extends": f"#/definitions/{base_name}",
-                "selector": disc_safe,
-                "choices": new_choices_map,
-                "definitions": definitions
-            }
-        
-        # Fallback if no common properties
-        return {
-            "type": "choice",
-            "selector": result.discriminator_field,
-            "choices": choices_map,
-            "name": avro_name(type_name.rsplit('.', 1)[-1])
-        }
-
-    def python_type_to_jstruct_type(self, type_name: str, python_value: Any) -> Dict[str, Any] | str:
-        """Maps Python types to JSON Structure types.
-
-        Args:
-            type_name: Name for the type being generated
-            python_value: Python value to convert
-
-        Returns:
-            JSON Structure schema type
-        """
-        if python_value is None:
-            return "null"
-
-        # Handle integers with proper range detection
-        # bool is subclass of int in Python, so check bool first
-        if isinstance(python_value, bool):
-            return "boolean"
-        
-        if isinstance(python_value, int):
-            # Check if value fits in int32 range
-            if -2147483648 <= python_value <= 2147483647:
-                return "integer"  # int32 alias
-            else:
-                # Per JSON Structure spec, int64 values are string-encoded
-                # Since we're inferring from JSON native numbers (which can't exceed
-                # double precision ~2^53), use 'double' for large integers from JSON
-                # This allows validation of the source data as-is
-                return "double"
-
-        if isinstance(python_value, dict):
-            # Generate an object type
-            safe_name = avro_name(type_name.rsplit('.', 1)[-1])
-            properties: Dict[str, Any] = {}
-            required: List[str] = []
-
-            for key, value in python_value.items():
-                original_key = key
-                safe_key = avro_name(key)
-                prop_type = self.python_type_to_jstruct_type(f"{type_name}.{safe_key}", value)
-
-                if isinstance(prop_type, str):
-                    properties[safe_key] = {"type": prop_type}
-                else:
-                    properties[safe_key] = prop_type
-
-                # Add altnames if key was transformed
-                if original_key != safe_key:
-                    properties[safe_key]["altnames"] = {self.altnames_key: original_key}
-
-                # All inferred properties are required unless null
-                if prop_type != "null":
-                    required.append(safe_key)
-
-            result: Dict[str, Any] = {
-                "type": "object",
-                "name": safe_name,
-                "properties": properties
-            }
-            if required:
-                result["required"] = required
-
-            return result
-
-        if isinstance(python_value, list):
-            if len(python_value) > 0:
-                item_types = self.consolidated_jstruct_type_list(
-                    type_name, python_value)
-                # Simplify single-type arrays
-                if len(item_types) == 1:
-                    items = item_types[0]
-                else:
-                    # Use choice for multiple item types
-                    # choices must be a map with type names as keys
-                    choices_map: Dict[str, Any] = {}
-                    for it in item_types:
-                        if isinstance(it, str):
-                            choices_map[it] = {"type": it}
-                        elif isinstance(it, dict):
-                            # For object types, use name if available
-                            name = it.get("name", f"type{len(choices_map)}")
-                            choices_map[name] = it
-                    items = {"type": "choice", "choices": choices_map}
-            else:
-                items = {"type": "string"}
-
-            if isinstance(items, str):
-                return {"type": "array", "items": {"type": items}}
-            elif isinstance(items, dict) and "type" not in items:
-                return {"type": "array", "items": items}
-            else:
-                return {"type": "array", "items": items}
-
-        # For strings, check if it's a datetime/date/time pattern
-        if isinstance(python_value, str):
-            return self._infer_string_type(python_value)
-
-        return self.PYTHON_TO_JSTRUCT_TYPES.get(type(python_value), "string")
 
     def fold_jstruct_record_types(self, base_record: dict, new_record: dict) -> Tuple[bool, dict]:
         """Merges two JSON Structure object types by combining their properties.
@@ -1455,750 +1057,6 @@ class JsonStructureSchemaInferrer(SchemaInferrer):
             del base_record["required"]
 
         return True, base_record
-
-    def consolidated_jstruct_type_list(self, type_name: str, python_values: list) -> List[Any]:
-        """Consolidates a list of values into unique JSON Structure types.
-
-        Args:
-            type_name: Base name for generated types
-            python_values: List of Python values to analyze
-
-        Returns:
-            List of unique JSON Structure types
-        """
-        # If all values are objects, use multi-value analysis for properties
-        if python_values and all(isinstance(v, dict) for v in python_values):
-            result = self._infer_object_type_from_values(type_name, python_values)
-            if result:
-                return [result]
-        
-        # If all values are lists (arrays), flatten them and analyze all items together
-        # This ensures required field inference works across all items from all arrays
-        if python_values and all(isinstance(v, list) for v in python_values):
-            all_items = [item for lst in python_values for item in lst]
-            if all_items:
-                item_types = self.consolidated_jstruct_type_list(type_name, all_items)
-                if len(item_types) == 1:
-                    items_schema = item_types[0] if isinstance(item_types[0], dict) else {"type": item_types[0]}
-                    return [{"type": "array", "items": items_schema}]
-                else:
-                    # Build choice from multiple item types
-                    choices_map: Dict[str, Any] = {}
-                    for it in item_types:
-                        if isinstance(it, str):
-                            choices_map[it] = {"type": it}
-                        elif isinstance(it, dict):
-                            name = it.get("name", f"type{len(choices_map)}")
-                            choices_map[name] = it
-                    # If all items collapsed to a single choice key, don't wrap in choice
-                    if len(choices_map) == 1:
-                        return [{"type": "array", "items": list(choices_map.values())[0]}]
-                    else:
-                        return [{"type": "array", "items": {"type": "choice", "choices": choices_map}}]
-            else:
-                return [{"type": "array", "items": {"type": "string"}}]
-        
-        list_types = [self.python_type_to_jstruct_type(type_name, item) for item in python_values]
-
-        # Eliminate duplicates using tree hashing
-        tree_hashes = {}
-        for item in list_types:
-            tree_hash = get_tree_hash(item)
-            if tree_hash.hash_value not in tree_hashes:
-                tree_hashes[tree_hash.hash_value] = item
-        list_types = list(tree_hashes.values())
-
-        # Try to fold object types together
-        unique_types = []
-        prior_object = None
-        for item in list_types:
-            if isinstance(item, dict) and item.get("type") == "object":
-                if prior_object is None:
-                    prior_object = item
-                else:
-                    folded, obj = self.fold_jstruct_record_types(prior_object, item)
-                    if not folded:
-                        unique_types.append(item)
-                    else:
-                        prior_object = obj
-            else:
-                unique_types.append(item)
-        if prior_object is not None:
-            unique_types.append(prior_object)
-
-        # Consolidate array and map types
-        array_types = [item.get("items") for item in unique_types 
-                       if isinstance(item, dict) and item.get("type") == "array"]
-        map_types = [item.get("values") for item in unique_types 
-                     if isinstance(item, dict) and item.get("type") == "map"]
-        list_types = [item for item in unique_types 
-                      if not isinstance(item, dict) or item.get("type") not in ["array", "map"]]
-
-        item_types: List[Any] = []
-        for item2 in array_types:
-            if isinstance(item2, list):
-                item_types.extend(item2)
-            elif item2:
-                item_types.append(item2)
-        if item_types:
-            if len(item_types) == 1:
-                items_schema = item_types[0] if isinstance(item_types[0], dict) else {"type": item_types[0]}
-                list_types.append({"type": "array", "items": items_schema})
-            else:
-                # Build choices map from item types
-                choices_map: Dict[str, Any] = {}
-                for it in item_types:
-                    if isinstance(it, str):
-                        choices_map[it] = {"type": it}
-                    elif isinstance(it, dict):
-                        name = it.get("name", f"type{len(choices_map)}")
-                        choices_map[name] = it
-                # If all items collapsed to a single choice key, don't wrap in choice
-                if len(choices_map) == 1:
-                    list_types.append({"type": "array", "items": list(choices_map.values())[0]})
-                else:
-                    list_types.append({"type": "array", "items": {"type": "choice", "choices": choices_map}})
-
-        value_types: List[Any] = []
-        for item3 in map_types:
-            if isinstance(item3, list):
-                value_types.extend(item3)
-            elif item3:
-                value_types.append(item3)
-        if value_types:
-            if len(value_types) == 1:
-                values_schema = value_types[0] if isinstance(value_types[0], dict) else {"type": value_types[0]}
-                list_types.append({"type": "map", "values": values_schema})
-            else:
-                list_types.append({"type": "map", "values": {"type": "choice", "choices": value_types}})
-
-        return list_types
-
-    def infer_from_json_values(self, type_name: str, values: List[Any]) -> Dict[str, Any]:
-        """Infers JSON Structure schema from a list of JSON values.
-
-        Args:
-            type_name: Name for the root type
-            values: List of parsed JSON values
-
-        Returns:
-            Complete JSON Structure schema with $schema and $id
-        """
-        if not values:
-            return self._wrap_schema({"type": "string"}, type_name)
-
-        # Check for discriminated unions if enabled
-        if self.infer_choices:
-            choice_result = self._infer_choice_type(type_name, values)
-            if choice_result is not None:
-                return self._wrap_schema(choice_result, type_name)
-            
-            # Special case: if all values are arrays of dicts, flatten and check for choices
-            # This handles the common case of multiple JSON files each containing an array
-            # of events that form a discriminated union
-            if all(isinstance(v, list) for v in values):
-                all_items = [item for v in values for item in v if isinstance(item, dict)]
-                if len(all_items) >= 2:
-                    items_choice_result = self._infer_choice_type(type_name, all_items)
-                    if items_choice_result is not None:
-                        # Hoist definitions from the choice type to document root
-                        # so $ref paths resolve correctly
-                        definitions = items_choice_result.pop("definitions", None)
-                        
-                        # Wrap the choice type in an array
-                        array_schema = {
-                            "type": "array",
-                            "items": items_choice_result,
-                            "name": avro_name(type_name)
-                        }
-                        
-                        # Add definitions at document root level
-                        if definitions:
-                            array_schema["definitions"] = definitions
-                        
-                        return self._wrap_schema(array_schema, type_name)
-
-        unique_types = self.consolidated_jstruct_type_list(type_name, values)
-
-        if len(unique_types) > 1:
-            # Multiple types -> use choice
-            schema = {"type": "choice", "choices": unique_types, "name": avro_name(type_name)}
-        elif len(unique_types) == 1:
-            schema = unique_types[0]
-            if isinstance(schema, str):
-                schema = {"type": schema}
-            if "name" not in schema:
-                schema["name"] = avro_name(type_name)
-        else:
-            schema = {"type": "string", "name": avro_name(type_name)}
-
-        return self._wrap_schema(schema, type_name)
-
-    def _infer_choice_type(self, type_name: str, values: List[Any]) -> Dict[str, Any] | None:
-        """Detect and generate schema for discriminated unions.
-        
-        Returns a JSON Structure choice schema if a discriminated union is detected,
-        or None to fall back to standard inference.
-        """
-        from avrotize.choice_inference import infer_choice_type
-        from avrotize.common import avro_name
-        
-        result = infer_choice_type(values)
-        
-        if not result.is_choice:
-            return None
-        
-        # Detect envelope pattern: discriminator value matches a property name
-        # e.g., {_subtype: "kickOff", kickOff: {...}, ...}
-        # This pattern is NOT a JSON Structure choice - it's an object with optional properties
-        if result.discriminator_field and result.clusters:
-            envelope_matches = 0
-            total_variants = 0
-            for cluster in result.clusters:
-                if not cluster.documents:
-                    continue
-                doc = cluster.documents[0]
-                disc_value = doc.field_values.get(result.discriminator_field)
-                if disc_value and isinstance(disc_value, str):
-                    total_variants += 1
-                    # Check if discriminator value matches a property name (case-insensitive)
-                    all_props = set(doc.data.keys()) - {result.discriminator_field}
-                    if any(prop.lower() == disc_value.lower() for prop in all_props):
-                        envelope_matches += 1
-            
-            # If >50% of variants match envelope pattern, skip choice creation
-            if total_variants > 0 and envelope_matches / total_variants > 0.5:
-                return None
-        
-        # Handle nested discriminator (envelope pattern)
-        if result.nested_discriminator:
-            nested = result.nested_discriminator
-            parent_field = nested.field_path.split('.')[0]
-            
-            envelope_cluster = result.clusters[0] if result.clusters else None
-            if not envelope_cluster:
-                return None
-            
-            rep_doc = envelope_cluster.documents[0].data if envelope_cluster.documents else {}
-            
-            # Build variant types from nested clusters
-            variant_types = []
-            for value in sorted(nested.values):
-                cluster_docs = [c for c in nested.nested_clusters 
-                               if any(d.field_values.get(nested.discriminator_field) == value 
-                                     for d in c.documents)]
-                if not cluster_docs:
-                    continue
-                cluster = cluster_docs[0]
-                
-                # Preserve original casing of discriminator value
-                variant_name = avro_name(value)
-                variant_doc = cluster.documents[0].data if cluster.documents else {}
-                
-                properties: Dict[str, Any] = {}
-                required: List[str] = []
-                
-                # Add discriminator field with default
-                properties[avro_name(nested.discriminator_field)] = {
-                    "type": "string",
-                    "default": value
-                }
-                required.append(avro_name(nested.discriminator_field))
-                
-                # Add other fields with potential recursive choice inference
-                # Collect values for each field across all documents in this cluster
-                cluster_values_by_field: Dict[str, List[Any]] = {}
-                for doc in cluster.documents:
-                    for fn, fv in doc.data.items():
-                        if fn == nested.discriminator_field:
-                            continue
-                        if fn not in cluster_values_by_field:
-                            cluster_values_by_field[fn] = []
-                        cluster_values_by_field[fn].append(fv)
-                
-                for field_name in sorted(cluster.merged_signature):
-                    if field_name == nested.discriminator_field:
-                        continue
-                    safe_name = avro_name(field_name)
-                    
-                    # Collect all values for this field
-                    field_values = cluster_values_by_field.get(field_name, [])
-                    
-                    # Check if field values form a discriminated union
-                    if self.choice_depth > 1 and len(field_values) >= 2:
-                        dict_values = [v for v in field_values if isinstance(v, dict)]
-                        if len(dict_values) >= 2:
-                            from avrotize.choice_inference import infer_choice_type as _infer
-                            nested_choice_result = _infer(dict_values)
-                            if nested_choice_result.is_choice:
-                                nested_choice = self._build_choice_from_inference(
-                                    f"{type_name}.{parent_field}.{safe_name}", 
-                                    nested_choice_result, dict_values, 2)
-                                if nested_choice:
-                                    properties[safe_name] = nested_choice
-                                    if field_name != safe_name:
-                                        if "altnames" not in properties[safe_name]:
-                                            properties[safe_name]["altnames"] = {}
-                                        properties[safe_name]["altnames"][self.altnames_key] = field_name
-                                    if field_name in cluster.required_fields:
-                                        required.append(safe_name)
-                                    continue
-                    
-                    # Check if field values form an enum
-                    is_enum, enum_values = self._is_enum_candidate(field_values)
-                    if is_enum:
-                        properties[safe_name] = {
-                            "type": "string",
-                            "enum": enum_values
-                        }
-                        if field_name != safe_name:
-                            properties[safe_name]["altnames"] = {self.altnames_key: field_name}
-                        if field_name in cluster.required_fields:
-                            required.append(safe_name)
-                        continue
-                    
-                    # Try multi-value type inference (datetime detection, numeric range)
-                    inferred_type = self._infer_type_from_values(field_values)
-                    if inferred_type is not None:
-                        if isinstance(inferred_type, str):
-                            properties[safe_name] = {"type": inferred_type}
-                        else:
-                            properties[safe_name] = inferred_type
-                        if field_name != safe_name:
-                            if "altnames" not in properties[safe_name]:
-                                properties[safe_name]["altnames"] = {}
-                            properties[safe_name]["altnames"][self.altnames_key] = field_name
-                        if field_name in cluster.required_fields:
-                            required.append(safe_name)
-                        continue
-                    
-                    # No choice detected - standard type inference
-                    # Find first non-null value from cluster values for type inference
-                    field_value = None
-                    for fv in field_values:
-                        if fv is not None:
-                            field_value = fv
-                            break
-                    if field_value is None:
-                        field_value = variant_doc.get(field_name)
-                    field_type = self.python_type_to_jstruct_type(f"{type_name}.{parent_field}.{safe_name}", field_value)
-                    
-                    if isinstance(field_type, str):
-                        properties[safe_name] = {"type": field_type}
-                    else:
-                        properties[safe_name] = field_type
-                    
-                    if field_name != safe_name:
-                        properties[safe_name]["altnames"] = {self.altnames_key: field_name}
-                    
-                    if field_name in cluster.required_fields:
-                        required.append(safe_name)
-                
-                variant_record: Dict[str, Any] = {
-                    "type": "object",
-                    "name": variant_name,
-                    "properties": properties
-                }
-                if required:
-                    variant_record["required"] = required
-                variant_types.append(variant_record)
-            
-            # Build envelope with choice payload
-            envelope_properties: Dict[str, Any] = {}
-            envelope_required: List[str] = []
-            
-            # Collect all values for envelope fields for multi-value inference
-            envelope_values_by_field: Dict[str, List[Any]] = {}
-            for doc in envelope_cluster.documents:
-                for fn, fv in doc.data.items():
-                    if fn not in envelope_values_by_field:
-                        envelope_values_by_field[fn] = []
-                    if fv is not None:
-                        envelope_values_by_field[fn].append(fv)
-            
-            for field_name in sorted(envelope_cluster.merged_signature):
-                safe_name = avro_name(field_name)
-                
-                if field_name == parent_field:
-                    if len(variant_types) > 1:
-                        # Build choices as a map (object) per JSON Structure spec
-                        # Each value is a schema directly (the object type definition)
-                        choices_map: Dict[str, Any] = {}
-                        for vt in variant_types:
-                            choices_map[vt["name"]] = vt
-                        envelope_properties[safe_name] = {
-                            "type": "choice",
-                            "choices": choices_map
-                        }
-                    else:
-                        envelope_properties[safe_name] = variant_types[0] if variant_types else {"type": "object"}
-                else:
-                    # Collect field values for multi-value inference
-                    field_values = envelope_values_by_field.get(field_name, [])
-                    
-                    # Check if field values form an enum
-                    is_enum, enum_values = self._is_enum_candidate(field_values)
-                    if is_enum:
-                        envelope_properties[safe_name] = {
-                            "type": "string",
-                            "enum": enum_values
-                        }
-                        if field_name != safe_name:
-                            envelope_properties[safe_name]["altnames"] = {self.altnames_key: field_name}
-                        if field_name in envelope_cluster.required_fields:
-                            envelope_required.append(safe_name)
-                        continue
-                    
-                    # Try multi-value type inference
-                    inferred_type = self._infer_type_from_values(field_values)
-                    if inferred_type is not None:
-                        if isinstance(inferred_type, str):
-                            envelope_properties[safe_name] = {"type": inferred_type}
-                        else:
-                            envelope_properties[safe_name] = inferred_type
-                        if field_name != safe_name:
-                            if "altnames" not in envelope_properties[safe_name]:
-                                envelope_properties[safe_name]["altnames"] = {}
-                            envelope_properties[safe_name]["altnames"][self.altnames_key] = field_name
-                        if field_name in envelope_cluster.required_fields:
-                            envelope_required.append(safe_name)
-                        continue
-                    
-                    # Standard type inference from first non-null value
-                    field_value = None
-                    for fv in field_values:
-                        if fv is not None:
-                            field_value = fv
-                            break
-                    if field_value is None:
-                        field_value = rep_doc.get(field_name)
-                    field_type = self.python_type_to_jstruct_type(f"{type_name}.{safe_name}", field_value)
-                    
-                    if isinstance(field_type, str):
-                        envelope_properties[safe_name] = {"type": field_type}
-                    else:
-                        envelope_properties[safe_name] = field_type
-                    
-                    if field_name != safe_name:
-                        envelope_properties[safe_name]["altnames"] = {self.altnames_key: field_name}
-                
-                if field_name in envelope_cluster.required_fields:
-                    envelope_required.append(safe_name)
-            
-            envelope_record: Dict[str, Any] = {
-                "type": "object",
-                "name": avro_name(type_name),
-                "properties": envelope_properties
-            }
-            if envelope_required:
-                envelope_record["required"] = envelope_required
-            
-            return envelope_record
-        
-        # Handle top-level discriminated union as inline union
-        # Inline unions match the actual instance format where the discriminator
-        # is a property value, not a key wrapper (tagged union)
-        if result.discriminator_field:
-            # Collect all fields from all variants to find common vs variant-specific
-            all_variant_fields: Dict[str, Set[str]] = {}  # variant_value -> field names
-            variant_docs: Dict[str, Dict[str, Any]] = {}  # variant_value -> sample doc
-            
-            for value in sorted(result.discriminator_values):
-                cluster_docs = [c for c in result.clusters 
-                               if any(d.field_values.get(result.discriminator_field) == value 
-                                     for d in c.documents)]
-                if not cluster_docs:
-                    continue
-                cluster = cluster_docs[0]
-                all_variant_fields[value] = set(cluster.merged_signature)
-                variant_docs[value] = cluster.documents[0].data if cluster.documents else {}
-            
-            if not all_variant_fields:
-                return None
-            
-            # Find common fields (present in ALL variants)
-            common_fields = set.intersection(*all_variant_fields.values()) if all_variant_fields else set()
-            
-            # Build abstract base type with common fields
-            base_name = avro_name(type_name) + "Base"
-            base_properties: Dict[str, Any] = {}
-            base_required: List[str] = []
-            
-            # Use first variant's doc for type inference of common fields
-            first_value = sorted(result.discriminator_values)[0]
-            rep_doc = variant_docs.get(first_value, {})
-            
-            for field_name in sorted(common_fields):
-                safe_name = avro_name(field_name)
-                
-                # Collect all values for this field across all clusters for enum detection
-                all_field_values: List[Any] = []
-                for cluster in result.clusters:
-                    for doc in cluster.documents:
-                        val = doc.data.get(field_name)
-                        if val is not None:
-                            all_field_values.append(val)
-                
-                # Check if field values form an enum
-                is_enum, enum_values = self._is_enum_candidate(all_field_values)
-                if is_enum:
-                    base_properties[safe_name] = {
-                        "type": "string",
-                        "enum": enum_values
-                    }
-                    if field_name != safe_name:
-                        base_properties[safe_name]["altnames"] = {self.altnames_key: field_name}
-                    # Check if required in all clusters
-                    all_required = all(
-                        field_name in c.required_fields 
-                        for c in result.clusters if c.merged_signature
-                    )
-                    if all_required and field_name != result.discriminator_field:
-                        base_required.append(safe_name)
-                    continue
-                
-                # Try multi-value type inference (datetime detection, numeric range)
-                inferred_type = self._infer_type_from_values(all_field_values)
-                if inferred_type is not None:
-                    if isinstance(inferred_type, str):
-                        base_properties[safe_name] = {"type": inferred_type}
-                    else:
-                        base_properties[safe_name] = inferred_type
-                    if field_name != safe_name:
-                        if "altnames" not in base_properties[safe_name]:
-                            base_properties[safe_name]["altnames"] = {}
-                        base_properties[safe_name]["altnames"][self.altnames_key] = field_name
-                    # Check if required in all clusters
-                    all_required = all(
-                        field_name in c.required_fields 
-                        for c in result.clusters if c.merged_signature
-                    )
-                    if all_required and field_name != result.discriminator_field:
-                        base_required.append(safe_name)
-                    continue
-                
-                # Find first non-null value for type inference
-                field_value = None
-                for val in all_field_values:
-                    if val is not None:
-                        field_value = val
-                        break
-                if field_value is None:
-                    field_value = rep_doc.get(field_name)
-                field_type = self.python_type_to_jstruct_type(f"{type_name}.{safe_name}", field_value)
-                
-                if isinstance(field_type, str):
-                    base_properties[safe_name] = {"type": field_type}
-                else:
-                    base_properties[safe_name] = field_type
-                
-                if field_name != safe_name:
-                    base_properties[safe_name]["altnames"] = {self.altnames_key: field_name}
-                
-                # Check if required in all clusters
-                # Note: discriminator field is NOT required as it's handled by selector
-                all_required = all(
-                    field_name in c.required_fields 
-                    for c in result.clusters if c.merged_signature
-                )
-                if all_required and field_name != result.discriminator_field:
-                    base_required.append(safe_name)
-            
-            base_type: Dict[str, Any] = {
-                "abstract": True,
-                "type": "object",
-                "name": base_name,
-                "properties": base_properties
-            }
-            if base_required:
-                base_type["required"] = base_required
-            
-            # Build variant types that extend the base
-            definitions: Dict[str, Any] = {base_name: base_type}
-            choices_map: Dict[str, Any] = {}
-            
-            for value in sorted(result.discriminator_values):
-                if value not in all_variant_fields:
-                    continue
-                
-                # Preserve original casing of discriminator value for type name
-                variant_name = avro_name(value)
-                # Choice key must match actual selector value in instances
-                choice_key = value
-                
-                variant_doc = variant_docs.get(value, {})
-                variant_specific = all_variant_fields[value] - common_fields
-                
-                # Get cluster with all documents for this variant
-                cluster_for_variant = next(
-                    (c for c in result.clusters 
-                     if any(d.field_values.get(result.discriminator_field) == value 
-                           for d in c.documents)),
-                    None
-                )
-                
-                properties: Dict[str, Any] = {}
-                required: List[str] = []
-                
-                # Add variant-specific fields only (common fields inherited from base)
-                for field_name in sorted(variant_specific):
-                    safe_name = avro_name(field_name)
-                    
-                    # Find the first non-null value across all documents in this variant
-                    # to properly infer the type
-                    field_value = None
-                    if cluster_for_variant:
-                        for doc in cluster_for_variant.documents:
-                            val = doc.data.get(field_name)
-                            if val is not None:
-                                field_value = val
-                                break
-                    if field_value is None:
-                        field_value = variant_doc.get(field_name)
-                    
-                    # Collect all values for enum detection
-                    field_values = []
-                    if cluster_for_variant:
-                        for doc in cluster_for_variant.documents:
-                            val = doc.data.get(field_name)
-                            if val is not None:
-                                field_values.append(val)
-                    
-                    # Check if field values form an enum
-                    is_enum, enum_values = self._is_enum_candidate(field_values)
-                    if is_enum:
-                        properties[safe_name] = {
-                            "type": "string",
-                            "enum": enum_values
-                        }
-                        if field_name != safe_name:
-                            properties[safe_name]["altnames"] = {self.altnames_key: field_name}
-                        if cluster_for_variant and field_name in cluster_for_variant.required_fields:
-                            required.append(safe_name)
-                        continue
-                    
-                    # Try multi-value type inference (datetime detection, numeric range)
-                    inferred_type = self._infer_type_from_values(field_values)
-                    if inferred_type is not None:
-                        if isinstance(inferred_type, str):
-                            properties[safe_name] = {"type": inferred_type}
-                        else:
-                            properties[safe_name] = inferred_type
-                        if field_name != safe_name:
-                            if "altnames" not in properties[safe_name]:
-                                properties[safe_name]["altnames"] = {}
-                            properties[safe_name]["altnames"][self.altnames_key] = field_name
-                        if cluster_for_variant and field_name in cluster_for_variant.required_fields:
-                            required.append(safe_name)
-                        continue
-                    
-                    field_type = self.python_type_to_jstruct_type(f"{type_name}.{safe_name}", field_value)
-                    
-                    if isinstance(field_type, str):
-                        properties[safe_name] = {"type": field_type}
-                    else:
-                        properties[safe_name] = field_type
-                    
-                    if field_name != safe_name:
-                        properties[safe_name]["altnames"] = {self.altnames_key: field_name}
-                    
-                    # Field is required only if present in all documents of this variant
-                    if cluster_for_variant and field_name in cluster_for_variant.required_fields:
-                        required.append(safe_name)
-                
-                variant_record: Dict[str, Any] = {
-                    "type": "object",
-                    "name": variant_name,
-                    "$extends": f"#/definitions/{base_name}",
-                    "properties": properties
-                }
-                if required:
-                    variant_record["required"] = required
-                
-                # Apply recursive choice inference if depth allows
-                if self.choice_depth > 1 and cluster_for_variant:
-                    cluster_values = [d.data for d in cluster_for_variant.documents]
-                    variant_record = self._apply_recursive_choice_inference(
-                        f"{type_name}.{variant_name}", variant_record, cluster_values, 1)
-                
-                definitions[variant_name] = variant_record
-                # Use actual discriminator value as choice key (must match selector in instances)
-                choices_map[choice_key] = {"type": {"$ref": f"#/definitions/{variant_name}"}}
-            
-            if len(choices_map) == 1:
-                # Single variant - just return it directly
-                return list(definitions.values())[1]  # Skip base, return the variant
-            
-            # Build inline union choice type
-            disc_safe = avro_name(result.discriminator_field)
-            return {
-                "type": "choice",
-                "name": avro_name(type_name),
-                "$extends": f"#/definitions/{base_name}",
-                "selector": disc_safe,
-                "choices": choices_map,
-                "definitions": definitions
-            }
-        
-        # Undiscriminated union - fall back to standard inference
-        return None
-
-    def infer_from_xml_values(self, type_name: str, xml_strings: List[str]) -> Dict[str, Any]:
-        """Infers JSON Structure schema from a list of XML strings.
-
-        Args:
-            type_name: Name for the root type
-            xml_strings: List of XML strings to analyze
-
-        Returns:
-            Complete JSON Structure schema with $schema and $id
-        """
-        xml_structures: List[Dict[str, Any]] = []
-        for xml_str in xml_strings:
-            try:
-                structure = self._parse_xml_to_dict(xml_str)
-                if structure:
-                    xml_structures.append(structure)
-            except ET.ParseError:
-                pass
-
-        if not xml_structures:
-            return self._wrap_schema({"type": "string"}, type_name)
-
-        unique_types = self.consolidated_jstruct_type_list(type_name, xml_structures)
-
-        if len(unique_types) > 1:
-            schema = {"type": "choice", "choices": unique_types, "name": avro_name(type_name)}
-        elif len(unique_types) == 1:
-            schema = unique_types[0]
-            if isinstance(schema, str):
-                schema = {"type": schema}
-            if "name" not in schema:
-                schema["name"] = avro_name(type_name)
-        else:
-            schema = {"type": "string", "name": avro_name(type_name)}
-
-        return self._wrap_schema(schema, type_name)
-
-    def _wrap_schema(self, schema: Dict[str, Any], type_name: str) -> Dict[str, Any]:
-        """Wraps a schema with JSON Structure metadata.
-
-        Args:
-            schema: The schema body
-            type_name: Name for generating $id
-
-        Returns:
-            Complete JSON Structure schema
-        """
-        safe_name = avro_name(type_name)
-        schema_id = f"{self.base_id.rstrip('/')}/{safe_name}"
-
-        result = {
-            "$schema": "https://json-structure.org/meta/core/v0/#",
-            "$id": schema_id,
-        }
-        result.update(schema)
-        return result
 
     def _parse_xml_to_dict(self, xml_string: str) -> Dict[str, Any] | None:
         """Parses XML string to a dictionary structure for schema inference."""

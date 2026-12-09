@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "headers": {
+      "type": "object",
+      "name": "Document_headers",
+      "properties": {
+        "contentType": {
+          "type": "string"
+        },
+        "traceId": {
+          "type": "string"
+        }
+      }
+    },
+    "key": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "offset": {
+      "type": "integer"
+    },
+    "partition": {
+      "type": "integer"
+    },
+    "timestamp": {
+      "type": "integer"
+    },
+    "topic": {
+      "type": "string",
+      "enum": [
+        "metrics",
+        "orders",
+        "users"
+      ]
+    },
+    "value": {
+      "type": "object",
+      "name": "Document_value",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "items": {
+          "type": "integer"
+        },
+        "name": {
+          "type": "string"
+        },
+        "orderId": {
+          "type": "integer"
+        },
+        "total": {
+          "type": "double"
+        },
+        "value": {
+          "type": "double"
+        }
+      }
+    }
+  },
+  "required": [
+    "headers",
+    "key",
+    "offset",
+    "partition",
+    "topic",
+    "value"
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "$schema": "https://json-structure.org/meta/core/v0/#",
+  "$id": "https://example.com/Document",
+  "name": "Document",
+  "type": "choice",
+  "$extends": "#/definitions/DocumentBase",
+  "selector": "eventType",
+  "choices": {
+    "A": {
+      "type": {
+        "$ref": "#/definitions/A"
+      }
+    },
+    "B": {
+      "type": {
+        "$ref": "#/definitions/B"
+      }
+    },
+    "C": {
+      "type": {
+        "$ref": "#/definitions/C"
+      }
+    },
+    "D": {
+      "type": {
+        "$ref": "#/definitions/D"
+      }
+    },
+    "E": {
+      "type": {
+        "$ref": "#/definitions/E"
+      }
+    },
+    "F": {
+      "type": {
+        "$ref": "#/definitions/F"
+      }
+    },
+    "G": {
+      "type": {
+        "$ref": "#/definitions/G"
+      }
+    },
+    "H": {
+      "type": {
+        "$ref": "#/definitions/H"
+      }
+    }
+  },
+  "definitions": {
+    "DocumentBase": {
+      "abstract": true,
+      "type": "object",
+      "name": "DocumentBase",
+      "properties": {
+        "eventType": {
+          "type": "string",
+          "enum": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ]
+        }
+      }
+    },
+    "A": {
+      "type": "object",
+      "name": "A",
+      "properties": {
+        "data": {
+          "type": "object",
+          "name": "A_data",
+          "properties": {
+            "x": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "x"
+          ]
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "data"
+      ]
+    },
+    "B": {
+      "type": "object",
+      "name": "B",
+      "properties": {
+        "data": {
+          "type": "object",
+          "name": "B_data",
+          "properties": {
+            "extra": {
+              "type": "boolean"
+            },
+            "y": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "y"
+          ]
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "data"
+      ]
+    },
+    "C": {
+      "type": "object",
+      "name": "C",
+      "properties": {
+        "data": {
+          "type": "object",
+          "name": "C_data",
+          "properties": {
+            "z": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "z"
+          ]
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "data"
+      ]
+    },
+    "D": {
+      "type": "object",
+      "name": "D",
+      "properties": {
+        "data": {
+          "type": "object",
+          "name": "D_data",
+          "properties": {
+            "w": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "w"
+          ]
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "data"
+      ]
+    },
+    "E": {
+      "type": "object",
+      "name": "E",
+      "properties": {
+        "data": {
+          "type": "object",
+          "name": "E_data",
+          "properties": {
+            "v": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "v"
+          ]
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "data"
+      ]
+    },
+    "F": {
+      "type": "object",
+      "name": "F",
+      "properties": {
+        "data": {
+          "type": "object",
+          "name": "F_data",
+          "properties": {
+            "u": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "u"
+          ]
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "data"
+      ]
+    },
+    "G": {
+      "type": "object",
+      "name": "G",
+      "properties": {
+        "data": {
+          "type": "object",
+          "name": "G_data",
+          "properties": {
+            "t": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "t"
+          ]
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "data"
+      ]
+    },
+    "H": {
+      "type": "object",
+      "name": "H",
+      "properties": {
+        "data": {
+          "type": "object",
+          "name": "H_data",
+          "properties": {
+            "s": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "s"
+          ]
+        }
+      },
+      "$extends": "#/definitions/DocumentBase",
+      "required": [
+        "data"
+      ]
+    }
+  }
+}
